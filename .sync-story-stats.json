@@ -1,5 +1,73 @@
 [
   {
+    "storySlug": "bls-0010-amar-priyota",
+    "indexPath": "stories/bangla-love-story/bls-0010-amar-priyota/index.html"
+  },
+  {
+    "storySlug": "bs-0001-hawar-sure-veshe",
+    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
+  },
+  {
+    "storySlug": "bls-0014-ontoraler-pronoyini",
+    "indexPath": "stories/bangla-love-story/bls-0014-ontoraler-pronoyini/index.html"
+  },
+  {
+    "storySlug": "fd-0005-se-amar-apon-jon",
+    "indexPath": "stories/family-drama/fd-0005-se-amar-apon-jon/index.html"
+  },
+  {
+    "storySlug": "bls-0003-fire-dekha",
+    "indexPath": "stories/bangla-love-story/bls-0003-fire-dekha/index.html"
+  },
+  {
+    "storySlug": "rt-0013-nirbaner-pothe",
+    "indexPath": "stories/romantic-thriller/rt-0013-nirbaner-pothe/index.html"
+  },
+  {
+    "storySlug": "bls-0001-golpota-tumimoy",
+    "indexPath": "stories/bangla-love-story/bls-0001-golpota-tumimoy/index.html"
+  },
+  {
+    "storySlug": "sp-0005-tor-pirite-pagol-hoilam-re",
+    "indexPath": "stories/social-plot/sp-0005-tor-pirite-pagol-hoilam-re/index.html"
+  },
+  {
+    "storySlug": "bls-0004-pronoyer-sur",
+    "indexPath": "stories/bangla-love-story/bls-0004-pronoyer-sur/index.html"
+  },
+  {
+    "storySlug": "bls-0002-tomar-nimontrone",
+    "indexPath": "stories/bangla-love-story/bls-0002-tomar-nimontrone/index.html"
+  },
+  {
+    "storySlug": "bls-0005-ek-faguner-golpo",
+    "indexPath": "stories/bangla-love-story/bls-0005-ek-faguner-golpo/index.html"
+  },
+  {
+    "storySlug": "bls-0011-ocena-chaya-tumi",
+    "indexPath": "stories/bangla-love-story/bls-0011-ocena-chaya-tumi/index.html"
+  },
+  {
+    "storySlug": "bls-0009-neshamoy-asokti",
+    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+  },
+  {
+    "storySlug": "sh-rom-0003-oviman",
+    "indexPath": "short-stories/romantic/sh-rom-0003-oviman/index.html"
+  },
+  {
+    "storySlug": "fd-0008-bihonginir-bekul-mon",
+    "indexPath": "stories/family-drama/fd-0008-bihonginir-bekul-mon/index.html"
+  },
+  {
+    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
+    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
+  },
+  {
+    "storySlug": "sh-rom-0006-noishobde-valobasa",
+    "indexPath": "short-stories/romantic/sh-rom-0006-noishobde-valobasa/index.html"
+  },
+  {
     "storySlug": "bs-0003-biborno-bosonto",
     "indexPath": "stories/bangla-suspense/bs-0003-biborno-bosonto/index.html"
   },
@@ -8,99 +76,91 @@
     "indexPath": "stories/family-drama/fd-0011-vromor-koiyo-giya/index.html"
   },
   {
-    "storySlug": "rt-0014-premjatona",
-    "indexPath": "stories/romantic-thriller/rt-0014-premjatona/index.html"
+    "storySlug": "fd-0002-mounoprem",
+    "indexPath": "stories/family-drama/fd-0002-mounoprem/index.html"
   },
   {
-    "storySlug": "ss-0004-nil-cokher-opekkhay",
-    "indexPath": "stories/sangsarik/ss-0004-nil-cokher-opekkhay/index.html"
+    "storySlug": "21-bivrantir-dayy",
+    "indexPath": "onugolpo/21-bivrantir-dayy/index.html"
+  },
+  {
+    "storySlug": "8-bishad-coitro-mourin",
+    "indexPath": "onugolpo/8-bishad-coitro-mourin/index.html"
   },
   {
     "storySlug": "bls-0012-rajniti-bonam-premniti",
     "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
   },
   {
-    "storySlug": "bls-0017-surjosnato-valobasha",
-    "indexPath": "stories/bangla-love-story/bls-0017-surjosnato-valobasha/index.html"
+    "storySlug": "ss-0002-minus-minus-plus",
+    "indexPath": "stories/sangsarik/ss-0002-minus-minus-plus/index.html"
   },
   {
-    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
-    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
+    "storySlug": "ss-0010-amar-upoma-tumi",
+    "indexPath": "stories/sangsarik/ss-0010-amar-upoma-tumi/index.html"
   },
   {
-    "storySlug": "bs-0005-jhilmil-roddure",
-    "indexPath": "stories/bangla-suspense/bs-0005-jhilmil-roddure/index.html"
+    "storySlug": "rt-0012-prembindu",
+    "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
   },
   {
-    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
-    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
+    "storySlug": "bs-0004-shotabdi-periye",
+    "indexPath": "stories/bangla-suspense/bs-0004-shotabdi-periye/index.html"
   },
   {
-    "storySlug": "sp-0005-tor-pirite-pagol-hoilam-re",
-    "indexPath": "stories/social-plot/sp-0005-tor-pirite-pagol-hoilam-re/index.html"
+    "storySlug": "sh-fam-0003-olpo-beimani-mon",
+    "indexPath": "short-stories/family/sh-fam-0003-olpo-beimani-mon/index.html"
   },
   {
-    "storySlug": "sh-fam-0001-red-flags",
-    "indexPath": "short-stories/family/sh-fam-0001-red-flags/index.html"
+    "storySlug": "rt-0007-snigdho-premer-maya",
+    "indexPath": "stories/romantic-thriller/rt-0007-snigdho-premer-maya/index.html"
   },
   {
     "storySlug": "fd-0001-se-amar-purnota",
     "indexPath": "stories/family-drama/fd-0001-se-amar-purnota/index.html"
   },
   {
-    "storySlug": "fd-0002-mounoprem",
-    "indexPath": "stories/family-drama/fd-0002-mounoprem/index.html"
-  },
-  {
-    "storySlug": "bls-0009-neshamoy-asokti",
-    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
-  },
-  {
-    "storySlug": "sp-0003-adhfota-premer-ful",
-    "indexPath": "stories/social-plot/sp-0003-adhfota-premer-ful/index.html"
-  },
-  {
-    "storySlug": "bs-0006-parityakta-bari",
-    "indexPath": "stories/bangla-suspense/bs-0006-parityakta-bari/index.html"
-  },
-  {
-    "storySlug": "bs-0001-hawar-sure-veshe",
-    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
-  },
-  {
-    "storySlug": "fd-0005-se-amar-apon-jon",
-    "indexPath": "stories/family-drama/fd-0005-se-amar-apon-jon/index.html"
-  },
-  {
-    "storySlug": "22-loke-pagol-boluk",
-    "indexPath": "onugolpo/22-loke-pagol-boluk/index.html"
-  },
-  {
-    "storySlug": "bs-0008-rupkothar-preme",
-    "indexPath": "stories/bangla-suspense/bs-0008-rupkothar-preme/index.html"
-  },
-  {
-    "storySlug": "rt-0005-ora-moner-gopon-cene-na",
-    "indexPath": "stories/romantic-thriller/rt-0005-ora-moner-gopon-cene-na/index.html"
+    "storySlug": "fd-0007-hridoy-pothe-e-kar-chaya",
+    "indexPath": "stories/family-drama/fd-0007-hridoy-pothe-e-kar-chaya/index.html"
   },
   {
     "storySlug": "bls-0019-shukno-bokuler-mala",
     "indexPath": "stories/bangla-love-story/bls-0019-shukno-bokuler-mala/index.html"
   },
   {
-    "storySlug": "sh-fam-0002-choto-mamar-biye",
-    "indexPath": "short-stories/family/sh-fam-0002-choto-mamar-biye/index.html"
+    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
+    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
   },
   {
-    "storySlug": "fd-0010-dhulo-makha-golite",
-    "indexPath": "stories/family-drama/fd-0010-dhulo-makha-golite/index.html"
+    "storySlug": "sh-sus-0001-balika-bodhu",
+    "indexPath": "short-stories/suspense/sh-sus-0001-balika-bodhu/index.html"
   },
   {
-    "storySlug": "ss-0007-jhamela-rani",
-    "indexPath": "stories/sangsarik/ss-0007-jhamela-rani/index.html"
+    "storySlug": "sh-soc-0002-fuli-o-suva",
+    "indexPath": "short-stories/social/sh-soc-0002-fuli-o-suva/index.html"
   },
   {
-    "storySlug": "rt-0010-rokto-rekhar-arale",
-    "indexPath": "stories/romantic-thriller/rt-0010-rokto-rekhar-arale/index.html"
+    "storySlug": "ss-0009-opekkha-maha-aarat",
+    "indexPath": "stories/sangsarik/ss-0009-opekkha-maha-aarat/index.html"
+  },
+  {
+    "storySlug": "rt-0011-attohotta-naki-khun",
+    "indexPath": "stories/romantic-thriller/rt-0011-attohotta-naki-khun/index.html"
+  },
+  {
+    "storySlug": "rt-0008-i-hate-red-flags",
+    "indexPath": "stories/romantic-thriller/rt-0008-i-hate-red-flags/index.html"
+  },
+  {
+    "storySlug": "25-vo-er-golpo",
+    "indexPath": "onugolpo/25-vo-er-golpo/index.html"
+  },
+  {
+    "storySlug": "bls-0017-surjosnato-valobasha",
+    "indexPath": "stories/bangla-love-story/bls-0017-surjosnato-valobasha/index.html"
+  },
+  {
+    "storySlug": "fd-0004-mr-and-mrs-twins",
+    "indexPath": "stories/family-drama/fd-0004-mr-and-mrs-twins/index.html"
   }
 ]
