@@ -1,0 +1,489 @@
+/* =====================================================================
+   Golper Bahar - 30-Day Social Board & Reader Adda CSS
+   Theme: Warm Editorial & Deep Forest Emerald (Clean Sharp Card Edition)
+===================================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "LiPurnoPran";
+  src: url("../assets/fonts/LiPurnoPran.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kalpurush";
+  src: url("../assets/fonts/Kalpurush.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  background: #faf8f5;
+  color: #18181b;
+  line-height: 1.75;
+  font-family: 'Kalpurush', 'Hind Siliguri', 'Noto Serif Bengali', serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#upNav {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+/* ================= Editorial Header ================= */
+.social-header {
+  position: relative;
+  text-align: center;
+  padding: 48px 20px 36px;
+  background: radial-gradient(circle at top right, #d1fae5 0%, transparent 45%),
+              radial-gradient(circle at bottom left, #fef3c7 0%, transparent 45%),
+              linear-gradient(135deg, #f3f7f4 0%, #faf8f5 100%);
+  border-bottom: 1px solid rgba(19, 78, 58, 0.08);
+  margin-bottom: 30px;
+}
+
+.social-header::before {
+  content: "গল্পের বাহার কমিউনিটি বোর্ড";
+  display: inline-block;
+  padding: 4px 12px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #134e3a;
+  background: rgba(19, 78, 58, 0.08);
+  border: 1px solid rgba(19, 78, 58, 0.14);
+  border-radius: 6px;
+}
+
+.social-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #0f3d2e;
+  line-height: 1.25;
+}
+
+.social-header p {
+  margin: 10px auto 0;
+  max-width: 680px;
+  font-size: 18px;
+  color: #4b5563;
+}
+
+/* ================= Main Container ================= */
+.social-container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px 56px;
+}
+
+.social-card {
+  background: #ffffff;
+  border: 1px solid rgba(24, 24, 27, 0.09);
+  border-radius: 8px;
+  padding: 26px 30px;
+  box-shadow: 0 4px 16px rgba(19, 78, 58, 0.04);
+}
+
+/* ================= Compose Post Box ================= */
+.compose-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f4faf7 100%);
+  border: 1px solid rgba(19, 78, 58, 0.2);
+  margin-bottom: 34px;
+}
+
+.compose-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(19, 78, 58, 0.1);
+}
+
+.compose-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #134e3a;
+}
+
+.expiry-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #b45309;
+  background: #fef3c7;
+  border: 1px solid rgba(217, 119, 6, 0.25);
+  border-radius: 6px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #18181b;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 6px;
+  border: 1px solid rgba(24, 24, 27, 0.18);
+  background: #faf8f5;
+  color: #18181b;
+  font-size: 16.5px;
+  line-height: 1.6;
+  font-family: "LiPurnoPran", "Kalpurush", 'Hind Siliguri', sans-serif;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #134e3a;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(19, 78, 58, 0.12);
+}
+
+.form-group textarea {
+  min-height: 115px;
+  resize: vertical;
+}
+
+.char-counter {
+  text-align: right;
+  font-size: 13.5px;
+  color: #71717a;
+  margin-top: 4px;
+}
+
+.compose-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.approval-note {
+  flex: 1;
+  min-width: 240px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #52525b;
+}
+
+.submit-btn {
+  border: 1px solid #134e3a;
+  background: #134e3a;
+  color: #ffffff;
+  padding: 11px 24px;
+  border-radius: 6px;
+  font-family: 'Kalpurush', 'Hind Siliguri', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(19, 78, 58, 0.18);
+}
+
+.submit-btn:hover {
+  background: #1e6b50;
+  border-color: #1e6b50;
+  box-shadow: 0 8px 18px rgba(19, 78, 58, 0.24);
+}
+
+/* ================= Feed Section Header ================= */
+.feed-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid rgba(19, 78, 58, 0.14);
+}
+
+.feed-header h2 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #134e3a;
+}
+
+.live-count {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #134e3a;
+  background: #ecfdf5;
+  border: 1px solid rgba(19, 78, 58, 0.18);
+  padding: 4px 12px;
+  border-radius: 6px;
+}
+
+/* ================= Post Feed Cards ================= */
+.posts-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.post-item:hover {
+  border-color: rgba(19, 78, 58, 0.35);
+  box-shadow: 0 8px 22px rgba(19, 78, 58, 0.08);
+}
+
+.post-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(24, 24, 27, 0.07);
+}
+
+.author-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.author-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: #134e3a;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.author-name {
+  font-size: 19px;
+  font-weight: 700;
+  color: #0f3d2e;
+  line-height: 1.3;
+}
+
+.author-role {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: #52525b;
+}
+
+.post-time-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.post-date {
+  font-size: 13.5px;
+  color: #71717a;
+}
+
+.days-left-badge {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #134e3a;
+  background: #ecfdf5;
+  border: 1px solid rgba(19, 78, 58, 0.18);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.post-body p {
+  font-size: 19px;
+  line-height: 1.9;
+  color: #27272a;
+  font-family: "LiPurnoPran", 'Kalpurush', 'Hind Siliguri', 'Noto Serif Bengali', serif;
+  text-align: justify;
+  white-space: pre-line;
+}
+
+.post-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(24, 24, 27, 0.07);
+}
+
+/* ================= One-Time Star Button ================= */
+.star-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 15px;
+  border-radius: 6px;
+  border: 1px solid rgba(19, 78, 58, 0.24);
+  background: #faf8f5;
+  color: #134e3a;
+  font-family: 'Kalpurush', 'Hind Siliguri', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.star-btn:hover {
+  background: #ecfdf5;
+  border-color: #134e3a;
+}
+
+.star-btn .star-icon {
+  font-size: 17px;
+  color: #d97706;
+  line-height: 1;
+}
+
+.star-btn .star-count {
+  padding: 1px 7px;
+  border-radius: 4px;
+  background: rgba(19, 78, 58, 0.1);
+  color: #0f3d2e;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.star-btn.starred {
+  background: #fef3c7;
+  border-color: #d97706;
+  color: #92400e;
+  cursor: default;
+}
+
+.star-btn.starred .star-icon {
+  color: #d97706;
+}
+
+.star-btn.starred .star-count {
+  background: #fde68a;
+  color: #78350f;
+}
+
+.post-id-tag {
+  font-size: 13px;
+  color: #a1a1aa;
+  font-weight: 600;
+}
+
+/* ================= Toast Notification ================= */
+#toast {
+  position: fixed;
+  top: 86px;
+  right: 20px;
+  background: #134e3a;
+  color: #ffffff;
+  padding: 11px 20px;
+  border-radius: 6px;
+  font-size: 15.5px;
+  box-shadow: 0 8px 20px rgba(19, 78, 58, 0.26);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 99999;
+  transition: opacity 0.25s ease;
+}
+
+#toast.show {
+  opacity: 1;
+}
+
+/* ================= Tablet Breakpoint (<= 1000px) ================= */
+@media (max-width: 1000px) {
+  .social-header {
+    padding: 38px 18px 28px;
+    margin-bottom: 24px;
+  }
+
+  .social-header h1 {
+    font-size: 30px;
+  }
+
+  .social-card {
+    padding: 22px 22px;
+  }
+}
+
+/* ================= Mobile Breakpoint (<= 600px) ================= */
+@media (max-width: 600px) {
+  .social-header {
+    padding: 28px 14px 22px;
+    margin-bottom: 18px;
+  }
+
+  .social-header h1 {
+    font-size: 25px;
+  }
+
+  .social-header p {
+    font-size: 15.5px;
+  }
+
+  .social-container {
+    padding: 0 12px 40px;
+  }
+
+  .social-card {
+    padding: 18px 15px;
+    border-radius: 6px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .submit-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .post-top {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .post-time-info {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .post-body p {
+    font-size: 17px;
+    line-height: 1.85;
+  }
+}
