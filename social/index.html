@@ -294,9 +294,101 @@
     }
 
     /*
+     * প্রতিদিন রাত ২:০০ AM-এ Frontend Star history ফ্রেশ হবে।
+     *
+     * এখানে Cookie নয়, LocalStorage ব্যবহার করা হচ্ছে।
+     * একই দিনে একই পোস্টে একবার Star দেওয়া যাবে।
+     * রাত ২টার পর নতুন দিন হিসেবে Star আবার দেওয়া যাবে।
+     */
+    function refreshDailyStarHistory() {
+
+      const resetKey =
+        'gb_social_star_reset_date';
+
+      const now = new Date();
+
+      /*
+       * আজকের রাত ২টার reset time বের করা হচ্ছে।
+       */
+      const resetTime = new Date(now);
+      resetTime.setHours(2, 0, 0, 0);
+
+      /*
+       * রাত ২টার আগে হলে আজকের reset এখনো হয়নি।
+       * তাই বর্তমান দিনের reset date হিসেবে গতকালের তারিখ ধরা হবে।
+       */
+      if (now < resetTime) {
+        resetTime.setDate(resetTime.getDate() - 1);
+      }
+
+      const resetDate =
+        resetTime.getFullYear() +
+        '-' +
+        String(resetTime.getMonth() + 1).padStart(2, '0') +
+        '-' +
+        String(resetTime.getDate()).padStart(2, '0');
+
+      const lastResetDate =
+        localStorage.getItem(resetKey);
+
+      /*
+       * নতুন reset date হলে আগের Star history পরিষ্কার হবে।
+       */
+      if (lastResetDate !== resetDate) {
+
+        localStorage.removeItem(
+          'gb_social_starred_posts'
+        );
+
+        localStorage.setItem(
+          resetKey,
+          resetDate
+        );
+      }
+    }
+
+    /*
+     * রাত ২:০০ AM হলে স্বয়ংক্রিয়ভাবে Star history ফ্রেশ করবে।
+     */
+    function scheduleDailyStarRefresh() {
+
+      const now = new Date();
+
+      const nextReset = new Date(now);
+      nextReset.setHours(2, 0, 0, 0);
+
+      /*
+       * আজকের রাত ২টা ইতোমধ্যে পার হয়ে গেলে
+       * পরবর্তী দিনের রাত ২টা নির্ধারণ করা হবে।
+       */
+      if (nextReset <= now) {
+        nextReset.setDate(
+          nextReset.getDate() + 1
+        );
+      }
+
+      const delay =
+        nextReset.getTime() - now.getTime();
+
+      setTimeout(() => {
+
+        refreshDailyStarHistory();
+
+        /*
+         * পরবর্তী রাত ২টার জন্য আবার timer চালু হবে।
+         */
+        scheduleDailyStarRefresh();
+
+      }, delay);
+    }
+
+    /*
      * LocalStorage-এ Star করা পোস্ট সংরক্ষণ
      */
     function hasStarredPost(postId) {
+
+      refreshDailyStarHistory();
+
       const starredList =
         JSON.parse(
           localStorage.getItem('gb_social_starred_posts') || '[]'
@@ -306,12 +398,16 @@
     }
 
     function markPostAsStarred(postId) {
+
+      refreshDailyStarHistory();
+
       const starredList =
         JSON.parse(
           localStorage.getItem('gb_social_starred_posts') || '[]'
         );
 
       if (!starredList.includes(postId)) {
+
         starredList.push(postId);
 
         localStorage.setItem(
@@ -320,6 +416,13 @@
         );
       }
     }
+
+    /*
+     * পেজ চালু হওয়ার সময় Star history চেক করবে
+     * এবং পরবর্তী রাত ২টার automatic refresh schedule করবে।
+     */
+    refreshDailyStarHistory();
+    scheduleDailyStarRefresh();
 
     /*
      * একটি Social Post Card তৈরি
@@ -643,15 +746,32 @@
               labelEl.textContent =
                 'স্টার দিয়েছেন';
 
+              /*
+               * Frontend-এ বর্তমানে যত Star দেখা যাচ্ছে,
+               * নতুন Star দেওয়ার পর সেটির সঙ্গে ১ যোগ হবে।
+               *
+               * উদাহরণ:
+               * ০ → ১
+               * ১ → ২
+               * ২ → ৩
+               * ১৫ → ১৬
+               */
+              const currentRawStars =
+                parseInt(
+                  countEl.getAttribute('data-raw-count'),
+                  10
+                ) || 0;
+
+              const newRawStars =
+                currentRawStars + 1;
+
               countEl.setAttribute(
                 'data-raw-count',
-                String(result.stars)
+                String(newRawStars)
               );
 
               countEl.textContent =
-                toBanglaNumber(
-                  parseInt(result.stars, 10) || 0
-                );
+                toBanglaNumber(newRawStars);
 
               showToast(
                 'ধন্যবাদ! আপনার স্টারটি যুক্ত হয়েছে।'
