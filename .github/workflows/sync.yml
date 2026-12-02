@@ -1,9 +1,9 @@
-name: Sync Comments and Story Stats
+name: Sync Comments, Story Stats and Social Posts
 
 on:
   schedule:
-    # বাংলাদেশ সময় সকাল ৮টা, দুপুর ২টা ও রাত ৯টায় স্বয়ংক্রিয়ভাবে চলবে (UTC 02:00, 08:00, 15:00)
-    - cron: '0 2,8,15 * * *'
+    # বাংলাদেশ সময় রাত ১২টা, ভোর ৪টা, সকাল ৮টা, দুপুর ১২টা, বিকেল ৪টা ও রাত ৮টায় স্বয়ংক্রিয়ভাবে চলবে (UTC 18:00, 22:00, 02:00, 06:00, 10:00, 14:00)
+    - cron: '0 2,6,10,14,18,22 * * *'
   workflow_dispatch: # রিপোজিটরি থেকে ম্যানুয়ালি রান করার বাটন
 
 permissions:
@@ -39,7 +39,7 @@ jobs:
             echo "কোনো নতুন ফাইল পরিবর্তনের প্রয়োজন হয়নি।"
             echo "GitHub-এ কোনো push করা হয়নি।"
           else
-            git commit -m "Auto-sync approved comments and story stats [skip ci]"
+            git commit -m "Auto-sync approved comments, story stats and social posts [skip ci]"
             git push origin main
 
             echo "GitHub push সফল হয়েছে।"

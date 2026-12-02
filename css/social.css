@@ -216,6 +216,159 @@ body {
   box-shadow: 0 8px 18px rgba(19, 78, 58, 0.24);
 }
 
+/* ================= Collapsible Post Form ================= */
+
+.compose-dropdown {
+  padding: 0;
+  overflow: hidden;
+  margin-bottom: 34px;
+}
+
+.compose-dropdown summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 58px;
+  padding: 15px 22px;
+  color: #134e3a;
+  background: linear-gradient(135deg, #ffffff 0%, #f4faf7 100%);
+  font-size: 18px;
+  font-weight: 700;
+  user-select: none;
+}
+
+.compose-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+
+.compose-dropdown summary:hover {
+  background: #f4faf7;
+}
+
+.compose-dropdown-title {
+  flex: 1;
+}
+
+.compose-dropdown-arrow {
+  font-size: 24px;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.compose-dropdown[open] .compose-dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.compose-dropdown-body {
+  padding: 0 30px 26px;
+  border-top: 1px solid rgba(19, 78, 58, 0.12);
+}
+
+/* ================= Post Submit Modal ================= */
+
+body.modal-open {
+  overflow: hidden;
+}
+
+.post-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.post-modal.show {
+  display: flex;
+}
+
+.post-modal-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 61, 46, 0.48);
+}
+
+.post-modal-box {
+  position: relative;
+  z-index: 1;
+  width: min(440px, 100%);
+  padding: 30px 26px 26px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid rgba(19, 78, 58, 0.18);
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18);
+}
+
+.post-modal-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ecfdf5;
+  border: 1px solid rgba(19, 78, 58, 0.2);
+  color: #134e3a;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.post-modal-box h2 {
+  margin-bottom: 12px;
+  color: #0f3d2e;
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+.post-modal-box p {
+  margin-bottom: 22px;
+  color: #52525b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.post-modal-close {
+  position: absolute;
+  top: 8px;
+  right: 11px;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  background: transparent;
+  color: #71717a;
+  font-size: 27px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.post-modal-close:hover {
+  color: #134e3a;
+}
+
+.post-modal-ok {
+  min-width: 110px;
+  padding: 10px 22px;
+  border: 1px solid #134e3a;
+  border-radius: 6px;
+  background: #134e3a;
+  color: #ffffff;
+  font-family: 'Kalpurush', 'Hind Siliguri', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.post-modal-ok:hover {
+  background: #1e6b50;
+}
+
 /* ================= Feed Section Header ================= */
 .feed-header {
   display: flex;

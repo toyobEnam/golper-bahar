@@ -56,10 +56,36 @@ async function runSync() {
       throw new Error('storyStats একটি array নয়।');
     }
 
+    if (!Array.isArray(data.socialPosts)) {
+      throw new Error('socialPosts একটি array নয়।');
+    }
+
     const approvedComments = data.approvedComments;
     const storyStats = data.storyStats;
+    const socialPosts = data.socialPosts;
 
-    // ৩. Ads Control থেকে পাওয়া অফার দিয়ে সম্পূর্ণ নতুন offers.json তৈরি
+    // ৩. Approved Social Posts দিয়ে সম্পূর্ণ নতুন social-posts.json তৈরি
+    // Apps Script শুধু Approved এবং মেয়াদ শেষ না হওয়া পোস্ট পাঠায়।
+    // তাই প্রতিটি sync-এ সম্পূর্ণ নতুন JSON লেখা হবে।
+    const socialPostsPath = path.join(
+      process.cwd(),
+      'social',
+      'social-posts.json'
+    );
+
+    fs.mkdirSync(path.dirname(socialPostsPath), { recursive: true });
+
+    fs.writeFileSync(
+      socialPostsPath,
+      JSON.stringify(socialPosts, null, 2) + '\n',
+      'utf8'
+    );
+
+    console.log(
+      `Approved Social Posts থেকে ${socialPosts.length}টি পোস্ট নিয়ে social/social-posts.json নতুন করে তৈরি হয়েছে।`
+    );
+
+    // ৪. Ads Control থেকে পাওয়া অফার দিয়ে সম্পূর্ণ নতুন offers.json তৈরি
     if (!Array.isArray(data.offers)) {
       throw new Error('Apps Script থেকে বৈধ offers array পাওয়া যায়নি।');
     }
@@ -86,6 +112,7 @@ async function runSync() {
 
     console.log(`মোট অনুমোদিত মন্তব্য: ${approvedComments.length}`);
     console.log(`মোট গল্পের স্ট্যাটস: ${storyStats.length}`);
+    console.log(`মোট Approved Social Posts: ${socialPosts.length}`);
 
     let hasChanges = false;
     const syncedCommentIds = [];

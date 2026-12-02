@@ -28,40 +28,52 @@
 
 <main class="social-container">
 
-  <!-- নতুন পোস্ট লেখার ফর্ম -->
-  <section class="social-card compose-card">
-    <div class="compose-header">
-      <h2>নতুন পোস্ট লিখুন</h2>
-      <span class="expiry-badge">⏳ প্রতিটি পোস্ট ৩০ দিন পর্যন্ত লাইভ থাকবে</span>
+  <!-- নতুন পোস্ট লেখার Dropdown Form -->
+  <details class="social-card compose-dropdown">
+    <summary>
+      <span class="compose-dropdown-title">✍️ নতুন পোস্ট করতে চাইলে এখানে ক্লিক করুন</span>
+      <span class="compose-dropdown-arrow">⌄</span>
+    </summary>
+
+    <div class="compose-dropdown-body">
+      <div class="compose-header">
+        <h2>নতুন পোস্ট লিখুন</h2>
+        <span class="expiry-badge">⏳ প্রতিটি পোস্ট ৩০ দিন পর্যন্ত লাইভ থাকবে</span>
+      </div>
+
+      <form id="socialPostForm" class="compose-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="authorName">আপনার নাম *</label>
+            <input type="text" id="authorName" name="authorName" placeholder="যেমন: তানভীর আহমেদ" maxlength="60" required>
+          </div>
+
+          <div class="form-group">
+            <label for="authorRole">পদবী / পরিচয় *</label>
+            <input type="text" id="authorRole" name="authorRole" placeholder="যেমন: নিয়মিত পাঠক / গল্পকার" maxlength="80" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="postContent">আপনার পোস্ট *</label>
+          <textarea id="postContent" name="postContent" placeholder="গল্প নিয়ে আপনার অনুভূতি, প্রিয় কোনো লাইন বা সাহিত্যিক ভাবনা লিখুন..." maxlength="1000" required></textarea>
+          <div class="char-counter">
+            <span id="charCount">০</span> / ১০০০ অক্ষর
+          </div>
+        </div>
+
+        <div class="compose-footer">
+          <p class="approval-note">
+            📌 পোস্ট সাবমিট করার পর অ্যাডমিন এপ্রুভাল সাপেক্ষে বোর্ডে প্রকাশিত হবে এবং প্রকাশের তারিখ থেকে ঠিক <strong>৩০ দিন</strong> পর স্বয়ংক্রিয়ভাবে মুছে যাবে।
+          </p>
+
+          <button type="submit" id="submitPostBtn" class="submit-btn">
+            পোস্ট পাঠান →
+          </button>
+        </div>
+      </form>
     </div>
-
-    <form id="socialPostForm" class="compose-form">
-      <div class="form-row">
-        <div class="form-group">
-          <label for="authorName">আপনার নাম *</label>
-          <input type="text" id="authorName" name="authorName" placeholder="যেমন: তানভীর আহমেদ" maxlength="60" required>
-        </div>
-
-        <div class="form-group">
-          <label for="authorRole">পদবী / পরিচয় *</label>
-          <input type="text" id="authorRole" name="authorRole" placeholder="যেমন: নিয়মিত পাঠক / গল্পকার" maxlength="80" required>
-        </div>
-      </div>
-
-      <div class="form-group">
-        <label for="postContent">আপনার পোস্ট *</label>
-        <textarea id="postContent" name="postContent" placeholder="গল্প নিয়ে আপনার অনুভূতি, প্রিয় কোনো লাইন বা সাহিত্যিক ভাবনা লিখুন..." maxlength="1000" required></textarea>
-        <div class="char-counter"><span id="charCount">০</span> / ১০০০ অক্ষর</div>
-      </div>
-
-      <div class="compose-footer">
-        <p class="approval-note">
-          📌 পোস্ট সাবমিট করার পর অ্যাডমিন এপ্রুভাল সাপেক্ষে বোর্ডে প্রকাশিত হবে এবং প্রকাশের তারিখ থেকে ঠিক <strong>৩০ দিন</strong> পর স্বয়ংক্রিয়ভাবে মুছে যাবে।
-        </p>
-        <button type="submit" id="submitPostBtn" class="submit-btn">পোস্ট পাঠান →</button>
-      </div>
-    </form>
-  </section>
+  </details>
 
   <!-- লাইভ পোস্ট ফিড হেডার -->
   <div class="feed-header">
@@ -69,234 +81,759 @@
     <span class="live-count" id="livePostCount">২ টি পোস্ট লাইভ আছে</span>
   </div>
 
-  <!-- এপ্রুভড পোস্ট লিস্ট (ডেমো ২টি পোস্ট) -->
-  <section class="posts-feed" id="postsFeed">
-
-    <!-- ডেমো পোস্ট ১ -->
-    <article class="social-card post-item" data-post-id="post-2026-1125-01" data-created-at="2026-11-25T10:00:00+06:00">
-      <div class="post-top">
-        <div class="author-meta">
-          <div class="author-avatar">নু</div>
-          <div>
-            <h3 class="author-name">নুসরাত জাহান লিজা</h3>
-            <span class="author-role">লেখিকা ও শিক্ষিকা</span>
-          </div>
-        </div>
-        <div class="post-time-info">
-          <span class="post-date">২৫ নভেম্বর ২০২৬</span>
-          <span class="days-left-badge">বাকি ২৪ দিন</span>
-        </div>
-      </div>
-
-      <div class="post-body">
-        <p>
-          শীতের এই হালকা কুয়াশাচ্ছন্ন সন্ধ্যায় এক কাপ গরম চায়ের সাথে নতুন একটি রহস্যগল্পের প্লট মাথায় ঘুরছে। গল্পের বাহারের পাঠকরা সবসময় যেভাবে ভালোবাসা ও গঠনমূলক মন্তব্য দিয়ে পাশে থাকেন, সেটাই নতুন কিছু লেখার সবচেয়ে বড় অনুপ্রেরণা। আপনারা সামনে কোন ধরনের গল্প বেশি পড়তে চান—পারিবারিক নাকি রোমান্টিক থ্রিলার?
-        </p>
-      </div>
-
-      <div class="post-bottom">
-        <button type="button" class="star-btn" data-id="post-2026-1125-01" aria-label="পোস্টটিতে স্টার দিন">
-          <span class="star-icon">☆</span>
-          <span class="star-label">স্টার দিন</span>
-          <span class="star-count" data-raw-count="28">২৮</span>
-        </button>
-        <span class="post-id-tag">#GB-01</span>
-      </div>
-    </article>
-
-    <!-- ডেমো পোস্ট ২ -->
-    <article class="social-card post-item" data-post-id="post-2026-1129-02" data-created-at="2026-11-29T18:30:00+06:00">
-      <div class="post-top">
-        <div class="author-meta">
-          <div class="author-avatar">না</div>
-          <div>
-            <h3 class="author-name">নাহিদ হাসান মেজবা</h3>
-            <span class="author-role">থ্রিলার গল্পকার</span>
-          </div>
-        </div>
-        <div class="post-time-info">
-          <span class="post-date">২৯ নভেম্বর ২০২৬</span>
-          <span class="days-left-badge">বাকি ২৮ দিন</span>
-        </div>
-      </div>
-
-      <div class="post-body">
-        <p>
-          ‘নিখোঁজ নথি – Case 17’ পড়ার পর অনেকেই ইনবক্সে জানতে চেয়েছেন পরের কেস কবে আসছে। খুব শীঘ্রই নতুন এক জটিল রহস্য নিয়ে হাজির হচ্ছি গল্পের বাহারে! পাঠকদের তীক্ষ্ণ বিশ্লেষণ আমাকে প্রতিবারই নতুন করে ভাবায়।
-        </p>
-      </div>
-
-      <div class="post-bottom">
-        <button type="button" class="star-btn" data-id="post-2026-1129-02" aria-label="পোস্টটিতে স্টার দিন">
-          <span class="star-icon">☆</span>
-          <span class="star-label">স্টার দিন</span>
-          <span class="star-count" data-raw-count="19">১৯</span>
-        </button>
-        <span class="post-id-tag">#GB-02</span>
-      </div>
-    </article>
-
-  </section>
+  <!-- এপ্রুভড পোস্ট লিস্ট -->
+  <section class="posts-feed" id="postsFeed"></section>
 
 </main>
 
 <div id="toast" role="status" aria-live="polite"></div>
+
+<div id="postCooldownModal" class="post-modal" aria-hidden="true">
+  <div class="post-modal-overlay"></div>
+
+  <div class="post-modal-box" role="dialog" aria-modal="true" aria-labelledby="postCooldownTitle">
+    <button type="button" class="post-modal-close" id="closePostCooldownModal" aria-label="বন্ধ করুন">×</button>
+
+    <div class="post-modal-icon">✓</div>
+
+    <h2 id="postCooldownTitle">পোস্ট ইতোমধ্যে সাবমিট করা হয়েছে</h2>
+
+    <p>
+      আপনি ইতোমধ্যে একটি পোস্ট সাবমিট করেছেন। সেই পোস্ট এপ্রুভাল এর ভিত্তিতে সাইটে প্রকাশ করা হবে।
+    </p>
+
+    <button type="button" class="post-modal-ok" id="postCooldownOk">
+      ঠিক আছে
+    </button>
+  </div>
+</div>
+
 <div id="footer"></div>
 
 <script>
-  // বাংলা সংখ্যায় রূপান্তর ফাংশন
+  const SOCIAL_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwU75Chu74PABjZ_GYXT4fGD6XTAU1KXA5sS7WnP7tdeOcxsPAMtyAjKiaPlCKzutDW/exec';
+  const POST_COOLDOWN_MS = 7 * 60 * 1000;
+  const POST_COOLDOWN_KEY = 'gb_social_post_submitted_at';
+
   function toBanglaNumber(num) {
     const banglaDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
     return String(num).replace(/\d/g, d => banglaDigits[d]);
   }
 
-  // টোস্ট মেসেজ দেখানোর ফাংশন
   function showToast(message) {
     const toast = document.getElementById('toast');
     toast.textContent = message;
     toast.classList.add('show');
+
     clearTimeout(window._toastTimer);
+
     window._toastTimer = setTimeout(() => {
       toast.classList.remove('show');
     }, 3200);
   }
 
-  // কুকি সেট ও রিড করার হেল্পার (ব্রাউজার কুকির মাধ্যমে ১ বার স্টার সীমাবদ্ধতা)
   function setCookie(name, value, days) {
     const d = new Date();
     d.setTime(d.getTime() + (days * 24 * 60 * 60 * 1000));
-    document.cookie = `${name}=${encodeURIComponent(value)};expires=${d.toUTCString()};path=/;SameSite=Lax`;
+
+    document.cookie =
+      `${name}=${encodeURIComponent(value)};expires=${d.toUTCString()};path=/;SameSite=Lax`;
   }
 
   function getCookie(name) {
-    const prefix = name + "=";
+    const prefix = name + '=';
     const parts = document.cookie.split(';');
+
     for (let c of parts) {
       c = c.trim();
+
       if (c.indexOf(prefix) === 0) {
         return decodeURIComponent(c.substring(prefix.length));
       }
     }
+
     return null;
   }
 
-  function hasStarredPost(postId) {
-    const starredList = (getCookie('gb_starred_posts') || '').split(',').filter(Boolean);
-    return starredList.includes(postId);
+
+
+  function containsLink(text) {
+    const value = String(text || '');
+
+    const linkPattern =
+      /(?:https?:\/\/|www\.|ftp:\/\/|mailto:|t\.me\/|bit\.ly\/|tinyurl\.com\/|(?:[a-z0-9-]+\.)+(?:com|net|org|bd|xyz|me|info|io|co)(?:\/|$))/i;
+
+    return linkPattern.test(value);
   }
 
-  function markPostAsStarred(postId) {
-    const starredList = (getCookie('gb_starred_posts') || '').split(',').filter(Boolean);
-    if (!starredList.includes(postId)) {
-      starredList.push(postId);
-      setCookie('gb_starred_posts', starredList.join(','), 35);
+  function getPostCooldownRemaining() {
+    const submittedAt =
+      parseInt(localStorage.getItem(POST_COOLDOWN_KEY) || '0', 10);
+
+    if (!submittedAt) {
+      return 0;
     }
+
+    const remaining =
+      POST_COOLDOWN_MS - (Date.now() - submittedAt);
+
+    return remaining > 0 ? remaining : 0;
   }
 
-  // পেন্ডিং স্টার কিউ (পরবর্তীতে বট/পুশ সিস্টেমে পাঠানোর জন্য জমা থাকবে)
-  function queueStarForSync(postId) {
-    const pendingStars = JSON.parse(localStorage.getItem('gb_pending_stars') || '{}');
-    pendingStars[postId] = (pendingStars[postId] || 0) + 1;
-    localStorage.setItem('gb_pending_stars', JSON.stringify(pendingStars));
+  function showPostCooldownModal() {
+    const modal = document.getElementById('postCooldownModal');
+
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+  }
+
+  function closePostCooldownModal() {
+    const modal = document.getElementById('postCooldownModal');
+
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+
     const textarea = document.getElementById('postContent');
     const charCountEl = document.getElementById('charCount');
     const form = document.getElementById('socialPostForm');
+    const submitBtn = document.getElementById('submitPostBtn');
     const postsFeed = document.getElementById('postsFeed');
+    const livePostCount = document.getElementById('livePostCount');
 
-    // অক্ষর গণনা
+    /*
+     * Browser ID
+     * একই ব্রাউজার থেকে একই পোস্টে একাধিক Star আটকাতে ব্যবহৃত হবে।
+     */
+    function getBrowserId() {
+      const key = 'gb_social_browser_id';
+      let browserId = localStorage.getItem(key);
+
+      if (!browserId) {
+        browserId =
+          'br_' +
+          Date.now() +
+          '_' +
+          Math.random().toString(36).substring(2, 12);
+
+        localStorage.setItem(key, browserId);
+      }
+
+      return browserId;
+    }
+
+    /*
+     * HTML নিরাপদ করার জন্য
+     */
+    function escapeHtml(value) {
+      return String(value || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    /*
+     * বাংলা তারিখ
+     */
+    function formatBanglaDate(dateValue) {
+      const date = new Date(dateValue);
+
+      if (isNaN(date.getTime())) {
+        return '';
+      }
+
+      const months = [
+        'জানুয়ারি',
+        'ফেব্রুয়ারি',
+        'মার্চ',
+        'এপ্রিল',
+        'মে',
+        'জুন',
+        'জুলাই',
+        'আগস্ট',
+        'সেপ্টেম্বর',
+        'অক্টোবর',
+        'নভেম্বর',
+        'ডিসেম্বর'
+      ];
+
+      return (
+        toBanglaNumber(date.getDate()) +
+        ' ' +
+        months[date.getMonth()] +
+        ' ' +
+        toBanglaNumber(date.getFullYear())
+      );
+    }
+
+    /*
+     * পোস্টের মেয়াদ শেষ হতে কতদিন বাকি
+     */
+    function getDaysLeft(expiresAt) {
+      const expiry = new Date(expiresAt).getTime();
+
+      if (isNaN(expiry)) {
+        return 0;
+      }
+
+      const diffMs = expiry - Date.now();
+
+      if (diffMs <= 0) {
+        return 0;
+      }
+
+      return Math.ceil(
+        diffMs / (1000 * 60 * 60 * 24)
+      );
+    }
+
+    /*
+     * LocalStorage-এ Star করা পোস্ট সংরক্ষণ
+     */
+    function hasStarredPost(postId) {
+      const starredList =
+        JSON.parse(
+          localStorage.getItem('gb_social_starred_posts') || '[]'
+        );
+
+      return starredList.includes(postId);
+    }
+
+    function markPostAsStarred(postId) {
+      const starredList =
+        JSON.parse(
+          localStorage.getItem('gb_social_starred_posts') || '[]'
+        );
+
+      if (!starredList.includes(postId)) {
+        starredList.push(postId);
+
+        localStorage.setItem(
+          'gb_social_starred_posts',
+          JSON.stringify(starredList)
+        );
+      }
+    }
+
+    /*
+     * একটি Social Post Card তৈরি
+     */
+    function createPostCard(post) {
+      const postId = escapeHtml(post.postId);
+      const name = escapeHtml(post.name);
+      const role = escapeHtml(post.role);
+      const content = escapeHtml(post.content);
+
+      const daysLeft = getDaysLeft(post.expiresAt);
+
+      if (daysLeft <= 0) {
+        return null;
+      }
+
+      const rawStars =
+        parseInt(post.stars, 10) || 0;
+
+      const firstLetter =
+        String(post.name || 'গ')
+          .trim()
+          .charAt(0) || 'গ';
+
+      const starred =
+        hasStarredPost(post.postId);
+
+      const article = document.createElement('article');
+
+      article.className = 'social-card post-item';
+
+      article.setAttribute(
+        'data-post-id',
+        post.postId
+      );
+
+      article.setAttribute(
+        'data-created-at',
+        post.createdAt || ''
+      );
+
+      article.innerHTML = `
+        <div class="post-top">
+
+          <div class="author-meta">
+
+            <div class="author-avatar">
+              ${escapeHtml(firstLetter)}
+            </div>
+
+            <div>
+              <h3 class="author-name">
+                ${name}
+              </h3>
+
+              <span class="author-role">
+                ${role || 'পাঠক'}
+              </span>
+            </div>
+
+          </div>
+
+          <div class="post-time-info">
+
+            <span class="post-date">
+              ${formatBanglaDate(post.createdAt)}
+            </span>
+
+            <span class="days-left-badge">
+              বাকি ${toBanglaNumber(daysLeft)} দিন
+            </span>
+
+          </div>
+
+        </div>
+
+        <div class="post-body">
+          <p>${content}</p>
+        </div>
+
+        <div class="post-bottom">
+
+          <button
+            type="button"
+            class="star-btn${starred ? ' starred' : ''}"
+            data-id="${postId}"
+            aria-label="পোস্টটিতে স্টার দিন"
+            ${starred ? 'aria-pressed="true"' : 'aria-pressed="false"'}>
+
+            <span class="star-icon">
+              ${starred ? '★' : '☆'}
+            </span>
+
+            <span class="star-label">
+              ${starred ? 'স্টার দিয়েছেন' : 'স্টার দিন'}
+            </span>
+
+            <span
+              class="star-count"
+              data-raw-count="${rawStars}">
+              ${toBanglaNumber(rawStars)}
+            </span>
+
+          </button>
+
+          <span class="post-id-tag">
+            #${escapeHtml(String(post.postId).replace(/^sp_/, 'GB-'))}
+          </span>
+
+        </div>
+      `;
+
+      return article;
+    }
+
+    /*
+     * Social Posts JSON থেকে পোস্ট লোড
+     */
+    async function loadSocialPosts() {
+      try {
+
+        livePostCount.textContent =
+          'পোস্ট লোড হচ্ছে...';
+
+        const response = await fetch(
+          '/social/social-posts.json?ts=' + Date.now(),
+          {
+            cache: 'no-store'
+          }
+        );
+
+        if (!response.ok) {
+          throw new Error(
+            'Social Posts JSON load failed: ' +
+            response.status
+          );
+        }
+
+        const posts = await response.json();
+
+        if (!Array.isArray(posts)) {
+          throw new Error(
+            'Social Posts data একটি array নয়।'
+          );
+        }
+
+        postsFeed.innerHTML = '';
+
+        let visibleCount = 0;
+
+        posts.forEach(post => {
+          const card = createPostCard(post);
+
+          if (!card) {
+            return;
+          }
+
+          postsFeed.appendChild(card);
+          visibleCount++;
+        });
+
+        livePostCount.textContent =
+          `${toBanglaNumber(visibleCount)} টি পোস্ট লাইভ আছে`;
+
+        if (visibleCount === 0) {
+          postsFeed.innerHTML = `
+            <div class="social-card post-item">
+              <div class="post-body">
+                <p style="text-align:center;">
+                  এই মুহূর্তে কোনো Approved পোস্ট নেই।
+                </p>
+              </div>
+            </div>
+          `;
+        }
+
+        initializeStarButtons();
+
+      } catch (error) {
+
+        console.error(
+          'Social Posts Load Error:',
+          error
+        );
+
+        livePostCount.textContent =
+          'পোস্ট লোড করা যায়নি';
+
+        postsFeed.innerHTML = `
+          <div class="social-card post-item">
+            <div class="post-body">
+              <p style="text-align:center;">
+                পোস্ট লোড করতে সমস্যা হয়েছে। কিছুক্ষণ পর আবার চেষ্টা করুন।
+              </p>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    /*
+     * Star Button চালু করা
+     */
+    function initializeStarButtons() {
+      document
+        .querySelectorAll('.star-btn')
+        .forEach(btn => {
+
+          const postId =
+            btn.getAttribute('data-id');
+
+          const countEl =
+            btn.querySelector('.star-count');
+
+          const iconEl =
+            btn.querySelector('.star-icon');
+
+          const labelEl =
+            btn.querySelector('.star-label');
+
+          btn.addEventListener('click', async () => {
+
+            if (!postId) {
+              return;
+            }
+
+            if (hasStarredPost(postId)) {
+
+              showToast(
+                'আপনি ইতোমধ্যে এই পোস্টে স্টার দিয়েছেন!'
+              );
+
+              return;
+            }
+
+            btn.disabled = true;
+
+            const oldLabel =
+              labelEl.textContent;
+
+            labelEl.textContent =
+              'যুক্ত হচ্ছে...';
+
+            try {
+
+              const payload = {
+                action: 'social_star',
+                postId: postId,
+                browserId: getBrowserId()
+              };
+
+              const response =
+                await fetch(
+                  SOCIAL_APPS_SCRIPT_URL,
+                  {
+                    method: 'POST',
+                    headers: {
+                      'Content-Type':
+                        'text/plain;charset=utf-8'
+                    },
+                    body: JSON.stringify(payload)
+                  }
+                );
+
+              const result =
+                await response.json();
+
+              /*
+               * Backend যদি বলে আগে থেকেই Star করা আছে
+               */
+              if (!result.success) {
+
+                if (result.alreadyStarred) {
+
+                  markPostAsStarred(postId);
+
+                  btn.classList.add('starred');
+
+                  btn.setAttribute(
+                    'aria-pressed',
+                    'true'
+                  );
+
+                  iconEl.textContent = '★';
+
+                  labelEl.textContent =
+                    'স্টার দিয়েছেন';
+
+                  countEl.textContent =
+                    toBanglaNumber(
+                      parseInt(result.stars, 10) || 0
+                    );
+
+                  showToast(
+                    'আপনি এই পোস্টে ইতোমধ্যে স্টার দিয়েছেন।'
+                  );
+
+                  return;
+                }
+
+                throw new Error(
+                  result.message ||
+                  'Star দেওয়া যায়নি।'
+                );
+              }
+
+              /*
+               * সফল Star
+               */
+              markPostAsStarred(postId);
+
+              btn.classList.add('starred');
+
+              btn.setAttribute(
+                'aria-pressed',
+                'true'
+              );
+
+              iconEl.textContent = '★';
+
+              labelEl.textContent =
+                'স্টার দিয়েছেন';
+
+              countEl.setAttribute(
+                'data-raw-count',
+                String(result.stars)
+              );
+
+              countEl.textContent =
+                toBanglaNumber(
+                  parseInt(result.stars, 10) || 0
+                );
+
+              showToast(
+                'ধন্যবাদ! আপনার স্টারটি যুক্ত হয়েছে।'
+              );
+
+            } catch (error) {
+
+              console.error(
+                'Social Star Error:',
+                error
+              );
+
+              labelEl.textContent =
+                oldLabel;
+
+              showToast(
+                error.message ||
+                'স্টার দিতে সমস্যা হয়েছে। আবার চেষ্টা করুন।'
+              );
+
+            } finally {
+
+              if (!hasStarredPost(postId)) {
+                btn.disabled = false;
+              }
+            }
+          });
+        });
+    }
+
+    /*
+     * পোস্টের অক্ষর গণনা
+     */
     textarea.addEventListener('input', () => {
-      charCountEl.textContent = toBanglaNumber(textarea.value.length);
+      charCountEl.textContent =
+        toBanglaNumber(textarea.value.length);
     });
 
-    // ৩০ দিনের মেয়াদ যাচাই ও বাকি দিন হিসাব
-    const now = new Date();
-    let visibleCount = 0;
-
-    document.querySelectorAll('.post-item').forEach(card => {
-      const createdStr = card.getAttribute('data-created-at');
-      if (createdStr) {
-        const createdDate = new Date(createdStr);
-        const expiryDate = new Date(createdDate.getTime() + 30 * 24 * 60 * 60 * 1000);
-        const diffMs = expiryDate - now;
-        const daysLeft = Math.ceil(diffMs / (1000 * 60 * 60 * 24));
-
-        if (daysLeft <= 0) {
-          card.remove();
-          return;
-        }
-        const badge = card.querySelector('.days-left-badge');
-        if (badge) {
-          badge.textContent = `বাকি ${toBanglaNumber(daysLeft)} দিন`;
-        }
+    /*
+     * পোস্টের মধ্যে কোনো লিংক থাকলে
+     * submit-এর আগেই আটকানো হবে।
+     */
+    textarea.addEventListener('input', () => {
+      if (containsLink(textarea.value)) {
+        textarea.setCustomValidity(
+          'পোস্টের মধ্যে কোনো লিংক দেওয়া যাবে না।'
+        );
+      } else {
+        textarea.setCustomValidity('');
       }
-      visibleCount++;
     });
 
-    document.getElementById('livePostCount').textContent = `${toBanglaNumber(visibleCount)} টি পোস্ট লাইভ আছে`;
+    /*
+     * Modal controls
+     */
+    document
+      .getElementById('closePostCooldownModal')
+      .addEventListener('click', closePostCooldownModal);
 
-    // স্টার বাটন ইনিশিয়ালাইজ ও ক্লিক হ্যান্ডলার
-    document.querySelectorAll('.star-btn').forEach(btn => {
-      const postId = btn.getAttribute('data-id');
-      const countEl = btn.querySelector('.star-count');
-      const iconEl = btn.querySelector('.star-icon');
-      const labelEl = btn.querySelector('.star-label');
-      let rawCount = parseInt(countEl.getAttribute('data-raw-count') || '0', 10);
+    document
+      .getElementById('postCooldownOk')
+      .addEventListener('click', closePostCooldownModal);
 
-      if (hasStarredPost(postId)) {
-        btn.classList.add('starred');
-        iconEl.textContent = '★';
-        labelEl.textContent = 'স্টার দিয়েছেন';
-      }
+    document
+      .querySelector('#postCooldownModal .post-modal-overlay')
+      .addEventListener('click', closePostCooldownModal);
 
-      btn.addEventListener('click', () => {
-        if (hasStarredPost(postId)) {
-          showToast('আপনি ইতোমধ্যে এই পোস্টে স্টার দিয়েছেন!');
-          return;
-        }
-
-        rawCount += 1;
-        countEl.setAttribute('data-raw-count', rawCount);
-        countEl.textContent = toBanglaNumber(rawCount);
-        btn.classList.add('starred');
-        iconEl.textContent = '★';
-        labelEl.textContent = 'স্টার দিয়েছেন';
-
-        markPostAsStarred(postId);
-        queueStarForSync(postId);
-        showToast('ধন্যবাদ! আপনার স্টারটি যুক্ত হয়েছে।');
-      });
-    });
-
-    // পোস্ট সাবমিট ইভেন্ট (টেলিগ্রাম বট ইন্টিগ্রেশনের জন্য প্রস্তুত পেলোড)
+    /*
+     * পোস্ট submit
+     */
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const name = document.getElementById('authorName').value.trim();
-      const role = document.getElementById('authorRole').value.trim();
-      const content = textarea.value.trim();
+
+      /*
+       * ৭ মিনিটের cooldown
+       */
+      if (getPostCooldownRemaining() > 0) {
+        showPostCooldownModal();
+        return;
+      }
+
+      const name =
+        document.getElementById('authorName').value.trim();
+
+      const role =
+        document.getElementById('authorRole').value.trim();
+
+      const content =
+        textarea.value.trim();
 
       if (!name || !role || !content) {
         showToast('অনুগ্রহ করে সবগুলো ঘর পূরণ করুন।');
         return;
       }
 
-      const payload = {
-        name,
-        role,
-        content,
-        submittedAt: new Date().toISOString(),
-        ttlDays: 30
-      };
+      /*
+       * Link নিষেধ
+       */
+      if (
+        containsLink(name) ||
+        containsLink(role) ||
+        containsLink(content)
+      ) {
+        showToast('পোস্টের মধ্যে কোনো লিংক দেওয়া যাবে না।');
+        return;
+      }
 
-      // এখানে আপনার টেলিগ্রাম বট API / Worker এন্ডপয়েন্ট যুক্ত হবে
-      console.log('Telegram Approval Payload:', payload);
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'পাঠানো হচ্ছে...';
 
-      showToast('আপনার পোস্টটি অ্যাডমিন এপ্রুভালের জন্য পাঠানো হয়েছে!');
-      form.reset();
-      charCountEl.textContent = '০';
+      try {
+
+        const payload = {
+          action: 'social_post',
+          name: name,
+          role: role,
+          content: content
+        };
+
+        const response =
+          await fetch(
+            SOCIAL_APPS_SCRIPT_URL,
+            {
+              method: 'POST',
+              headers: {
+                'Content-Type':
+                  'text/plain;charset=utf-8'
+              },
+              body: JSON.stringify(payload)
+            }
+          );
+
+        const result =
+          await response.json();
+
+        if (!result.success) {
+          throw new Error(
+            result.message ||
+            'পোস্ট সাবমিট করা যায়নি।'
+          );
+        }
+
+        /*
+         * সফল submit-এর পর ৭ মিনিটের cooldown শুরু
+         */
+        localStorage.setItem(
+          POST_COOLDOWN_KEY,
+          String(Date.now())
+        );
+
+        form.reset();
+
+        charCountEl.textContent = '০';
+
+        showToast(
+          'আপনার পোস্টটি অ্যাডমিন এপ্রুভালের জন্য পাঠানো হয়েছে!'
+        );
+
+      } catch (error) {
+
+        console.error(
+          'Social post submit error:',
+          error
+        );
+
+        showToast(
+          error.message ||
+          'পোস্ট সাবমিট করতে সমস্যা হয়েছে। আবার চেষ্টা করুন।'
+        );
+
+      } finally {
+
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'পোস্ট পাঠান →';
+      }
     });
+
+    /*
+     * পেজ লোড হলে Approved Social Posts আনবে
+     */
+    loadSocialPosts();
+
   });
 </script>
 
