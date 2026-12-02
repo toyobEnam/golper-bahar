@@ -60,13 +60,20 @@ async function runSync() {
       throw new Error('socialPosts একটি array নয়।');
     }
 
+    if (!Array.isArray(data.publishedStarDeltas)) {
+      throw new Error('publishedStarDeltas একটি array নয়।');
+    }
+
     const approvedComments = data.approvedComments;
     const storyStats = data.storyStats;
     const socialPosts = data.socialPosts;
+    const publishedStarDeltas = data.publishedStarDeltas;
 
-    // ৩. Approved Social Posts দিয়ে সম্পূর্ণ নতুন social-posts.json তৈরি
-    // Apps Script শুধু Approved এবং মেয়াদ শেষ না হওয়া পোস্ট পাঠায়।
-    // তাই প্রতিটি sync-এ সম্পূর্ণ নতুন JSON লেখা হবে।
+    let hasChanges = false;
+
+    // ৩. Social Posts JSON merge
+    // নতুন Approved post যোগ হবে।
+    // পুরোনো published post JSON থেকে কখনো মুছে ফেলা হবে না।
     const socialPostsPath = path.join(
       process.cwd(),
       'social',
@@ -75,15 +82,120 @@ async function runSync() {
 
     fs.mkdirSync(path.dirname(socialPostsPath), { recursive: true });
 
-    fs.writeFileSync(
-      socialPostsPath,
-      JSON.stringify(socialPosts, null, 2) + '\n',
-      'utf8'
-    );
+    let existingSocialPosts = [];
 
-    console.log(
-      `Approved Social Posts থেকে ${socialPosts.length}টি পোস্ট নিয়ে social/social-posts.json নতুন করে তৈরি হয়েছে।`
-    );
+    if (fs.existsSync(socialPostsPath)) {
+      const existingContent = fs.readFileSync(
+        socialPostsPath,
+        'utf8'
+      ).trim();
+
+      if (existingContent) {
+        const parsedSocialPosts = JSON.parse(existingContent);
+
+        if (!Array.isArray(parsedSocialPosts)) {
+          throw new Error('social/social-posts.json একটি array নয়।');
+        }
+
+        existingSocialPosts = parsedSocialPosts;
+      }
+    }
+
+    const socialPostMap = new Map();
+
+    existingSocialPosts.forEach(post => {
+      const postId = String(post.postId || '').trim();
+
+      if (postId) {
+        socialPostMap.set(postId, {
+          ...post,
+          stars: parseInt(post.stars, 10) || 0
+        });
+      }
+    });
+
+    // নতুন Approved post JSON-এ যোগ হবে
+    for (const post of socialPosts) {
+      const postId = String(post.postId || '').trim();
+
+      if (!postId) {
+        continue;
+      }
+
+      const incomingStars =
+        parseInt(post.stars, 10) || 0;
+
+      if (socialPostMap.has(postId)) {
+        const existingPost = socialPostMap.get(postId);
+
+        existingPost.name = post.name;
+        existingPost.role = post.role;
+        existingPost.content = post.content;
+        existingPost.createdAt = post.createdAt;
+        existingPost.expiresAt = post.expiresAt;
+      } else {
+        socialPostMap.set(postId, {
+          postId: postId,
+          name: post.name,
+          role: post.role,
+          content: post.content,
+          createdAt: post.createdAt,
+          expiresAt: post.expiresAt,
+          stars: incomingStars
+        });
+      }
+    }
+
+    // ইতোমধ্যে publish হওয়া post-এর নতুন Star delta
+    // পুরোনো JSON total-এর সঙ্গে যোগ হবে।
+    for (const delta of publishedStarDeltas) {
+      const postId = String(delta.postId || '').trim();
+      const deltaStars = parseInt(delta.stars, 10) || 0;
+
+      if (!postId || deltaStars <= 0) {
+        continue;
+      }
+
+      if (!socialPostMap.has(postId)) {
+        console.warn(
+          `Published Star delta পাওয়া গেছে, কিন্তু JSON-এ post নেই: ${postId}`
+        );
+        continue;
+      }
+
+      const existingPost = socialPostMap.get(postId);
+
+      existingPost.stars =
+        (parseInt(existingPost.stars, 10) || 0) +
+        deltaStars;
+    }
+
+    const mergedSocialPosts =
+      Array.from(socialPostMap.values());
+
+    const oldSocialJson =
+      JSON.stringify(existingSocialPosts, null, 2) + '\n';
+
+    const newSocialJson =
+      JSON.stringify(mergedSocialPosts, null, 2) + '\n';
+
+    if (oldSocialJson !== newSocialJson) {
+      fs.writeFileSync(
+        socialPostsPath,
+        newSocialJson,
+        'utf8'
+      );
+
+      hasChanges = true;
+
+      console.log(
+        `social/social-posts.json আপডেট হয়েছে। মোট ${mergedSocialPosts.length}টি পোস্ট আছে।`
+      );
+    } else {
+      console.log(
+        `social/social-posts.json-এ নতুন পরিবর্তন নেই। মোট ${mergedSocialPosts.length}টি পোস্ট আছে।`
+      );
+    }
 
     // ৪. Ads Control থেকে পাওয়া অফার দিয়ে সম্পূর্ণ নতুন offers.json তৈরি
     if (!Array.isArray(data.offers)) {
@@ -114,7 +226,6 @@ async function runSync() {
     console.log(`মোট গল্পের স্ট্যাটস: ${storyStats.length}`);
     console.log(`মোট Approved Social Posts: ${socialPosts.length}`);
 
-    let hasChanges = false;
     const syncedCommentIds = [];
     const syncedStoryStats = [];
 
@@ -266,6 +377,11 @@ async function runSync() {
     // Sheet থেকে মুছে ফেলতে হবে, সেগুলো temporary file-এ রাখা হচ্ছে।
     const cleanupFile = path.join(process.cwd(), '.sync-comment-ids.json');
     const storyStatsCleanupFile = path.join(process.cwd(), '.sync-story-stats.json');
+    const socialPostsCleanupFile = path.join(process.cwd(), '.sync-social-posts.json');
+    const publishedStarsCleanupFile = path.join(
+      process.cwd(),
+      '.sync-published-star-deltas.json'
+    );
 
     if (syncedCommentIds.length > 0) {
       fs.writeFileSync(
@@ -293,6 +409,50 @@ async function runSync() {
       );
     } else {
       console.log("Cleanup করার মতো কোনো StoryStats row পাওয়া যায়নি।");
+    }
+
+    // SocialPosts cleanup data
+    if (socialPosts.length > 0) {
+      const socialCleanupData = socialPosts
+        .map(post => ({
+          postId: String(post.postId || '').trim(),
+          syncedStars: parseInt(post.stars, 10) || 0
+        }))
+        .filter(item => item.postId);
+
+      fs.writeFileSync(
+        socialPostsCleanupFile,
+        JSON.stringify(socialCleanupData, null, 2),
+        'utf8'
+      );
+
+      console.log(
+        `SocialPosts cleanup-এর জন্য ${socialCleanupData.length}টি post প্রস্তুত করা হয়েছে।`
+      );
+    } else {
+      console.log("Cleanup করার মতো কোনো Social Post পাওয়া যায়নি।");
+    }
+
+    // Published Social Star delta cleanup data
+    if (publishedStarDeltas.length > 0) {
+      const publishedStarsCleanupData = publishedStarDeltas
+        .map(item => ({
+          postId: String(item.postId || '').trim(),
+          syncedStars: parseInt(item.stars, 10) || 0
+        }))
+        .filter(item => item.postId && item.syncedStars > 0);
+
+      fs.writeFileSync(
+        publishedStarsCleanupFile,
+        JSON.stringify(publishedStarsCleanupData, null, 2),
+        'utf8'
+      );
+
+      console.log(
+        `Published Social Star cleanup-এর জন্য ${publishedStarsCleanupData.length}টি post প্রস্তুত করা হয়েছে।`
+      );
+    } else {
+      console.log("Cleanup করার মতো কোনো Published Social Star delta নেই।");
     }
 
     if (!hasChanges) {
