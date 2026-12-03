@@ -49,8 +49,8 @@
           </div>
 
           <div class="form-group">
-            <label for="authorRole">পদবী / পরিচয় *</label>
-            <input type="text" id="authorRole" name="authorRole" placeholder="যেমন: নিয়মিত পাঠক / গল্পকার" maxlength="80" required>
+            <label for="authorRole">পদবী / পরিচয় (ঐচ্ছিক)</label>
+            <input type="text" id="authorRole" name="authorRole" placeholder="যেমন: নিয়মিত পাঠক / গল্পকার" maxlength="80">
           </div>
         </div>
 
@@ -668,10 +668,13 @@
 
             try {
 
+              refreshDailyStarHistory();
+              const currentCycleDate = localStorage.getItem('gb_social_star_reset_date') || '';
+
               const payload = {
                 action: 'social_star',
                 postId: postId,
-                browserId: getBrowserId()
+                browserId: getBrowserId() + '_' + currentCycleDate
               };
 
               const response =
@@ -690,7 +693,7 @@
               const result =
                 await response.json();
 
-              /*
+/*
                * Backend যদি বলে আগে থেকেই Star করা আছে
                */
               if (!result.success) {
@@ -711,18 +714,12 @@
                   labelEl.textContent =
                     'স্টার দিয়েছেন';
 
-                  countEl.textContent =
-                    toBanglaNumber(
-                      parseInt(result.stars, 10) || 0
-                    );
-
                   showToast(
                     'আপনি এই পোস্টে ইতোমধ্যে স্টার দিয়েছেন।'
                   );
 
                   return;
                 }
-
                 throw new Error(
                   result.message ||
                   'Star দেওয়া যায়নি।'
@@ -862,8 +859,8 @@
       const content =
         textarea.value.trim();
 
-      if (!name || !role || !content) {
-        showToast('অনুগ্রহ করে সবগুলো ঘর পূরণ করুন।');
+      if (!name || !content) {
+        showToast('অনুগ্রহ করে আপনার নাম এবং পোস্ট লিখুন।');
         return;
       }
 

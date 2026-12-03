@@ -136,7 +136,7 @@ async function runSync() {
           content: post.content,
           createdAt: post.createdAt,
           expiresAt: post.expiresAt,
-          stars: incomingStars
+          stars: 0
         });
       }
     }
@@ -190,8 +190,13 @@ async function runSync() {
         pendingStars;
     }
 
+const nowMs = Date.now();
     const mergedSocialPosts =
-      Array.from(socialPostMap.values());
+      Array.from(socialPostMap.values()).filter(post => {
+        if (!post.expiresAt) return false;
+        const expiryMs = new Date(post.expiresAt).getTime();
+        return !isNaN(expiryMs) && expiryMs > nowMs;
+      });
 
     const oldSocialJson =
       JSON.stringify(existingSocialPosts, null, 2) + '\n';
