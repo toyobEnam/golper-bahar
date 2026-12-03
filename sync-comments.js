@@ -121,14 +121,16 @@ async function runSync() {
         parseInt(post.stars, 10) || 0;
 
       if (socialPostMap.has(postId)) {
-        const existingPost = socialPostMap.get(postId);
+        if (!post.onlyStars) {
+          const existingPost = socialPostMap.get(postId);
 
-        existingPost.name = post.name;
-        existingPost.role = post.role;
-        existingPost.content = post.content;
-        existingPost.createdAt = post.createdAt;
-        existingPost.expiresAt = post.expiresAt;
-      } else {
+          existingPost.name = post.name;
+          existingPost.role = post.role;
+          existingPost.content = post.content;
+          existingPost.createdAt = post.createdAt;
+          existingPost.expiresAt = post.expiresAt;
+        }
+      } else if (!post.onlyStars) {
         socialPostMap.set(postId, {
           postId: postId,
           name: post.name,
