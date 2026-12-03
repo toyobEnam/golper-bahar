@@ -49,7 +49,7 @@ jobs:
           fi
 
       - name: Remove Successfully Synced Comments, Story Stats and Social Posts from Google Sheet
-        if: ${{ steps.push_changes.outputs.push_success == 'true' && (hashFiles('.sync-comment-ids.json') != '' || hashFiles('.sync-story-stats.json') != '' || hashFiles('.sync-social-posts.json') != '' || hashFiles('.sync-published-star-deltas.json') != '') }}
+        if: ${{ steps.push_changes.outputs.push_success == 'true' && (hashFiles('.sync-comment-ids.json') != '' || hashFiles('.sync-story-stats.json') != '' || hashFiles('.sync-social-posts.json') != '') }}
         env:
           SYNC_SECRET: ${{ secrets.SYNC_SECRET }}
           APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbwU75Chu74PABjZ_GYXT4fGD6XTAU1KXA5sS7WnP7tdeOcxsPAMtyAjKiaPlCKzutDW/exec"
@@ -74,18 +74,9 @@ jobs:
             SOCIAL_POSTS="[]"
           fi
 
-          if [ -f ".sync-published-star-deltas.json" ]; then
-            PUBLISHED_STAR_DELTAS=$(cat .sync-published-star-deltas.json)
-          else
-            PUBLISHED_STAR_DELTAS="[]"
-          fi
-
-          echo "Published Star cleanup data:"
-          echo "$PUBLISHED_STAR_DELTAS"
-
           RESPONSE=$(curl -L -s "$APPS_SCRIPT_URL" \
             -H "Content-Type: application/json" \
-            -d "{\"action\":\"cleanupSyncedComments\",\"secret\":\"$SYNC_SECRET\",\"commentIds\":$COMMENT_IDS,\"storyStats\":$STORY_STATS,\"socialPosts\":$SOCIAL_POSTS,\"publishedStarDeltas\":$PUBLISHED_STAR_DELTAS}")
+            -d "{\"action\":\"cleanupSyncedComments\",\"secret\":\"$SYNC_SECRET\",\"commentIds\":$COMMENT_IDS,\"storyStats\":$STORY_STATS,\"socialPosts\":$SOCIAL_POSTS,\"socialStars\":$SOCIAL_POSTS}")
 
           echo "Apps Script response:"
           echo "$RESPONSE"
@@ -95,12 +86,12 @@ jobs:
             exit 1
           }
 
-          CLEARED_STARS=$(echo "$RESPONSE" | sed -n 's/.*"clearedPublishedStars":\([0-9]*\).*/\1/p')
+          DELETED_STARS=$(echo "$RESPONSE" | sed -n 's/.*"deletedSocialStars":\([0-9]*\).*/\1/p')
 
-          if [ -n "$CLEARED_STARS" ]; then
-            echo "Published Social Star cleanup সফল: ${CLEARED_STARS}টি Star clear করা হয়েছে।"
+          if [ -n "$DELETED_STARS" ]; then
+            echo "Social Star cleanup সফল: ${DELETED_STARS}টি pending Star record delete করা হয়েছে।"
           else
-            echo "Published Social Star cleanup response-এ count পাওয়া যায়নি।"
+            echo "Social Star cleanup response-এ count পাওয়া যায়নি।"
           fi
 
-          echo "Google Sheet থেকে synced comments, StoryStats এবং Social Star data cleanup সফলভাবে সম্পন্ন হয়েছে।"
+          echo "Google Sheet থেকে synced comments, StoryStats এবং pending Social Star data cleanup সফলভাবে সম্পন্ন হয়েছে।"
