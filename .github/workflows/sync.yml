@@ -2,8 +2,8 @@ name: Sync Comments, Story Stats and Social Posts
 
 on:
   schedule:
-    # বাংলাদেশ সময় রাত ১২টা, ভোর ৪টা, সকাল ৮টা, দুপুর ১২টা, বিকেল ৪টা ও রাত ৮টায় স্বয়ংক্রিয়ভাবে চলবে (UTC 18:00, 22:00, 02:00, 06:00, 10:00, 14:00)
-    - cron: '0 2,6,10,14,18,22 * * *'
+    # বাংলাদেশ সময় রাত ১২টা ৭ মিনিট, ভোর ৪টা ৭ মিনিট, সকাল ৮টা ৭ মিনিট, দুপুর ১২টা ৭ মিনিট, বিকেল ৪টা ৭ মিনিট ও রাত ৮টা ৭ মিনিটে স্বয়ংক্রিয়ভাবে চলবে (UTC 18:07, 22:07, 02:07, 06:07, 10:07, 14:07)
+    - cron: '7 2,6,10,14,18,22 * * *'
   workflow_dispatch: # রিপোজিটরি থেকে ম্যানুয়ালি রান করার বাটন
 
 permissions:
@@ -80,6 +80,9 @@ jobs:
             PUBLISHED_STAR_DELTAS="[]"
           fi
 
+          echo "Published Star cleanup data:"
+          echo "$PUBLISHED_STAR_DELTAS"
+
           RESPONSE=$(curl -L -s "$APPS_SCRIPT_URL" \
             -H "Content-Type: application/json" \
             -d "{\"action\":\"cleanupSyncedComments\",\"secret\":\"$SYNC_SECRET\",\"commentIds\":$COMMENT_IDS,\"storyStats\":$STORY_STATS,\"socialPosts\":$SOCIAL_POSTS,\"publishedStarDeltas\":$PUBLISHED_STAR_DELTAS}")
@@ -92,4 +95,12 @@ jobs:
             exit 1
           }
 
-          echo "Google Sheet থেকে synced comments এবং StoryStats সফলভাবে মুছে ফেলা হয়েছে।"
+          CLEARED_STARS=$(echo "$RESPONSE" | sed -n 's/.*"clearedPublishedStars":\([0-9]*\).*/\1/p')
+
+          if [ -n "$CLEARED_STARS" ]; then
+            echo "Published Social Star cleanup সফল: ${CLEARED_STARS}টি Star clear করা হয়েছে।"
+          else
+            echo "Published Social Star cleanup response-এ count পাওয়া যায়নি।"
+          fi
+
+          echo "Google Sheet থেকে synced comments, StoryStats এবং Social Star data cleanup সফলভাবে সম্পন্ন হয়েছে।"
