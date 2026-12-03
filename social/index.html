@@ -571,6 +571,13 @@
 
         postsFeed.innerHTML = '';
 
+        // সর্বশেষ পোস্ট সবার উপরে দেখানোর জন্য নতুন থেকে পুরোনো ক্রমে সাজানো হচ্ছে
+        posts.sort((a, b) => {
+          const timeA = new Date(a.createdAt || 0).getTime() || 0;
+          const timeB = new Date(b.createdAt || 0).getTime() || 0;
+          return timeB - timeA;
+        });
+
         let visibleCount = 0;
 
         posts.forEach(post => {
