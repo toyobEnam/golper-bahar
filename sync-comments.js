@@ -117,9 +117,6 @@ async function runSync() {
         continue;
       }
 
-      const incomingStars =
-        parseInt(post.stars, 10) || 0;
-
       if (socialPostMap.has(postId)) {
         if (!post.onlyStars) {
           const existingPost = socialPostMap.get(postId);
