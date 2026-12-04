@@ -36,7 +36,7 @@ function goBack() {
     { name: "অনুগল্প", link: "https://golperbahar.com/onugolpo/" },
     { name: "লেখক প্যানেল", link: "https://golperbahar.com/writers/" },
     { name: "বাংলা পোস্ট", link: "https://golperbahar.com/blogs/" },
-    { name: "আমাদের কথা", link: "https://golperbahar.com/about/" },
+    { name: "আড্ডা বোর্ড", link: "https://golperbahar.com/social/" },
     { name: "সার্চ করুন", link: "https://golperbahar.com/search/" }
   ];
 
@@ -809,3 +809,63 @@ document.addEventListener("DOMContentLoaded", function () {
     renderComments();
 
 });
+
+/* ==========================================================
+   Golper Bahar: 30-Day Social Post Promo Slider
+   ২০ সেকেন্ড পর দেখাবে, ২০ সেকেন্ড পর নিজে থেকে লুকাবে
+========================================================== */
+(function () {
+    "use strict";
+
+    if (window.__gbSocialPromoSliderInit) return;
+    window.__gbSocialPromoSliderInit = true;
+
+    const SOCIAL_URL = "https://golperbahar.com/social/";
+    const WAIT_TIME = 20000; // ২০ সেকেন্ড পর আসবে
+    const SHOW_TIME = 20000; // ২০ সেকেন্ড স্থায়ী থাকবে
+
+    function initSocialPromoSlider() {
+        const currentPath = window.location.pathname.replace(/\/+$/, "");
+        // /social বা /golper-bahar/social পেইজে দেখানো হবে না
+        if (currentPath === "/social" || currentPath.endsWith("/social")) return;
+
+        if (document.getElementById("gb-social-promo-slider")) return;
+
+        const slider = document.createElement("a");
+        slider.id = "gb-social-promo-slider";
+        slider.className = "gb-social-promo-slider";
+        slider.href = SOCIAL_URL;
+        slider.textContent = "৩০ দিনের ছোট পোস্ট করতে এখানে ক্লিক করুন";
+        slider.setAttribute("aria-label", "৩০ দিনের ছোট পোস্ট করতে এখানে ক্লিক করুন");
+
+        document.body.appendChild(slider);
+
+        let hideTimer;
+
+        window.setTimeout(function () {
+            if (!slider.isConnected) return;
+
+            slider.classList.add("gb-social-visible");
+
+            hideTimer = window.setTimeout(function () {
+                slider.classList.remove("gb-social-visible");
+
+                window.setTimeout(function () {
+                    slider.remove();
+                }, 850);
+            }, SHOW_TIME);
+        }, WAIT_TIME);
+
+        window.addEventListener("pagehide", function () {
+            window.clearTimeout(hideTimer);
+        }, { once: true });
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initSocialPromoSlider, {
+            once: true
+        });
+    } else {
+        initSocialPromoSlider();
+    }
+})();
