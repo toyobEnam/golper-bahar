@@ -1,38 +1,46 @@
 [
   {
-    "storySlug": "rt-0012-prembindu",
-    "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
+    "storySlug": "bls-0006-hridoyer-rongin-canvas",
+    "indexPath": "stories/bangla-love-story/bls-0006-hridoyer-rongin-canvas/index.html"
   },
   {
-    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
-    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
-  },
-  {
-    "storySlug": "ss-0007-jhamela-rani",
-    "indexPath": "stories/sangsarik/ss-0007-jhamela-rani/index.html"
-  },
-  {
-    "storySlug": "rt-0014-premjatona",
-    "indexPath": "stories/romantic-thriller/rt-0014-premjatona/index.html"
-  },
-  {
-    "storySlug": "bls-0018-saheb-babur-bibi",
-    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
+    "storySlug": "fd-0011-vromor-koiyo-giya",
+    "indexPath": "stories/family-drama/fd-0011-vromor-koiyo-giya/index.html"
   },
   {
     "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
     "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
   },
   {
+    "storySlug": "bls-0009-neshamoy-asokti",
+    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+  },
+  {
+    "storySlug": "rt-0001-mon-chuyeche-se",
+    "indexPath": "stories/romantic-thriller/rt-0001-mon-chuyeche-se/index.html"
+  },
+  {
+    "storySlug": "bls-0012-rajniti-bonam-premniti",
+    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+  },
+  {
+    "storySlug": "bls-0001-golpota-tumimoy",
+    "indexPath": "stories/bangla-love-story/bls-0001-golpota-tumimoy/index.html"
+  },
+  {
+    "storySlug": "bls-0018-saheb-babur-bibi",
+    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
+  },
+  {
     "storySlug": "bs-0007-case-17",
     "indexPath": "stories/bangla-suspense/bs-0007-case-17/index.html"
   },
   {
-    "storySlug": "thrill-0003-osomapto-purnota",
-    "indexPath": "stories/thriller/thrill-0003-osomapto-purnota/index.html"
+    "storySlug": "sh-sus-0003-case-46",
+    "indexPath": "short-stories/suspense/sh-sus-0003-case-46/index.html"
   },
   {
-    "storySlug": "bls-0009-neshamoy-asokti",
-    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+    "storySlug": "bs-0001-hawar-sure-veshe",
+    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
   }
 ]
