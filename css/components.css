@@ -940,3 +940,130 @@ body {
   align-items: center;
   justify-content: center;
 }
+
+/* =====================================================================
+   Theme Toggle Button & Global Dark Mode
+===================================================================== */
+.upnav-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  margin-left: auto;
+  margin-right: 8px;
+  background: #f3f0ea;
+  border: 1px solid rgba(24, 24, 27, 0.08);
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.upnav-theme-toggle:hover {
+  background: #ecfdf5;
+  border-color: rgba(19, 78, 58, 0.22);
+}
+
+@media (max-width: 992px) {
+  .upnav-search-toggle {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .upnav-theme-toggle {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* Dark Mode Color Overrides */
+html[data-theme="dark"] body {
+  background-color: #111614 !important;
+  color: #e4e4e7 !important;
+}
+
+html[data-theme="dark"] .upnav-wrap {
+  background: rgba(17, 22, 20, 0.94) !important;
+  border-bottom-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+html[data-theme="dark"] .upnav-brand {
+  color: #6ee7b7 !important;
+}
+
+html[data-theme="dark"] .upnav a {
+  color: #d4d4d8 !important;
+}
+
+html[data-theme="dark"] .upnav a:hover {
+  background: rgba(16, 185, 129, 0.14) !important;
+  color: #6ee7b7 !important;
+}
+
+html[data-theme="dark"] .upnav a.active {
+  background: #10b981 !important;
+  color: #06281e !important;
+}
+
+html[data-theme="dark"] .upnav-theme-toggle,
+html[data-theme="dark"] .upnav-search-toggle,
+html[data-theme="dark"] .upnav-toggle {
+  background: #1c2421 !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  color: #6ee7b7 !important;
+}
+
+html[data-theme="dark"] .upnav-toggle span {
+  background-color: #6ee7b7 !important;
+}
+
+@media (max-width: 992px) {
+  html[data-theme="dark"] .upnav {
+    background: rgba(17, 22, 20, 0.98) !important;
+  }
+  html[data-theme="dark"] .upnav a {
+    background: #1c2421 !important;
+  }
+}
+
+/* Cards, Story Containers, Breadcrumbs & Forms */
+html[data-theme="dark"] .gb-breadcrumb-wrap,
+html[data-theme="dark"] .story-bar,
+html[data-theme="dark"] .social-card,
+html[data-theme="dark"] .gb-comment-box-card,
+html[data-theme="dark"] .gb-comment,
+html[data-theme="dark"] .gb-story-stats-bar,
+html[data-theme="dark"] .ad-box,
+html[data-theme="dark"] .inline-ad,
+html[data-theme="dark"] #copy-link,
+html[data-theme="dark"] .gb-custom-modal,
+html[data-theme="dark"] .post-modal-box {
+  background-color: #18201d !important;
+  border-color: rgba(255, 255, 255, 0.09) !important;
+  color: #e4e4e7 !important;
+}
+
+html[data-theme="dark"] .gb-breadcrumb a,
+html[data-theme="dark"] .story-bar p,
+html[data-theme="dark"] .post-body p,
+html[data-theme="dark"] .gb-comment-text,
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3 {
+  color: #e4e4e7 !important;
+}
+
+html[data-theme="dark"] .gb-breadcrumb .current {
+  background: #232e2a !important;
+  color: #6ee7b7 !important;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] textarea {
+  background-color: #111614 !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+  color: #f4f4f5 !important;
+}

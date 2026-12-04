@@ -64,6 +64,10 @@ function goBack() {
           <img src="https://golperbahar.com/favicon.ico" alt="লোগো" class="upnav-brand-img">
           <span class="upnav-brand-text">গল্পের বাহার</span>
         </a>
+        <button type="button" class="upnav-theme-toggle" id="gbThemeToggle" aria-label="ডার্ক মোড পরিবর্তন করুন" title="ডার্ক/লাইট মোড">
+          <span class="theme-icon-moon">🌙</span>
+          <span class="theme-icon-sun" style="display:none;">☀️</span>
+        </button>
         <a href="https://golperbahar.com/search/" class="upnav-search-toggle" aria-label="সার্চ করুন" title="সার্চ করুন">
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="11" cy="11" r="7"></circle>
@@ -79,6 +83,35 @@ function goBack() {
       </div>
     </div>
   `;
+
+  /* ========= Dark / Light Mode Toggle ========= */
+  const themeBtn = target.querySelector("#gbThemeToggle");
+  const moonIcon = target.querySelector(".theme-icon-moon");
+  const sunIcon = target.querySelector(".theme-icon-sun");
+
+  function applyTheme(theme) {
+    if (theme === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+      if (moonIcon) moonIcon.style.display = "none";
+      if (sunIcon) sunIcon.style.display = "inline";
+    } else {
+      document.documentElement.removeAttribute("data-theme");
+      if (moonIcon) moonIcon.style.display = "inline";
+      if (sunIcon) sunIcon.style.display = "none";
+    }
+  }
+
+  const savedTheme = localStorage.getItem("gb_theme") || "light";
+  applyTheme(savedTheme);
+
+  if (themeBtn) {
+    themeBtn.addEventListener("click", function () {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      const nextTheme = isDark ? "light" : "dark";
+      localStorage.setItem("gb_theme", nextTheme);
+      applyTheme(nextTheme);
+    });
+  }
 
   /* ========= Toggle Hamburger Menu ========= */
 
