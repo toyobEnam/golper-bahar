@@ -1029,10 +1029,45 @@ html[data-theme="dark"] .upnav-toggle span {
   }
 }
 
-/* Cards, Story Containers, Breadcrumbs & Forms */
+/* Page Headers, Hero Sections & Containers */
+html[data-theme="dark"] .site-header,
+html[data-theme="dark"] .about-header,
+html[data-theme="dark"] .page-header,
+html[data-theme="dark"] header,
+html[data-theme="dark"] .genre-hero,
+html[data-theme="dark"] .short-hero,
+html[data-theme="dark"] .social-header,
+html[data-theme="dark"] .story-series-header,
+html[data-theme="dark"] .rootHeroBox,
+html[data-theme="dark"] .genreHeroBox,
+html[data-theme="dark"] .ruleBox > div.header,
+html[data-theme="dark"] .quote-section,
+html[data-theme="dark"] .about-screen,
+html[data-theme="dark"] .socialConnect,
+html[data-theme="dark"] .section-light,
+html[data-theme="dark"] .final-message article {
+  background: #141a18 !important;
+  background-image: none !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+html[data-theme="dark"] .hero,
+html[data-theme="dark"] .story-container,
+html[data-theme="dark"] .search-box,
+html[data-theme="dark"] .thank-you,
+html[data-theme="dark"] .leftBar,
+html[data-theme="dark"] .rightBar,
+html[data-theme="dark"] .footer {
+  background-color: #111614 !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Cards, Story Containers, Breadcrumbs & Sections */
 html[data-theme="dark"] .gb-breadcrumb-wrap,
 html[data-theme="dark"] .story-bar,
+html[data-theme="dark"] .mainContent,
 html[data-theme="dark"] .social-card,
+html[data-theme="dark"] .compose-dropdown summary,
 html[data-theme="dark"] .gb-comment-box-card,
 html[data-theme="dark"] .gb-comment,
 html[data-theme="dark"] .gb-story-stats-bar,
@@ -1040,30 +1075,253 @@ html[data-theme="dark"] .ad-box,
 html[data-theme="dark"] .inline-ad,
 html[data-theme="dark"] #copy-link,
 html[data-theme="dark"] .gb-custom-modal,
-html[data-theme="dark"] .post-modal-box {
+html[data-theme="dark"] .post-modal-box,
+html[data-theme="dark"] .site-summary,
+html[data-theme="dark"] .bigBtn,
+html[data-theme="dark"] .spaceF,
+html[data-theme="dark"] .spaceG,
+html[data-theme="dark"] .storyCard,
+html[data-theme="dark"] .storyIndexCard,
+html[data-theme="dark"] .popularBlogCard,
+html[data-theme="dark"] .socialPromoCard,
+html[data-theme="dark"] .socialPromoBox,
+html[data-theme="dark"] .aboutCard,
+html[data-theme="dark"] .about-section,
+html[data-theme="dark"] .gratitude-section,
+html[data-theme="dark"] .gratitude-card,
+html[data-theme="dark"] .category-card,
+html[data-theme="dark"] .genre-card,
+html[data-theme="dark"] .genre-info,
+html[data-theme="dark"] .writer-card,
+html[data-theme="dark"] .writer-content > div,
+html[data-theme="dark"] .contentZone,
+html[data-theme="dark"] .blogCard,
+html[data-theme="dark"] .sliderCard,
+html[data-theme="dark"] .sliderArrow,
+html[data-theme="dark"] .writers-arrow,
+html[data-theme="dark"] .notification,
+html[data-theme="dark"] notice,
+html[data-theme="dark"] .stories-container a,
+html[data-theme="dark"] .page-switch .lower-switch a,
+html[data-theme="dark"] .publisher-info,
+html[data-theme="dark"] .message-card,
+html[data-theme="dark"] .vision-card,
+html[data-theme="dark"] .value-item,
+html[data-theme="dark"] .rootHeroStat,
+html[data-theme="dark"] .stat-card,
+html[data-theme="dark"] .meta-item,
+html[data-theme="dark"] .blog-card,
+html[data-theme="dark"] .category-header,
+html[data-theme="dark"] .post-card,
+html[data-theme="dark"] .placeholder-block,
+html[data-theme="dark"] .search-item,
+html[data-theme="dark"] .popular-stories h2,
+html[data-theme="dark"] .all-stories h2,
+html[data-theme="dark"] .story-card,
+html[data-theme="dark"] .story-list,
+html[data-theme="dark"] .story-intro,
+html[data-theme="dark"] .episode-card,
+html[data-theme="dark"] .info-box,
+html[data-theme="dark"] .info-section article,
+html[data-theme="dark"] .root-info article,
+html[data-theme="dark"] .ruleBox > div:not(.header):not(.footer),
+html[data-theme="dark"] .more-short-stories,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .cardA,
+html[data-theme="dark"] .cardB,
+html[data-theme="dark"] .cardC,
+html[data-theme="dark"] .cardD,
+html[data-theme="dark"] .cardE,
+html[data-theme="dark"] .cardF,
+html[data-theme="dark"] .cardG,
+html[data-theme="dark"] .cardH,
+html[data-theme="dark"] .cardAuthorBio {
+  background: #18201d !important;
   background-color: #18201d !important;
-  border-color: rgba(255, 255, 255, 0.09) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
   color: #e4e4e7 !important;
 }
 
+/* Inner Sub-Cards, Buttons & FAQ Boxes */
+html[data-theme="dark"] .faq-item,
+html[data-theme="dark"] .category-item,
+html[data-theme="dark"] .special-note,
+html[data-theme="dark"] .writer-note,
+html[data-theme="dark"] .story-btn,
+html[data-theme="dark"] .contact-item,
+html[data-theme="dark"] .nearby-story-card,
+html[data-theme="dark"] .ep-btn,
+html[data-theme="dark"] .episode-info p,
+html[data-theme="dark"] .star-btn,
+html[data-theme="dark"] .smallText,
+html[data-theme="dark"] .numx,
+html[data-theme="dark"] .aboutSocialIcons a,
+html[data-theme="dark"] .gb-comments-more,
+html[data-theme="dark"] .cardC .storyBox a,
+html[data-theme="dark"] .cardF .f-contact,
+html[data-theme="dark"] .cardF .f-contact-icons a,
+html[data-theme="dark"] .cardG .g-up,
+html[data-theme="dark"] .cardG .g-down .reviewBox,
+html[data-theme="dark"] .cardH .h-upper,
+html[data-theme="dark"] .cardH .h-lower a {
+  background-color: #202a26 !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  color: #e4e4e7 !important;
+}
+
+/* Hover & Active States in Dark Mode */
+html[data-theme="dark"] .bigBtn:hover,
+html[data-theme="dark"] .category-card:hover,
+html[data-theme="dark"] .genre-card:hover,
+html[data-theme="dark"] .stories-container a:hover,
+html[data-theme="dark"] .search-item:hover,
+html[data-theme="dark"] .gb-comments-more:hover,
+html[data-theme="dark"] .ep-btn:hover,
+html[data-theme="dark"] .ep-btn.active,
+html[data-theme="dark"] .contact-item:hover,
+html[data-theme="dark"] .cardC .storyBox a:hover {
+  background: #10b981 !important;
+  border-color: #10b981 !important;
+  color: #06281e !important;
+}
+
+html[data-theme="dark"] .storyCard:hover,
+html[data-theme="dark"] .storyIndexCard:hover,
+html[data-theme="dark"] .popularBlogCard:hover,
+html[data-theme="dark"] .writer-card:hover,
+html[data-theme="dark"] .blogCard:hover,
+html[data-theme="dark"] .sliderCard:hover,
+html[data-theme="dark"] .blog-card:hover,
+html[data-theme="dark"] .post-card:hover,
+html[data-theme="dark"] .story-card:hover,
+html[data-theme="dark"] .episode-card:hover,
+html[data-theme="dark"] .story-btn:hover,
+html[data-theme="dark"] .nearby-story-card:hover,
+html[data-theme="dark"] .star-btn:hover,
+html[data-theme="dark"] .cardH .h-lower a:hover {
+  background-color: #202c27 !important;
+  border-color: #10b981 !important;
+}
+
+/* Typography & Paragraphs */
 html[data-theme="dark"] .gb-breadcrumb a,
 html[data-theme="dark"] .story-bar p,
+html[data-theme="dark"] .mainContent p,
 html[data-theme="dark"] .post-body p,
 html[data-theme="dark"] .gb-comment-text,
+html[data-theme="dark"] .about-section p,
+html[data-theme="dark"] .about-section li,
+html[data-theme="dark"] .site-summary p,
+html[data-theme="dark"] .blogContent p,
+html[data-theme="dark"] .genre-info p,
+html[data-theme="dark"] .info-box p,
+html[data-theme="dark"] .info-section p,
+html[data-theme="dark"] .info-section li,
+html[data-theme="dark"] .root-info p,
+html[data-theme="dark"] .root-info ul li,
+html[data-theme="dark"] .ruleBox p,
+html[data-theme="dark"] .ruleBox ul li,
+html[data-theme="dark"] .aboutGolperBahar p,
+html[data-theme="dark"] .gratitude-desc,
+html[data-theme="dark"] .quote,
+html[data-theme="dark"] .story-list a,
+html[data-theme="dark"] .story-intro,
+html[data-theme="dark"] .writer-note p,
+html[data-theme="dark"] .story-name p,
+html[data-theme="dark"] .nearby-story-title,
+html[data-theme="dark"] .cardA .A-bio-down p,
+html[data-theme="dark"] .cardB .contribution,
+html[data-theme="dark"] .cardE td,
+html[data-theme="dark"] .cardG .g-down .reviewBox .reader-review .review-text p,
+html[data-theme="dark"] .cardH .h-lower .book-name p,
+html[data-theme="dark"] .author-bio-content p,
 html[data-theme="dark"] h1,
 html[data-theme="dark"] h2,
-html[data-theme="dark"] h3 {
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4 {
   color: #e4e4e7 !important;
 }
 
-html[data-theme="dark"] .gb-breadcrumb .current {
-  background: #232e2a !important;
+/* Secondary / Muted Text */
+html[data-theme="dark"] .site-header p,
+html[data-theme="dark"] .about-header p,
+html[data-theme="dark"] .page-header p,
+html[data-theme="dark"] .category-header p,
+html[data-theme="dark"] .genre-hero p,
+html[data-theme="dark"] .short-hero p,
+html[data-theme="dark"] .social-header p,
+html[data-theme="dark"] .heroExcerpt,
+html[data-theme="dark"] .rootHeroDesc,
+html[data-theme="dark"] .genreHeroDesc,
+html[data-theme="dark"] .storyInfo p,
+html[data-theme="dark"] .storyIndexCard p,
+html[data-theme="dark"] .blogCardContent p,
+html[data-theme="dark"] .writer-bio,
+html[data-theme="dark"] .author-role,
+html[data-theme="dark"] .author-name p,
+html[data-theme="dark"] .total-episode p,
+html[data-theme="dark"] .nearby-story-category,
+html[data-theme="dark"] .meta,
+html[data-theme="dark"] .short-desc,
+html[data-theme="dark"] .search-meta,
+html[data-theme="dark"] .post-date,
+html[data-theme="dark"] .gb-comment-date,
+html[data-theme="dark"] .gb-comment-note,
+html[data-theme="dark"] .form-group label,
+html[data-theme="dark"] .form-group small,
+html[data-theme="dark"] .cardE th,
+html[data-theme="dark"] notice p {
+  color: #a1a1aa !important;
+}
+
+/* Emerald Accent Texts & Badges */
+html[data-theme="dark"] #founder-name,
+html[data-theme="dark"] .gratitude-name,
+html[data-theme="dark"] .author-name,
+html[data-theme="dark"] .header p,
+html[data-theme="dark"] .gb-comment-author-name,
+html[data-theme="dark"] .heroMeta,
+html[data-theme="dark"] .rootHeroStat strong,
+html[data-theme="dark"] .stat-card strong,
+html[data-theme="dark"] .meta-item span,
+html[data-theme="dark"] .publisher-name,
+html[data-theme="dark"] #theEndText,
+html[data-theme="dark"] #storyCount,
+html[data-theme="dark"] #updateDate,
+html[data-theme="dark"] .notification p,
+html[data-theme="dark"] .about-section a,
+html[data-theme="dark"] .cardA .A-bio-down .hdline-bio,
+html[data-theme="dark"] .cardC .fixedText p,
+html[data-theme="dark"] .cardD .rewardText p,
+html[data-theme="dark"] .cardE a,
+html[data-theme="dark"] .cardG .g-down .reviewBox .reader-review .reader-name p a {
   color: #6ee7b7 !important;
 }
 
+html[data-theme="dark"] .gb-breadcrumb .current,
+html[data-theme="dark"] .blogCategory,
+html[data-theme="dark"] .story-category,
+html[data-theme="dark"] .story-tags span,
+html[data-theme="dark"] .story-type-tag,
+html[data-theme="dark"] .days-left-badge,
+html[data-theme="dark"] .live-count,
+html[data-theme="dark"] .verified,
+html[data-theme="dark"] .story-author a,
+html[data-theme="dark"] .socialPromoBadge,
+html[data-theme="dark"] .rootHeroBadge,
+html[data-theme="dark"] .genreHeroBadge,
+html[data-theme="dark"] .view-all,
+html[data-theme="dark"] .genreTopicsWrap a {
+  background: #232e2a !important;
+  border-color: rgba(110, 231, 183, 0.25) !important;
+  color: #6ee7b7 !important;
+}
+
+/* Form Inputs & Selects */
 html[data-theme="dark"] input,
-html[data-theme="dark"] textarea {
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] select {
   background-color: #111614 !important;
-  border-color: rgba(255, 255, 255, 0.14) !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
   color: #f4f4f5 !important;
 }
