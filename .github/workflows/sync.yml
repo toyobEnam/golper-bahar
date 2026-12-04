@@ -1,10 +1,7 @@
 name: Sync Comments, Story Stats and Social Posts
 
 on:
-  schedule:
-    # বাংলাদেশ সময় রাত ১২টা ৭ মিনিট, ভোর ৪টা ৭ মিনিট, সকাল ৮টা ৭ মিনিট, দুপুর ১২টা ৭ মিনিট, বিকেল ৪টা ৭ মিনিট ও রাত ৮টা ৭ মিনিটে স্বয়ংক্রিয়ভাবে চলবে (UTC 18:07, 22:07, 02:07, 06:07, 10:07, 14:07)
-    - cron: '7 2,6,10,14,18,22 * * *'
-  workflow_dispatch: # রিপোজিটরি থেকে ম্যানুয়ালি রান করার বাটন
+  workflow_dispatch: # Apps Script টাইম ট্রিগার এবং ম্যানুয়াল রান করার বাটন
 
 permissions:
   contents: write
