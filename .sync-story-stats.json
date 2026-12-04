@@ -1,46 +1,66 @@
 [
   {
-    "storySlug": "bls-0006-hridoyer-rongin-canvas",
-    "indexPath": "stories/bangla-love-story/bls-0006-hridoyer-rongin-canvas/index.html"
-  },
-  {
-    "storySlug": "fd-0011-vromor-koiyo-giya",
-    "indexPath": "stories/family-drama/fd-0011-vromor-koiyo-giya/index.html"
-  },
-  {
-    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
-    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
+    "storySlug": "bs-0007-case-17",
+    "indexPath": "stories/bangla-suspense/bs-0007-case-17/index.html"
   },
   {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "rt-0001-mon-chuyeche-se",
-    "indexPath": "stories/romantic-thriller/rt-0001-mon-chuyeche-se/index.html"
+    "storySlug": "sh-fam-0003-olpo-beimani-mon",
+    "indexPath": "short-stories/family/sh-fam-0003-olpo-beimani-mon/index.html"
+  },
+  {
+    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
+    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
+  },
+  {
+    "storySlug": "fd-0001-se-amar-purnota",
+    "indexPath": "stories/family-drama/fd-0001-se-amar-purnota/index.html"
+  },
+  {
+    "storySlug": "26-ek-packet-biriyani",
+    "indexPath": "onugolpo/26-ek-packet-biriyani/index.html"
+  },
+  {
+    "storySlug": "bls-0005-ek-faguner-golpo",
+    "indexPath": "stories/bangla-love-story/bls-0005-ek-faguner-golpo/index.html"
+  },
+  {
+    "storySlug": "rt-0012-prembindu",
+    "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
+  },
+  {
+    "storySlug": "ts-0001-oporicitar-preme",
+    "indexPath": "stories/teenager-special/ts-0001-oporicitar-preme/index.html"
+  },
+  {
+    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
+    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
+  },
+  {
+    "storySlug": "sh-rom-0003-oviman",
+    "indexPath": "short-stories/romantic/sh-rom-0003-oviman/index.html"
+  },
+  {
+    "storySlug": "ts-0002-gunjoroner-neere",
+    "indexPath": "stories/teenager-special/ts-0002-gunjoroner-neere/index.html"
+  },
+  {
+    "storySlug": "sh-fam-0001-red-flags",
+    "indexPath": "short-stories/family/sh-fam-0001-red-flags/index.html"
+  },
+  {
+    "storySlug": "rt-0002-udash-purobi-hawa",
+    "indexPath": "stories/romantic-thriller/rt-0002-udash-purobi-hawa/index.html"
   },
   {
     "storySlug": "bls-0012-rajniti-bonam-premniti",
     "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
   },
   {
-    "storySlug": "bls-0001-golpota-tumimoy",
-    "indexPath": "stories/bangla-love-story/bls-0001-golpota-tumimoy/index.html"
-  },
-  {
-    "storySlug": "bls-0018-saheb-babur-bibi",
-    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
-  },
-  {
-    "storySlug": "bs-0007-case-17",
-    "indexPath": "stories/bangla-suspense/bs-0007-case-17/index.html"
-  },
-  {
-    "storySlug": "sh-sus-0003-case-46",
-    "indexPath": "short-stories/suspense/sh-sus-0003-case-46/index.html"
-  },
-  {
-    "storySlug": "bs-0001-hawar-sure-veshe",
-    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
+    "storySlug": "rt-0003-adharer-tarabazi",
+    "indexPath": "stories/romantic-thriller/rt-0003-adharer-tarabazi/index.html"
   }
 ]
