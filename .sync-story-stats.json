@@ -1,46 +1,34 @@
 [
   {
+    "storySlug": "bls-0009-neshamoy-asokti",
+    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+  },
+  {
     "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
     "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
   },
   {
-    "storySlug": "bls-0012-rajniti-bonam-premniti",
-    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+    "storySlug": "rt-0012-prembindu",
+    "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
   },
   {
-    "storySlug": "sp-0002-noishobder-premalap",
-    "indexPath": "stories/social-plot/sp-0002-noishobder-premalap/index.html"
+    "storySlug": "bls-0018-saheb-babur-bibi",
+    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
   },
   {
-    "storySlug": "sh-fam-0002-choto-mamar-biye",
-    "indexPath": "short-stories/family/sh-fam-0002-choto-mamar-biye/index.html"
+    "storySlug": "sp-0001-boirita-o-onurokti",
+    "indexPath": "stories/social-plot/sp-0001-boirita-o-onurokti/index.html"
   },
   {
     "storySlug": "sh-tr-0001-khujbe-amay-sedin",
     "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
   },
   {
-    "storySlug": "35-vul-thikanay-kham",
-    "indexPath": "onugolpo/35-vul-thikanay-kham/index.html"
+    "storySlug": "ss-0002-minus-minus-plus",
+    "indexPath": "stories/sangsarik/ss-0002-minus-minus-plus/index.html"
   },
   {
-    "storySlug": "bs-0004-shotabdi-periye",
-    "indexPath": "stories/bangla-suspense/bs-0004-shotabdi-periye/index.html"
-  },
-  {
-    "storySlug": "rt-0005-ora-moner-gopon-cene-na",
-    "indexPath": "stories/romantic-thriller/rt-0005-ora-moner-gopon-cene-na/index.html"
-  },
-  {
-    "storySlug": "rt-0011-attohotta-naki-khun",
-    "indexPath": "stories/romantic-thriller/rt-0011-attohotta-naki-khun/index.html"
-  },
-  {
-    "storySlug": "ts-0001-oporicitar-preme",
-    "indexPath": "stories/teenager-special/ts-0001-oporicitar-preme/index.html"
-  },
-  {
-    "storySlug": "bls-0009-neshamoy-asokti",
-    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+    "storySlug": "bls-0002-tomar-nimontrone",
+    "indexPath": "stories/bangla-love-story/bls-0002-tomar-nimontrone/index.html"
   }
 ]
