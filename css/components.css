@@ -1029,18 +1029,75 @@ html[data-theme="dark"] .upnav-toggle span {
   }
 }
 
-/* Page Headers, Hero Sections & Containers */
+/* Dark Mode Page Headers (Pure Black Background & White Text) */
 html[data-theme="dark"] .site-header,
 html[data-theme="dark"] .about-header,
 html[data-theme="dark"] .page-header,
 html[data-theme="dark"] header,
+html[data-theme="dark"] .header,
+html[data-theme="dark"] .category-header,
 html[data-theme="dark"] .genre-hero,
 html[data-theme="dark"] .short-hero,
 html[data-theme="dark"] .social-header,
 html[data-theme="dark"] .story-series-header,
+html[data-theme="dark"] .ruleBox > div.header {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+html[data-theme="dark"] .site-header h1,
+html[data-theme="dark"] .site-header p,
+html[data-theme="dark"] .about-header h1,
+html[data-theme="dark"] .about-header p,
+html[data-theme="dark"] .page-header h1,
+html[data-theme="dark"] .page-header p,
+html[data-theme="dark"] header h1,
+html[data-theme="dark"] header h2,
+html[data-theme="dark"] header p,
+html[data-theme="dark"] .header h1,
+html[data-theme="dark"] .header p,
+html[data-theme="dark"] .category-header h1,
+html[data-theme="dark"] .category-header p,
+html[data-theme="dark"] .genre-hero h1,
+html[data-theme="dark"] .genre-hero p,
+html[data-theme="dark"] .short-hero h1,
+html[data-theme="dark"] .short-hero p,
+html[data-theme="dark"] .social-header h1,
+html[data-theme="dark"] .social-header p,
+html[data-theme="dark"] .story-series-header h1,
+html[data-theme="dark"] .story-series-header p,
+html[data-theme="dark"] .ruleBox > div.header h1,
+html[data-theme="dark"] .ruleBox > div.header p {
+  color: #ffffff !important;
+  text-shadow: none !important;
+}
+
+html[data-theme="dark"] .header p,
+html[data-theme="dark"] header h2 {
+  background-color: #18181b !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+html[data-theme="dark"] .site-header::before,
+html[data-theme="dark"] .about-header::before,
+html[data-theme="dark"] .page-header::before,
+html[data-theme="dark"] header::before,
+html[data-theme="dark"] .category-header::before,
+html[data-theme="dark"] .genre-hero::before,
+html[data-theme="dark"] .short-hero::before,
+html[data-theme="dark"] .social-header::before,
+html[data-theme="dark"] .story-series-header::before {
+  color: #6ee7b7 !important;
+  background-color: rgba(16, 185, 129, 0.14) !important;
+  border-color: rgba(110, 231, 183, 0.3) !important;
+}
+
+/* Hero Sections & Containers */
 html[data-theme="dark"] .rootHeroBox,
 html[data-theme="dark"] .genreHeroBox,
-html[data-theme="dark"] .ruleBox > div.header,
 html[data-theme="dark"] .quote-section,
 html[data-theme="dark"] .about-screen,
 html[data-theme="dark"] .socialConnect,
@@ -1254,6 +1311,7 @@ html[data-theme="dark"] .heroExcerpt,
 html[data-theme="dark"] .rootHeroDesc,
 html[data-theme="dark"] .genreHeroDesc,
 html[data-theme="dark"] .storyInfo p,
+html[data-theme="dark"] .cardInfo p,
 html[data-theme="dark"] .storyIndexCard p,
 html[data-theme="dark"] .blogCardContent p,
 html[data-theme="dark"] .writer-bio,
@@ -1278,7 +1336,7 @@ html[data-theme="dark"] notice p {
 html[data-theme="dark"] #founder-name,
 html[data-theme="dark"] .gratitude-name,
 html[data-theme="dark"] .author-name,
-html[data-theme="dark"] .header p,
+html[data-theme="dark"] .header h1,
 html[data-theme="dark"] .gb-comment-author-name,
 html[data-theme="dark"] .heroMeta,
 html[data-theme="dark"] .rootHeroStat strong,

@@ -82,7 +82,7 @@ a, button {
   flex-direction: column;
   gap: 10px;
   border-bottom: 1px solid rgba(19, 78, 58, 0.14);
-  background-image: linear-gradient(rgba(250, 248, 245, 0.78), rgba(236, 253, 245, 0.72)), url("https://res.cloudinary.com/dhj4ovvav/image/upload/v1781107408/image_dhu7fx.webp");
+  /* background-image: linear-gradient(rgba(250, 248, 245, 0.78), rgba(236, 253, 245, 0.72)), url("https://res.cloudinary.com/dhj4ovvav/image/upload/v1781107408/image_dhu7fx.webp"); */
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
