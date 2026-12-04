@@ -1292,6 +1292,9 @@ html[data-theme="dark"] .cardE td,
 html[data-theme="dark"] .cardG .g-down .reviewBox .reader-review .review-text p,
 html[data-theme="dark"] .cardH .h-lower .book-name p,
 html[data-theme="dark"] .author-bio-content p,
+html[data-theme="dark"] .search-title,
+html[data-theme="dark"] .writer-name,
+html[data-theme="dark"] .short-info p,
 html[data-theme="dark"] h1,
 html[data-theme="dark"] h2,
 html[data-theme="dark"] h3,
@@ -1316,6 +1319,9 @@ html[data-theme="dark"] .storyInfo p,
 html[data-theme="dark"] .cardInfo p,
 html[data-theme="dark"] .storyIndexCard p,
 html[data-theme="dark"] .blogCardContent p,
+html[data-theme="dark"] .story-content p,
+html[data-theme="dark"] .genre-card p,
+html[data-theme="dark"] .stat-card span,
 html[data-theme="dark"] .writer-bio,
 html[data-theme="dark"] .author-role,
 html[data-theme="dark"] .author-name p,
@@ -1324,6 +1330,7 @@ html[data-theme="dark"] .nearby-story-category,
 html[data-theme="dark"] .meta,
 html[data-theme="dark"] .short-desc,
 html[data-theme="dark"] .search-meta,
+html[data-theme="dark"] .no-results,
 html[data-theme="dark"] .post-date,
 html[data-theme="dark"] .gb-comment-date,
 html[data-theme="dark"] .gb-comment-note,
@@ -1387,6 +1394,48 @@ html[data-theme="dark"] .star-btn.starred {
 html[data-theme="dark"] .star-btn.starred .star-count {
   background: rgba(217, 119, 6, 0.35) !important;
   color: #fef3c7 !important;
+}
+
+/* Social Compose Dropdown & Form Dark Mode Polish */
+html[data-theme="dark"] .compose-dropdown summary {
+  background: #18201d !important;
+  color: #6ee7b7 !important;
+}
+
+html[data-theme="dark"] .compose-dropdown summary:hover {
+  background: #1f2925 !important;
+}
+
+html[data-theme="dark"] .compose-dropdown-arrow {
+  background: rgba(16, 185, 129, 0.14) !important;
+  border-color: rgba(110, 231, 183, 0.28) !important;
+  color: #6ee7b7 !important;
+}
+
+html[data-theme="dark"] .compose-dropdown[open] .compose-dropdown-arrow,
+html[data-theme="dark"] .compose-dropdown summary:hover .compose-dropdown-arrow {
+  background: #10b981 !important;
+  color: #06281e !important;
+}
+
+html[data-theme="dark"] .compose-dropdown-body,
+html[data-theme="dark"] .compose-header {
+  border-color: rgba(255, 255, 255, 0.09) !important;
+}
+
+html[data-theme="dark"] .expiry-badge {
+  background: rgba(217, 119, 6, 0.16) !important;
+  border-color: rgba(245, 158, 11, 0.32) !important;
+  color: #fcd34d !important;
+}
+
+html[data-theme="dark"] .approval-note,
+html[data-theme="dark"] .char-counter {
+  color: #a1a1aa !important;
+}
+
+html[data-theme="dark"] .approval-note strong {
+  color: #6ee7b7 !important;
 }
 
 /* Form Inputs & Selects */

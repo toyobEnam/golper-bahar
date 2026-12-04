@@ -222,6 +222,7 @@ body {
   padding: 0;
   overflow: hidden;
   margin-bottom: 34px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .compose-dropdown summary {
@@ -232,12 +233,13 @@ body {
   justify-content: space-between;
   gap: 12px;
   min-height: 58px;
-  padding: 15px 22px;
+  padding: 14px 20px;
   color: #134e3a;
   background: linear-gradient(135deg, #ffffff 0%, #f4faf7 100%);
   font-size: 18px;
   font-weight: 700;
   user-select: none;
+  transition: background 0.25s ease;
 }
 
 .compose-dropdown summary::-webkit-details-marker {
@@ -245,26 +247,87 @@ body {
 }
 
 .compose-dropdown summary:hover {
-  background: #f4faf7;
+  background: #ecfdf5;
 }
 
 .compose-dropdown-title {
   flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.title-mobile {
+  display: none;
 }
 
 .compose-dropdown-arrow {
-  font-size: 24px;
-  line-height: 1;
-  transition: transform 0.2s ease;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(19, 78, 58, 0.09);
+  border: 1px solid rgba(19, 78, 58, 0.18);
+  color: #134e3a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease, color 0.25s ease;
+}
+
+.compose-dropdown summary:hover .compose-dropdown-arrow {
+  background: #134e3a;
+  color: #ffffff;
 }
 
 .compose-dropdown[open] .compose-dropdown-arrow {
   transform: rotate(180deg);
+  background: #134e3a;
+  color: #ffffff;
 }
 
 .compose-dropdown-body {
-  padding: 0 30px 26px;
+  padding: 20px 28px 26px;
   border-top: 1px solid rgba(19, 78, 58, 0.12);
+}
+
+.compose-dropdown[open] .compose-dropdown-body {
+  animation: gbDropdownSlide 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes gbDropdownSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .compose-dropdown summary {
+    min-height: 50px;
+    padding: 11px 15px;
+    font-size: 15.5px;
+  }
+
+  .title-desktop {
+    display: none;
+  }
+
+  .title-mobile {
+    display: inline;
+  }
+
+  .compose-dropdown-arrow {
+    width: 30px;
+    height: 30px;
+  }
+
+  .compose-dropdown-body {
+    padding: 16px 15px 20px;
+  }
 }
 
 /* ================= Post Submit Modal ================= */
