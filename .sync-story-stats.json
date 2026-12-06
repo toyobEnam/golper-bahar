@@ -1,19 +1,7 @@
 [
   {
-    "storySlug": "fd-0015-baro-mash-e-borsha",
-    "indexPath": "stories/family-drama/fd-0015-baro-mash-e-borsha/index.html"
-  },
-  {
-    "storySlug": "bls-0018-saheb-babur-bibi",
-    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
-  },
-  {
-    "storySlug": "bls-0012-rajniti-bonam-premniti",
-    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
-  },
-  {
-    "storySlug": "sp-0006-agnikonna-mohuya",
-    "indexPath": "stories/social-plot/sp-0006-agnikonna-mohuya/index.html"
+    "storySlug": "fd-0011-vromor-koiyo-giya",
+    "indexPath": "stories/family-drama/fd-0011-vromor-koiyo-giya/index.html"
   },
   {
     "storySlug": "48-varate-protibadi",
@@ -24,7 +12,11 @@
     "indexPath": "onugolpo/47-ek-kap-cha-er-dena/index.html"
   },
   {
-    "storySlug": "46-sesh-train-er-jatri",
-    "indexPath": "onugolpo/46-sesh-train-er-jatri/index.html"
+    "storySlug": "bls-0007-sobkotha-nirobota",
+    "indexPath": "stories/bangla-love-story/bls-0007-sobkotha-nirobota/index.html"
+  },
+  {
+    "storySlug": "bls-0009-neshamoy-asokti",
+    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   }
 ]
