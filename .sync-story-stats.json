@@ -1,42 +1,82 @@
 [
   {
-    "storySlug": "fd-0012-tomar-namei-golpo-hok",
-    "indexPath": "stories/family-drama/fd-0012-tomar-namei-golpo-hok/index.html"
-  },
-  {
-    "storySlug": "bls-0006-hridoyer-rongin-canvas",
-    "indexPath": "stories/bangla-love-story/bls-0006-hridoyer-rongin-canvas/index.html"
-  },
-  {
-    "storySlug": "sp-0001-boirita-o-onurokti",
-    "indexPath": "stories/social-plot/sp-0001-boirita-o-onurokti/index.html"
-  },
-  {
     "storySlug": "bls-0018-saheb-babur-bibi",
     "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
-  },
-  {
-    "storySlug": "bs-0001-hawar-sure-veshe",
-    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
-  },
-  {
-    "storySlug": "ss-0007-jhamela-rani",
-    "indexPath": "stories/sangsarik/ss-0007-jhamela-rani/index.html"
-  },
-  {
-    "storySlug": "bls-0012-rajniti-bonam-premniti",
-    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
-  },
-  {
-    "storySlug": "bls-0014-ontoraler-pronoyini",
-    "indexPath": "stories/bangla-love-story/bls-0014-ontoraler-pronoyini/index.html"
   },
   {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "fd-0001-se-amar-purnota",
-    "indexPath": "stories/family-drama/fd-0001-se-amar-purnota/index.html"
+    "storySlug": "bls-0017-surjosnato-valobasha",
+    "indexPath": "stories/bangla-love-story/bls-0017-surjosnato-valobasha/index.html"
+  },
+  {
+    "storySlug": "bls-0006-hridoyer-rongin-canvas",
+    "indexPath": "stories/bangla-love-story/bls-0006-hridoyer-rongin-canvas/index.html"
+  },
+  {
+    "storySlug": "fd-0014-dujone",
+    "indexPath": "stories/family-drama/fd-0014-dujone/index.html"
+  },
+  {
+    "storySlug": "bs-0006-parityakta-bari",
+    "indexPath": "stories/bangla-suspense/bs-0006-parityakta-bari/index.html"
+  },
+  {
+    "storySlug": "ss-0008-akash-aj-meghla-vishon",
+    "indexPath": "stories/sangsarik/ss-0008-akash-aj-meghla-vishon/index.html"
+  },
+  {
+    "storySlug": "rt-0010-rokto-rekhar-arale",
+    "indexPath": "stories/romantic-thriller/rt-0010-rokto-rekhar-arale/index.html"
+  },
+  {
+    "storySlug": "47-ek-kap-cha-er-dena",
+    "indexPath": "onugolpo/47-ek-kap-cha-er-dena/index.html"
+  },
+  {
+    "storySlug": "46-sesh-train-er-jatri",
+    "indexPath": "onugolpo/46-sesh-train-er-jatri/index.html"
+  },
+  {
+    "storySlug": "21-bivrantir-dayy",
+    "indexPath": "onugolpo/21-bivrantir-dayy/index.html"
+  },
+  {
+    "storySlug": "bs-0007-case-17",
+    "indexPath": "stories/bangla-suspense/bs-0007-case-17/index.html"
+  },
+  {
+    "storySlug": "sh-sus-0003-case-46",
+    "indexPath": "short-stories/suspense/sh-sus-0003-case-46/index.html"
+  },
+  {
+    "storySlug": "bls-0012-rajniti-bonam-premniti",
+    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+  },
+  {
+    "storySlug": "fd-0004-mr-and-mrs-twins",
+    "indexPath": "stories/family-drama/fd-0004-mr-and-mrs-twins/index.html"
+  },
+  {
+    "storySlug": "bls-0008-mr-and-mrs-twins-return",
+    "indexPath": "stories/bangla-love-story/bls-0008-mr-and-mrs-twins-return/index.html"
+  },
+  {
+    "storySlug": "ss-0001-bibaho-bivrat-dotcom",
+    "indexPath": "stories/sangsarik/ss-0001-bibaho-bivrat-dotcom/index.html"
+  },
+  {
+    "storySlug": "rt-0008-i-hate-red-flags",
+    "indexPath": "stories/romantic-thriller/rt-0008-i-hate-red-flags/index.html"
+  },
+  {
+    "storySlug": "rt-0009-hridoyer-ogocore",
+    "indexPath": "stories/romantic-thriller/rt-0009-hridoyer-ogocore/index.html"
+  },
+  {
+    "storySlug": "bls-0014-ontoraler-pronoyini",
+    "indexPath": "stories/bangla-love-story/bls-0014-ontoraler-pronoyini/index.html"
   }
 ]
