@@ -1,30 +1,22 @@
 [
   {
+    "storySlug": "sh-rom-0006-noishobde-valobasa",
+    "indexPath": "short-stories/romantic/sh-rom-0006-noishobde-valobasa/index.html"
+  },
+  {
+    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
+    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
+  },
+  {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "sp-0003-adhfota-premer-ful",
-    "indexPath": "stories/social-plot/sp-0003-adhfota-premer-ful/index.html"
+    "storySlug": "48-varate-protibadi",
+    "indexPath": "onugolpo/48-varate-protibadi/index.html"
   },
   {
-    "storySlug": "fd-0004-mr-and-mrs-twins",
-    "indexPath": "stories/family-drama/fd-0004-mr-and-mrs-twins/index.html"
-  },
-  {
-    "storySlug": "47-ek-kap-cha-er-dena",
-    "indexPath": "onugolpo/47-ek-kap-cha-er-dena/index.html"
-  },
-  {
-    "storySlug": "31-babar-reen",
-    "indexPath": "onugolpo/31-babar-reen/index.html"
-  },
-  {
-    "storySlug": "rt-0013-nirbaner-pothe",
-    "indexPath": "stories/romantic-thriller/rt-0013-nirbaner-pothe/index.html"
-  },
-  {
-    "storySlug": "fd-0014-dujone",
-    "indexPath": "stories/family-drama/fd-0014-dujone/index.html"
+    "storySlug": "fd-0011-vromor-koiyo-giya",
+    "indexPath": "stories/family-drama/fd-0011-vromor-koiyo-giya/index.html"
   }
 ]
