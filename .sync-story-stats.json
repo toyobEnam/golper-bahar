@@ -1,5 +1,9 @@
 [
   {
+    "storySlug": "bs-0001-hawar-sure-veshe",
+    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
+  },
+  {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
@@ -8,43 +12,23 @@
     "indexPath": "onugolpo/48-varate-protibadi/index.html"
   },
   {
-    "storySlug": "rt-0011-attohotta-naki-khun",
-    "indexPath": "stories/romantic-thriller/rt-0011-attohotta-naki-khun/index.html"
+    "storySlug": "bs-0008-rupkothar-preme",
+    "indexPath": "stories/bangla-suspense/bs-0008-rupkothar-preme/index.html"
   },
   {
-    "storySlug": "rt-0010-rokto-rekhar-arale",
-    "indexPath": "stories/romantic-thriller/rt-0010-rokto-rekhar-arale/index.html"
+    "storySlug": "fd-0015-baro-mash-e-borsha",
+    "indexPath": "stories/family-drama/fd-0015-baro-mash-e-borsha/index.html"
   },
   {
-    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
-    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
+    "storySlug": "bls-0018-saheb-babur-bibi",
+    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
   },
   {
-    "storySlug": "ss-0009-opekkha-maha-aarat",
-    "indexPath": "stories/sangsarik/ss-0009-opekkha-maha-aarat/index.html"
-  },
-  {
-    "storySlug": "bls-0011-ocena-chaya-tumi",
-    "indexPath": "stories/bangla-love-story/bls-0011-ocena-chaya-tumi/index.html"
+    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
+    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
   },
   {
     "storySlug": "bls-0012-rajniti-bonam-premniti",
     "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
-  },
-  {
-    "storySlug": "sh-rom-0006-noishobde-valobasa",
-    "indexPath": "short-stories/romantic/sh-rom-0006-noishobde-valobasa/index.html"
-  },
-  {
-    "storySlug": "bs-0001-hawar-sure-veshe",
-    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
-  },
-  {
-    "storySlug": "fd-0004-mr-and-mrs-twins",
-    "indexPath": "stories/family-drama/fd-0004-mr-and-mrs-twins/index.html"
-  },
-  {
-    "storySlug": "bls-0008-mr-and-mrs-twins-return",
-    "indexPath": "stories/bangla-love-story/bls-0008-mr-and-mrs-twins-return/index.html"
   }
 ]
