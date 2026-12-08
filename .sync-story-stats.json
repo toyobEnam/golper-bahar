@@ -1,26 +1,54 @@
 [
   {
-    "storySlug": "bls-0006-hridoyer-rongin-canvas",
-    "indexPath": "stories/bangla-love-story/bls-0006-hridoyer-rongin-canvas/index.html"
+    "storySlug": "sp-0001-boirita-o-onurokti",
+    "indexPath": "stories/social-plot/sp-0001-boirita-o-onurokti/index.html"
   },
   {
-    "storySlug": "48-varate-protibadi",
-    "indexPath": "onugolpo/48-varate-protibadi/index.html"
+    "storySlug": "rt-0004-she-is-my-obsession",
+    "indexPath": "stories/romantic-thriller/rt-0004-she-is-my-obsession/index.html"
+  },
+  {
+    "storySlug": "ts-0001-oporicitar-preme",
+    "indexPath": "stories/teenager-special/ts-0001-oporicitar-preme/index.html"
   },
   {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
+    "storySlug": "48-varate-protibadi",
+    "indexPath": "onugolpo/48-varate-protibadi/index.html"
+  },
+  {
+    "storySlug": "5-valo-theko",
+    "indexPath": "onugolpo/5-valo-theko/index.html"
+  },
+  {
+    "storySlug": "fd-0015-baro-mash-e-borsha",
+    "indexPath": "stories/family-drama/fd-0015-baro-mash-e-borsha/index.html"
+  },
+  {
+    "storySlug": "fd-0008-bihonginir-bekul-mon",
+    "indexPath": "stories/family-drama/fd-0008-bihonginir-bekul-mon/index.html"
+  },
+  {
+    "storySlug": "fd-0005-se-amar-apon-jon",
+    "indexPath": "stories/family-drama/fd-0005-se-amar-apon-jon/index.html"
+  },
+  {
+    "storySlug": "rt-0006-obelar-otithi",
+    "indexPath": "stories/romantic-thriller/rt-0006-obelar-otithi/index.html"
+  },
+  {
     "storySlug": "bls-0008-mr-and-mrs-twins-return",
     "indexPath": "stories/bangla-love-story/bls-0008-mr-and-mrs-twins-return/index.html"
   },
   {
-    "storySlug": "bls-0012-rajniti-bonam-premniti",
-    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+    "storySlug": "sh-soc-0002-fuli-o-suva",
+    "indexPath": "short-stories/social/sh-soc-0002-fuli-o-suva/index.html"
   },
   {
-    "storySlug": "bls-0018-saheb-babur-bibi",
-    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
+    "storySlug": "sp-0004-tumi-thako-sindhupare",
+    "indexPath": "stories/social-plot/sp-0004-tumi-thako-sindhupare/index.html"
   }
 ]
