@@ -1,0 +1,2022 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Clip X — Personal Workspace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  /* LIGHT THEME (DEFAULT) */
+  --bg-page: #f4f6f9;
+  --bg-header: rgba(255, 255, 255, 0.94);
+  --bg-surface: #ffffff;
+  --bg-subtle: #eef2f6;
+  --bg-input: #f8fafc;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --text-faint: #64748b;
+  --border-color: #dbe2ea;
+  --border-strong: #cbd5e1;
+  --accent: #0284c7;
+  --accent-hover: #0369a1;
+  --accent-soft: rgba(2, 132, 199, 0.1);
+  --copy-bg: #0f172a;
+  --copy-hover: #1e293b;
+  --copy-text: #ffffff;
+  --danger: #dc2626;
+  --danger-soft: rgba(220, 38, 38, 0.1);
+  --success: #059669;
+  --warning: #d97706;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 16px 36px rgba(15, 23, 42, 0.16);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+}
+
+[data-theme="dark"]{
+  --bg-page: #090d16;
+  --bg-header: rgba(15, 23, 42, 0.94);
+  --bg-surface: #111827;
+  --bg-subtle: #1e293b;
+  --bg-input: #0b1120;
+  --text-main: #f1f5f9;
+  --text-muted: #cbd5e1;
+  --text-faint: #94a3b8;
+  --border-color: #1f2937;
+  --border-strong: #334155;
+  --accent: #38bdf8;
+  --accent-hover: #0ea5e9;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+  --copy-bg: #0284c7;
+  --copy-hover: #0369a1;
+  --copy-text: #ffffff;
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --success: #34d399;
+  --warning: #fbbf24;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.6);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body{
+  width: 100%;
+  min-height: 100%;
+  font-family: 'Noto Serif Bengali', system-ui, -apple-system, sans-serif;
+  background: var(--bg-page);
+  color: var(--text-main);
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+button, input, textarea{
+  font-family: 'Noto Serif Bengali', system-ui, -apple-system, sans-serif;
+}
+
+/* LOGIN OVERLAY SCREEN */
+.login-screen{
+  position: fixed;
+  inset: 0;
+  z-index: 20000;
+  background: var(--bg-page);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem;
+}
+
+.login-screen.hidden{
+  display: none;
+}
+
+.login-card{
+  width: 100%;
+  max-width: 400px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem 1.5rem;
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+}
+
+.login-badge{
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  margin-bottom: 0.65rem;
+}
+
+.login-card h2{
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: var(--text-main);
+  margin-bottom: 0.35rem;
+}
+
+.login-card p{
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin-bottom: 1.15rem;
+}
+
+.login-input-wrap{
+  position: relative;
+  margin-bottom: 0.85rem;
+}
+
+.login-input{
+  width: 100%;
+  height: 48px;
+  padding: 0 2.8rem 0 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-input);
+  color: var(--text-main);
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 2px;
+  outline: none;
+  transition: 0.15s ease;
+}
+
+.login-input:focus{
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.toggle-pass-btn{
+  position: absolute;
+  right: 0.55rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.login-submit-btn{
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.login-submit-btn:hover{
+  background: var(--accent-hover);
+}
+
+.login-submit-btn:disabled{
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.login-error{
+  margin-top: 0.75rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--danger);
+  min-height: 1.2rem;
+}
+
+/* APP SHELL */
+.app{
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app.locked{
+  display: none;
+}
+
+/* STICKY HEADER */
+.header{
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-header);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-color);
+  padding: 0.65rem clamp(0.75rem, 3vw, 1.5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.header-inner{
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.header-top{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.brand-wrap{
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.header h1{
+  font-size: clamp(1.05rem, 3vw, 1.6rem);
+  font-weight: 900;
+  color: var(--text-main);
+  letter-spacing: -0.2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-pill{
+  display: inline-flex;
+  align-items: center;
+  padding: 0.22rem 0.55rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.76rem;
+  font-weight: 800;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+@media (max-width: 600px){
+  .header-top{
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.45rem;
+  }
+  .brand-wrap{
+    justify-content: space-between;
+  }
+  .header-actions{
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .header-actions .tool-btn:not(.icon-only){
+    flex: 1;
+    white-space: nowrap;
+    padding: 0 0.45rem;
+    font-size: 0.8rem;
+  }
+  .header-actions .tool-btn.icon-only{
+    flex-shrink: 0;
+  }
+}
+
+/* SYNC STATUS BADGE */
+.sync-badge{
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.22rem 0.55rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.74rem;
+  font-weight: 700;
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  border: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.sync-dot{
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--success);
+}
+
+.sync-badge.pending .sync-dot{
+  background: var(--warning);
+}
+
+.sync-badge.offline .sync-dot{
+  background: var(--danger);
+}
+
+.sync-badge.syncing .sync-dot{
+  background: var(--accent);
+  animation: pulseDot 0.9s infinite alternate;
+}
+
+@keyframes pulseDot{
+  from { opacity: 0.35; transform: scale(0.85); }
+  to { opacity: 1; transform: scale(1.15); }
+}
+
+.header-actions{
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.tool-btn{
+  height: 36px;
+  padding: 0 0.7rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  font-size: 0.84rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.tool-btn:hover{
+  background: var(--bg-subtle);
+  border-color: var(--border-strong);
+}
+
+.tool-btn.icon-only{
+  width: 36px;
+  padding: 0;
+  font-size: 1rem;
+}
+
+.tool-btn.primary{
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+
+.tool-btn.primary:hover{
+  background: var(--accent-hover);
+}
+
+.tool-btn.logout-btn{
+  color: var(--danger);
+  border-color: var(--border-color);
+}
+
+.tool-btn.logout-btn:hover{
+  background: var(--danger-soft);
+  border-color: var(--danger);
+}
+
+/* PAGE TABS BAR */
+.page-nav{
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: var(--bg-subtle);
+  padding: 0.3rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.nav-arrow, .add-page-btn{
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  font-size: 0.85rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.nav-arrow:hover{
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.add-page-btn{
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.add-page-btn:hover{
+  background: var(--accent-hover);
+}
+
+.tabs-container{
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.tabs-container::-webkit-scrollbar{
+  display: none;
+}
+
+.page-tab{
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.38rem 0.7rem;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: clamp(0.84rem, 2.2vw, 0.96rem);
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: 0.15s ease;
+  user-select: none;
+}
+
+.page-tab:hover{
+  background: var(--bg-surface);
+  color: var(--text-main);
+}
+
+.page-tab.active{
+  background: var(--bg-surface);
+  color: var(--accent);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.tab-actions{
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.tab-icon-btn{
+  width: 20px;
+  height: 20px;
+  border: none;
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.tab-icon-btn:hover{
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.tab-icon-btn.del:hover{
+  background: var(--danger);
+  color: #ffffff;
+}
+
+/* MAIN WORKSPACE */
+.workspace{
+  flex: 1;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: clamp(0.85rem, 2.5vw, 1.4rem);
+  padding-bottom: 5.5rem;
+}
+
+/* TOOLBAR: PAGE TITLE + SEARCH + COUNT */
+.controls-bar{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.1rem;
+}
+
+.title-group{
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.title-group h2{
+  font-size: clamp(1.05rem, 2.8vw, 1.35rem);
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.card-count{
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  background: var(--bg-surface);
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+}
+
+.wc-toggle-btn{
+  height: 28px;
+  padding: 0 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  color: var(--text-muted);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.wc-toggle-btn:hover{
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.wc-toggle-btn.active{
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+
+.card-wc-badge{
+  height: 28px;
+  padding: 0 0.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  color: var(--text-main);
+  font-size: 0.78rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  user-select: none;
+}
+
+/* SEARCH BOX */
+.search-wrap{
+  position: relative;
+  flex: 1;
+  min-width: 220px;
+  max-width: 400px;
+}
+
+.search-icon{
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-faint);
+  font-size: 0.9rem;
+  pointer-events: none;
+}
+
+.search-input{
+  width: 100%;
+  height: 40px;
+  padding: 0 2.1rem 0 2.1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  font-size: 0.92rem;
+  font-weight: 600;
+  outline: none;
+  transition: 0.15s ease;
+}
+
+.search-input:focus{
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.clear-search-btn{
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.clear-search-btn.visible{
+  display: flex;
+}
+
+/* RESPONSIVE CARDS GRID */
+.cards-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: clamp(0.75rem, 2vw, 1.1rem);
+}
+
+@media (min-width: 390px) and (max-width: 580px){
+  .cards-grid{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.65rem;
+  }
+}
+
+/* SHARP, CLEAN CARD DESIGN */
+.card{
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: clamp(0.8rem, 2vw, 1.1rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 168px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.card:hover{
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent);
+}
+
+.card-header{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+
+.card-title{
+  font-size: clamp(0.98rem, 2.4vw, 1.18rem);
+  font-weight: 800;
+  color: var(--text-main);
+  line-height: 1.35;
+  word-break: break-word;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  cursor: pointer;
+}
+
+.card-title:hover{
+  color: var(--accent);
+}
+
+.card-tools{
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+
+.card-tool-btn{
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.card-tool-btn:hover{
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.card-tool-btn.del:hover{
+  background: var(--danger);
+  border-color: var(--danger);
+  color: #ffffff;
+}
+
+.card-preview{
+  font-size: clamp(0.82rem, 2vw, 0.92rem);
+  color: var(--text-muted);
+  line-height: 1.5;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  word-break: break-word;
+  background: var(--bg-input);
+  padding: 0.55rem 0.65rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  flex: 1;
+}
+
+.copy-btn{
+  width: 100%;
+  height: 44px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--copy-bg);
+  color: var(--copy-text);
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.copy-btn:hover{
+  background: var(--copy-hover);
+}
+
+.copy-btn:active{
+  transform: scale(0.98);
+}
+
+.copy-btn.copied{
+  background: var(--success) !important;
+  color: #ffffff;
+}
+
+/* PC LARGE SCREEN SCALING */
+@media (min-width: 1024px){
+  .page-tab{
+    font-size: 1.05rem;
+    padding: 0.48rem 0.95rem;
+  }
+  .cards-grid{
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.25rem;
+  }
+  .card{
+    min-height: 215px;
+    padding: 1.25rem;
+  }
+  .card-title{
+    font-size: 1.32rem;
+  }
+  .card-preview{
+    font-size: 1rem;
+  }
+  .copy-btn{
+    height: 50px;
+    font-size: 1.08rem;
+  }
+}
+
+/* FLOATING ACTION BUTTON */
+.fab-btn{
+  position: fixed;
+  right: 1.2rem;
+  bottom: 1.2rem;
+  z-index: 90;
+  height: 48px;
+  padding: 0 1.2rem;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 800;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.fab-btn:hover{
+  background: var(--accent-hover);
+}
+
+/* MODALS */
+.modal-overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(4px);
+  display: none;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 10000;
+}
+
+@media (min-width: 640px){
+  .modal-overlay{
+    align-items: center;
+    padding: 1rem;
+  }
+}
+
+.modal-overlay.show{
+  display: flex;
+}
+
+.modal-box{
+  width: 100%;
+  max-width: 540px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  padding: 1.35rem;
+  box-shadow: var(--shadow-lg);
+  animation: slideUp 0.18s ease;
+}
+
+@media (min-width: 640px){
+  .modal-box{
+    border-radius: var(--radius-lg);
+  }
+}
+
+@keyframes slideUp{
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.modal-box h3{
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 0.35rem;
+}
+
+.modal-box p{
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin-bottom: 0.95rem;
+}
+
+.modal-box input,
+.modal-box textarea{
+  width: 100%;
+  background: var(--bg-input);
+  color: var(--text-main);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 0.8rem 0.95rem;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 0.85rem;
+  outline: none;
+}
+
+.modal-box input:focus,
+.modal-box textarea:focus{
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.modal-box textarea{
+  min-height: 180px;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.modal-box input.secret-input{
+  text-align: center;
+  font-size: 1.35rem;
+  letter-spacing: 5px;
+}
+
+.preview-full-text{
+  background: var(--bg-input);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.9rem;
+  max-height: 50vh;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+}
+
+.modal-actions{
+  display: flex;
+  gap: 0.65rem;
+}
+
+.modal-actions button{
+  flex: 1;
+  height: 44px;
+  border-radius: var(--radius-md);
+  font-weight: 800;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.btn-cancel{
+  background: var(--bg-subtle);
+  color: var(--text-main);
+  border-color: var(--border-color) !important;
+}
+
+.btn-confirm{
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.btn-danger{
+  background: var(--danger);
+  color: #ffffff;
+}
+
+/* EMPTY STATE */
+.empty-state{
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  background: var(--bg-surface);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+/* TOAST */
+.toast{
+  position: fixed;
+  bottom: 1.3rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: #0f172a;
+  color: #ffffff;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.2s ease;
+  box-shadow: var(--shadow-lg);
+  z-index: 11000;
+}
+
+[data-theme="dark"] .toast{
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.toast.show{
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN SCREEN -->
+<div class="login-screen" id="loginScreen">
+  <div class="login-card">
+    <span class="login-badge">PERSONAL CLIPBOARD</span>
+    <h2>আপনার পাসওয়ার্ড বসান</h2>
+    <p>আপনার নির্ধারিত স্নিপেট ওয়ার্কস্পেস খুলতে পাসওয়ার্ড দিয়ে প্রবেশ করুন</p>
+    <div class="login-input-wrap">
+      <input type="password" class="login-input" id="loginPasswordInput" placeholder="••••••" autocomplete="off" />
+      <button type="button" class="toggle-pass-btn" id="togglePassVisibilityBtn" title="পাসওয়ার্ড দেখুন">👁</button>
+    </div>
+    <button type="button" class="login-submit-btn" id="loginSubmitBtn">প্রবেশ করুন</button>
+    <div class="login-error" id="loginErrorText"></div>
+  </div>
+</div>
+
+<!-- MAIN APP -->
+<div class="app locked" id="mainApp">
+
+  <!-- STICKY HEADER -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-top">
+        <div class="brand-wrap">
+          <h1 id="appBrandTitle">CLIP X</h1>
+          <span class="user-pill" id="activeUserBadge">User</span>
+          <div class="sync-badge" id="syncBadge" title="সিংক স্ট্যাটাস">
+            <span class="sync-dot"></span>
+            <span id="syncStatusText">Synced</span>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button class="tool-btn icon-only" id="themeToggleBtn" title="লাইট / ডার্ক মোড">🌙</button>
+          <button class="tool-btn" id="refreshBtn" title="Google Sheet থেকে রিফ্রেশ করুন">↻ সিংক</button>
+          <button class="tool-btn primary" id="topAddCardBtn">+ নতুন কার্ড</button>
+          <button class="tool-btn logout-btn" id="logoutBtn" title="লগআউট করে পাসওয়ার্ড পরিবর্তন করুন">লগআউট</button>
+        </div>
+      </div>
+
+      <!-- PAGE TABS -->
+      <div class="page-nav">
+        <button class="nav-arrow" id="prevPageBtn" title="আগের পাতা">&#9664;</button>
+        <div class="tabs-container" id="tabsContainer"></div>
+        <button class="nav-arrow" id="nextPageBtn" title="পরের পাতা">&#9654;</button>
+        <button class="add-page-btn" id="addPageBtn" title="নতুন পাতা তৈরি">+</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- WORKSPACE -->
+  <main class="workspace">
+    <div class="controls-bar">
+      <div class="title-group">
+        <h2 id="activePageTitle">লোড হচ্ছে...</h2>
+        <span class="card-count" id="cardCount">০টি কার্ড</span>
+        <button class="wc-toggle-btn" id="wcToggleBtn" title="শব্দ সংখ্যা (Word Count) চালু/বন্ধ করুন">WC</button>
+      </div>
+
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input type="text" class="search-input" id="searchInput" placeholder="কার্ড খুঁজুন (শিরোনাম বা লেখা)..." autocomplete="off" />
+        <button class="clear-search-btn" id="clearSearchBtn" title="সার্চ মুছুন">×</button>
+      </div>
+    </div>
+
+    <div class="cards-grid" id="cardsGrid"></div>
+  </main>
+
+  <!-- FLOATING ADD BUTTON -->
+  <button class="fab-btn" id="fabAddCardBtn">+ নতুন কার্ড</button>
+
+</div>
+
+<!-- CARD CREATE / EDIT MODAL -->
+<div class="modal-overlay" id="cardEditorModal">
+  <div class="modal-box">
+    <h3 id="editorModalTitle">নতুন কার্ড তৈরি করুন</h3>
+    <p id="editorModalDesc">কার্ডের শিরোনাম এবং কপি করার টেক্সট লিখুন:</p>
+    <input type="text" id="cardNameInput" placeholder="কার্ডের শিরোনাম (যেমন: প্রম্পট ১)" />
+    <textarea id="cardTextInput" placeholder="আপনার টেক্সট বা কোড এখানে পেস্ট করুন..."></textarea>
+    <div class="modal-actions">
+      <button class="btn-cancel" id="cancelCardModalBtn">বাতিল</button>
+      <button class="btn-confirm" id="saveCardModalBtn">সেভ করুন</button>
+    </div>
+  </div>
+</div>
+
+<!-- FULL PREVIEW MODAL -->
+<div class="modal-overlay" id="previewModal">
+  <div class="modal-box">
+    <h3 id="previewTitle">কার্ড প্রিভিউ</h3>
+    <p>সম্পূর্ণ লেখা নিচে দেখানো হলো:</p>
+    <div class="preview-full-text" id="previewBody"></div>
+    <div class="modal-actions">
+      <button class="btn-cancel" id="closePreviewBtn">বন্ধ করুন</button>
+      <button class="btn-confirm" id="previewCopyBtn">কপি করুন</button>
+    </div>
+  </div>
+</div>
+
+<!-- PROMPT MODAL (SECRET CODE / RENAME / NEW PAGE) -->
+<div class="modal-overlay" id="promptModal">
+  <div class="modal-box">
+    <h3 id="promptTitle">শিরোনাম</h3>
+    <p id="promptDesc">বিবরণ</p>
+    <input type="text" id="promptInput" autocomplete="off" />
+    <div class="modal-actions">
+      <button class="btn-cancel" id="promptCancelBtn">বাতিল</button>
+      <button class="btn-confirm" id="promptConfirmBtn">নিশ্চিত করুন</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">কপি হয়েছে</div>
+
+<script>
+(() => {
+  // আপনার Google Apps Script Web App URL এখানে বসান
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzqyGkby6A8wIOVEd76o36KadkQrNk-rmffksg--fwd8uwjjeBiuP2iWN8sued_tTGcoA/exec';
+  const SECRET_CODE = '1122';
+
+  const GLOBAL_KEYS = {
+    THEME: 'multi_clip_x_theme_v1',
+    SESSION_PASS: 'multi_clip_x_session_pass_v1',
+    SESSION_USER: 'multi_clip_x_session_user_v1'
+  };
+
+  let currentUserPassword = '';
+  let currentUserName = '';
+
+  let pages = [];
+  let cards = [];
+  let syncQueue = [];
+  let activePageId = null;
+  let editingCardId = null;
+  let searchQuery = '';
+  let isProcessingQueue = false;
+  let previewCurrentText = '';
+  let showWordCount = false;
+
+  // Login DOM
+  const loginScreen = document.getElementById('loginScreen');
+  const mainApp = document.getElementById('mainApp');
+  const loginPasswordInput = document.getElementById('loginPasswordInput');
+  const togglePassVisibilityBtn = document.getElementById('togglePassVisibilityBtn');
+  const loginSubmitBtn = document.getElementById('loginSubmitBtn');
+  const loginErrorText = document.getElementById('loginErrorText');
+
+  // App DOM
+  const appBrandTitle = document.getElementById('appBrandTitle');
+  const activeUserBadge = document.getElementById('activeUserBadge');
+  const logoutBtn = document.getElementById('logoutBtn');
+  const tabsContainer = document.getElementById('tabsContainer');
+  const activePageTitle = document.getElementById('activePageTitle');
+  const cardCount = document.getElementById('cardCount');
+  const wcToggleBtn = document.getElementById('wcToggleBtn');
+  const cardsGrid = document.getElementById('cardsGrid');
+  const searchInput = document.getElementById('searchInput');
+  const clearSearchBtn = document.getElementById('clearSearchBtn');
+
+  const syncBadge = document.getElementById('syncBadge');
+  const syncStatusText = document.getElementById('syncStatusText');
+  const themeToggleBtn = document.getElementById('themeToggleBtn');
+  const refreshBtn = document.getElementById('refreshBtn');
+  const addPageBtn = document.getElementById('addPageBtn');
+  const prevPageBtn = document.getElementById('prevPageBtn');
+  const nextPageBtn = document.getElementById('nextPageBtn');
+  const topAddCardBtn = document.getElementById('topAddCardBtn');
+  const fabAddCardBtn = document.getElementById('fabAddCardBtn');
+
+  const cardEditorModal = document.getElementById('cardEditorModal');
+  const editorModalTitle = document.getElementById('editorModalTitle');
+  const cardNameInput = document.getElementById('cardNameInput');
+  const cardTextInput = document.getElementById('cardTextInput');
+  const cancelCardModalBtn = document.getElementById('cancelCardModalBtn');
+  const saveCardModalBtn = document.getElementById('saveCardModalBtn');
+
+  const previewModal = document.getElementById('previewModal');
+  const previewTitle = document.getElementById('previewTitle');
+  const previewBody = document.getElementById('previewBody');
+  const closePreviewBtn = document.getElementById('closePreviewBtn');
+  const previewCopyBtn = document.getElementById('previewCopyBtn');
+
+  /* USER SCOPED STORAGE KEYS */
+  function getUserStorageKeys(){
+    const safeUser = encodeURIComponent(currentUserName || 'default');
+    return {
+      PAGES: `clip_x_${safeUser}_pages_v1`,
+      CARDS: `clip_x_${safeUser}_cards_v1`,
+      ACTIVE_PAGE: `clip_x_${safeUser}_active_page_v1`,
+      QUEUE: `clip_x_${safeUser}_sync_queue_v1`
+    };
+  }
+
+  function getWordCount(text){
+    const clean = String(text || '').trim();
+    return clean ? clean.split(/\s+/).length : 0;
+  }
+
+  wcToggleBtn.addEventListener('click', () => {
+    showWordCount = !showWordCount;
+    wcToggleBtn.classList.toggle('active', showWordCount);
+    renderCards();
+  });
+
+  /* THEME MANAGEMENT */
+  function initTheme(){
+    const savedTheme = localStorage.getItem(GLOBAL_KEYS.THEME) || 'light';
+    applyTheme(savedTheme);
+  }
+
+  function applyTheme(theme){
+    if(theme === 'dark'){
+      document.documentElement.setAttribute('data-theme', 'dark');
+      themeToggleBtn.textContent = '☀️';
+      themeToggleBtn.title = 'লাইট মোড চালু করুন';
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+      themeToggleBtn.textContent = '🌙';
+      themeToggleBtn.title = 'ডার্ক মোড চালু করুন';
+    }
+    localStorage.setItem(GLOBAL_KEYS.THEME, theme);
+  }
+
+  themeToggleBtn.addEventListener('click', () => {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    applyTheme(isDark ? 'light' : 'dark');
+  });
+
+  /* TOAST */
+  function showToast(text){
+    const toast = document.getElementById('toast');
+    toast.textContent = text;
+    toast.classList.add('show');
+    clearTimeout(toast._timer);
+    toast._timer = setTimeout(() => {
+      toast.classList.remove('show');
+    }, 1700);
+  }
+
+  /* SYNC BADGE UI */
+  function updateSyncStatus(state = 'synced'){
+    syncBadge.className = 'sync-badge';
+    if(!navigator.onLine){
+      syncBadge.classList.add('offline');
+      syncStatusText.textContent = syncQueue.length > 0
+        ? `Offline (${syncQueue.length} বাকি)`
+        : 'Offline';
+      return;
+    }
+
+    if(state === 'syncing' || isProcessingQueue){
+      syncBadge.classList.add('syncing');
+      syncStatusText.textContent = 'Syncing...';
+    } else if(syncQueue.length > 0){
+      syncBadge.classList.add('pending');
+      syncStatusText.textContent = `Pending (${syncQueue.length})`;
+    } else {
+      syncStatusText.textContent = 'Synced';
+    }
+  }
+
+  /* LOCAL STORAGE CACHE (PER USER) */
+  function loadFromCache(){
+    const keys = getUserStorageKeys();
+    try{
+      pages = JSON.parse(localStorage.getItem(keys.PAGES)) || [];
+      cards = JSON.parse(localStorage.getItem(keys.CARDS)) || [];
+      syncQueue = JSON.parse(localStorage.getItem(keys.QUEUE)) || [];
+      activePageId = localStorage.getItem(keys.ACTIVE_PAGE) || null;
+    }catch(e){
+      pages = [];
+      cards = [];
+      syncQueue = [];
+    }
+  }
+
+  function saveToCache(){
+    if(!currentUserName) return;
+    const keys = getUserStorageKeys();
+    localStorage.setItem(keys.PAGES, JSON.stringify(pages));
+    localStorage.setItem(keys.CARDS, JSON.stringify(cards));
+    localStorage.setItem(keys.QUEUE, JSON.stringify(syncQueue));
+    if(activePageId){
+      localStorage.setItem(keys.ACTIVE_PAGE, activePageId);
+    }
+    updateSyncStatus();
+  }
+
+  function generateId(){
+    return Date.now() + Math.random().toString(36).slice(2, 7);
+  }
+
+  /* OFFLINE QUEUE + AUTO SYNC ENGINE */
+  function enqueueAction(payload){
+    syncQueue.push({
+      ...payload,
+      password: currentUserPassword
+    });
+    saveToCache();
+    processSyncQueue();
+  }
+
+  async function processSyncQueue(){
+    if(isProcessingQueue || syncQueue.length === 0 || !navigator.onLine || !currentUserPassword){
+      updateSyncStatus();
+      return;
+    }
+
+    isProcessingQueue = true;
+    updateSyncStatus('syncing');
+
+    while(syncQueue.length > 0 && navigator.onLine){
+      const currentJob = {
+        ...syncQueue[0],
+        password: currentUserPassword
+      };
+      try{
+        const res = await fetch(SCRIPT_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(currentJob)
+        });
+        const result = await res.json();
+        if(result.status === 'success'){
+          syncQueue.shift();
+          saveToCache();
+        } else if(result.status === 'unauthorized'){
+          handleLogout('পাসওয়ার্ড পরিবর্তন হয়েছে, আবার লগইন করুন');
+          break;
+        } else {
+          break;
+        }
+      }catch(err){
+        console.warn('Auto-sync paused, will retry when online:', err);
+        break;
+      }
+    }
+
+    isProcessingQueue = false;
+    updateSyncStatus();
+  }
+
+  /* FETCH LATEST FROM GOOGLE SHEET FOR LOGGED IN USER */
+  async function syncFromServer(isManual = false){
+    if(!currentUserPassword) return;
+
+    if(!navigator.onLine){
+      if(isManual) showToast('অফলাইন: লোকাল ক্যাশ থেকে চলছে');
+      updateSyncStatus();
+      return;
+    }
+
+    if(syncQueue.length > 0){
+      await processSyncQueue();
+      if(syncQueue.length > 0) return;
+    }
+
+    updateSyncStatus('syncing');
+    try{
+      const url = `${SCRIPT_URL}?password=${encodeURIComponent(currentUserPassword)}`;
+      const res = await fetch(url);
+      const data = await res.json();
+
+      if(data.status === 'unauthorized'){
+        handleLogout('পাসওয়ার্ড সঠিক নয় বা পরিবর্তন করা হয়েছে');
+        return;
+      }
+
+      if(data.status === 'success'){
+        currentUserName = data.userName;
+        localStorage.setItem(GLOBAL_KEYS.SESSION_USER, currentUserName);
+        updateUserHeader();
+
+        pages = data.pages || [];
+        cards = data.cards || [];
+
+        if(pages.length === 0){
+          const defaultPage = { id: generateId(), name: 'স্নিপেট শিট ১' };
+          pages.push(defaultPage);
+          enqueueAction({ action: 'create_page', ...defaultPage });
+        }
+
+        if(!activePageId || !pages.some(p => p.id === activePageId)){
+          activePageId = pages[0].id;
+        }
+
+        saveToCache();
+        renderPages();
+        renderCards();
+        if(isManual) showToast(`✓ ${currentUserName}-এর শিট সিংক সম্পন্ন`);
+      }
+    }catch(err){
+      console.error(err);
+      if(isManual) showToast('সিংক ব্যর্থ হয়েছে, ক্যাশ ডাটা দেখানো হচ্ছে');
+    }finally{
+      updateSyncStatus();
+    }
+  }
+
+  function updateUserHeader(){
+    appBrandTitle.textContent = `${currentUserName.toUpperCase()} CLIP X`;
+    activeUserBadge.textContent = `👤 ${currentUserName}`;
+    document.title = `${currentUserName} — Clip X`;
+  }
+
+  function enterWorkspace(userName, password){
+    currentUserName = userName;
+    currentUserPassword = password;
+
+    localStorage.setItem(GLOBAL_KEYS.SESSION_USER, userName);
+    localStorage.setItem(GLOBAL_KEYS.SESSION_PASS, password);
+
+    updateUserHeader();
+    loadFromCache();
+
+    if(pages.length === 0){
+      const defaultPage = { id: generateId(), name: 'স্নিপেট শিট ১' };
+      pages.push(defaultPage);
+      activePageId = defaultPage.id;
+      saveToCache();
+    } else if(!activePageId || !pages.some(p => p.id === activePageId)){
+      activePageId = pages[0].id;
+    }
+
+    loginScreen.classList.add('hidden');
+    mainApp.classList.remove('locked');
+
+    renderPages();
+    renderCards();
+    updateSyncStatus();
+  }
+
+  function handleLogout(msg = ''){
+    currentUserPassword = '';
+    currentUserName = '';
+    pages = [];
+    cards = [];
+    syncQueue = [];
+    activePageId = null;
+
+    localStorage.removeItem(GLOBAL_KEYS.SESSION_PASS);
+    localStorage.removeItem(GLOBAL_KEYS.SESSION_USER);
+
+    loginPasswordInput.value = '';
+    loginErrorText.textContent = msg;
+    mainApp.classList.add('locked');
+    loginScreen.classList.remove('hidden');
+    setTimeout(() => loginPasswordInput.focus(), 60);
+  }
+
+  /* LOGIN HANDLERS */
+  togglePassVisibilityBtn.addEventListener('click', () => {
+    const isPass = loginPasswordInput.type === 'password';
+    loginPasswordInput.type = isPass ? 'text' : 'password';
+    togglePassVisibilityBtn.textContent = isPass ? '🙈' : '👁';
+  });
+
+  async function attemptLogin(){
+    const pass = loginPasswordInput.value.trim();
+    if(!pass){
+      loginErrorText.textContent = 'অনুগ্রহ করে আপনার পাসওয়ার্ড লিখুন';
+      loginPasswordInput.focus();
+      return;
+    }
+
+    loginErrorText.textContent = '';
+    loginSubmitBtn.disabled = true;
+    loginSubmitBtn.textContent = 'যাচাই করা হচ্ছে...';
+
+    try{
+      const url = `${SCRIPT_URL}?password=${encodeURIComponent(pass)}`;
+      const res = await fetch(url);
+      const data = await res.json();
+
+      if(data.status === 'success' && data.userName){
+        enterWorkspace(data.userName, pass);
+
+        pages = data.pages || [];
+        cards = data.cards || [];
+
+        if(pages.length === 0){
+          const defaultPage = { id: generateId(), name: 'স্নিপেট শিট ১' };
+          pages.push(defaultPage);
+          activePageId = defaultPage.id;
+          enqueueAction({ action: 'create_page', ...defaultPage });
+        } else if(!activePageId || !pages.some(p => p.id === activePageId)){
+          activePageId = pages[0].id;
+        }
+
+        saveToCache();
+        renderPages();
+        renderCards();
+        showToast(`স্বাগতম, ${data.userName}!`);
+      } else {
+        loginErrorText.textContent = data.message || 'ভুল পাসওয়ার্ড! সঠিক পাসওয়ার্ড দিন।';
+        loginPasswordInput.select();
+      }
+    }catch(err){
+      console.error(err);
+      loginErrorText.textContent = 'সার্ভারের সাথে সংযোগ হচ্ছে না। ইন্টারনেট বা Script URL চেক করুন।';
+    }finally{
+      loginSubmitBtn.disabled = false;
+      loginSubmitBtn.textContent = 'প্রবেশ করুন';
+    }
+  }
+
+  loginSubmitBtn.addEventListener('click', attemptLogin);
+  loginPasswordInput.addEventListener('keydown', (e) => {
+    if(e.key === 'Enter') attemptLogin();
+  });
+
+  logoutBtn.addEventListener('click', () => {
+    handleLogout('');
+    showToast('লগআউট সম্পন্ন হয়েছে');
+  });
+
+  window.addEventListener('online', () => {
+    if(!currentUserPassword) return;
+    showToast('🌐 ইন্টারনেট সংযুক্ত হয়েছে, অটো-সিংক চলছে...');
+    processSyncQueue().then(() => syncFromServer(false));
+  });
+
+  window.addEventListener('offline', () => {
+    if(!currentUserPassword) return;
+    showToast('📴 অফলাইন মোড: পরিবর্তন লোকাল ক্যাশে জমা থাকবে');
+    updateSyncStatus();
+  });
+
+  /* PROMPT MODAL HELPER */
+  function openPromptModal({ title, desc, placeholder = '', defaultValue = '', isSecret = false }){
+    return new Promise((resolve) => {
+      const modal = document.getElementById('promptModal');
+      const pTitle = document.getElementById('promptTitle');
+      const pDesc = document.getElementById('promptDesc');
+      const pInput = document.getElementById('promptInput');
+      const cancelBtn = document.getElementById('promptCancelBtn');
+      const confirmBtn = document.getElementById('promptConfirmBtn');
+
+      pTitle.textContent = title;
+      pDesc.textContent = desc;
+      pInput.placeholder = placeholder;
+      pInput.value = defaultValue;
+      pInput.type = isSecret ? 'password' : 'text';
+      pInput.inputMode = isSecret ? 'numeric' : 'text';
+      pInput.className = isSecret ? 'secret-input' : '';
+      confirmBtn.className = isSecret ? 'btn-danger' : 'btn-confirm';
+      confirmBtn.textContent = isSecret ? 'ডিলিট করুন' : 'সেভ করুন';
+
+      modal.classList.add('show');
+      setTimeout(() => pInput.focus(), 60);
+
+      const cleanup = () => {
+        modal.classList.remove('show');
+        cancelBtn.removeEventListener('click', onCancel);
+        confirmBtn.removeEventListener('click', onConfirm);
+        pInput.removeEventListener('keydown', onKey);
+      };
+
+      const onCancel = () => { cleanup(); resolve(null); };
+      const onConfirm = () => { const val = pInput.value.trim(); cleanup(); resolve(val); };
+      const onKey = (e) => {
+        if(e.key === 'Enter') onConfirm();
+        if(e.key === 'Escape') onCancel();
+      };
+
+      cancelBtn.addEventListener('click', onCancel);
+      confirmBtn.addEventListener('click', onConfirm);
+      pInput.addEventListener('keydown', onKey);
+    });
+  }
+
+  async function verifySecretCode(itemLabel){
+    const inputCode = await openPromptModal({
+      title: '🔒 সিক্রেট কোড দিন',
+      desc: `"${itemLabel}" ডিলিট করতে সিক্রেট কোড লিখুন:`,
+      placeholder: '••••',
+      isSecret: true
+    });
+
+    if(inputCode === null) return false;
+    if(inputCode !== SECRET_CODE){
+      showToast('❌ ভুল সিক্রেট কোড!');
+      return false;
+    }
+    return true;
+  }
+
+  /* CARD EDITOR MODAL */
+  function openCardEditor(card = null){
+    if(card){
+      editingCardId = card.id;
+      editorModalTitle.textContent = 'কার্ড এডিট করুন';
+      cardNameInput.value = card.name;
+      cardTextInput.value = card.text;
+      saveCardModalBtn.textContent = 'আপডেট করুন';
+    } else {
+      editingCardId = null;
+      editorModalTitle.textContent = 'নতুন কার্ড তৈরি করুন';
+      cardNameInput.value = '';
+      cardTextInput.value = '';
+      saveCardModalBtn.textContent = 'সেভ করুন';
+    }
+    cardEditorModal.classList.add('show');
+    setTimeout(() => cardNameInput.focus(), 60);
+  }
+
+  function closeCardEditor(){
+    cardEditorModal.classList.remove('show');
+    editingCardId = null;
+  }
+
+  topAddCardBtn.addEventListener('click', () => openCardEditor());
+  fabAddCardBtn.addEventListener('click', () => openCardEditor());
+  cancelCardModalBtn.addEventListener('click', closeCardEditor);
+
+  /* FULL PREVIEW MODAL */
+  function openPreviewModal(card){
+    previewTitle.textContent = card.name;
+    previewBody.textContent = card.text;
+    previewCurrentText = card.text;
+    previewModal.classList.add('show');
+  }
+
+  closePreviewBtn.addEventListener('click', () => {
+    previewModal.classList.remove('show');
+  });
+
+  previewCopyBtn.addEventListener('click', async () => {
+    try{
+      await navigator.clipboard.writeText(previewCurrentText);
+      showToast('✓ সম্পূর্ণ লেখা কপি হয়েছে');
+      previewModal.classList.remove('show');
+    }catch{
+      showToast('কপি করা যায়নি');
+    }
+  });
+
+  /* RENDER PAGES */
+  function renderPages(){
+    tabsContainer.innerHTML = '';
+
+    pages.forEach(page => {
+      const tab = document.createElement('div');
+      tab.className = `page-tab ${page.id === activePageId ? 'active' : ''}`;
+
+      const nameSpan = document.createElement('span');
+      nameSpan.textContent = page.name;
+
+      const actionsDiv = document.createElement('div');
+      actionsDiv.className = 'tab-actions';
+
+      const renameBtn = document.createElement('button');
+      renameBtn.className = 'tab-icon-btn';
+      renameBtn.title = 'নাম পরিবর্তন';
+      renameBtn.textContent = '✎';
+
+      const delPageBtn = document.createElement('button');
+      delPageBtn.className = 'tab-icon-btn del';
+      delPageBtn.title = 'পাতা ডিলিট';
+      delPageBtn.textContent = '×';
+
+      actionsDiv.appendChild(renameBtn);
+      actionsDiv.appendChild(delPageBtn);
+
+      tab.appendChild(nameSpan);
+      tab.appendChild(actionsDiv);
+
+      tab.addEventListener('click', () => {
+        if(activePageId !== page.id){
+          switchPage(page.id);
+        }
+      });
+
+      nameSpan.addEventListener('dblclick', (e) => {
+        e.stopPropagation();
+        handleRenamePage(page);
+      });
+
+      renameBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        handleRenamePage(page);
+      });
+
+      delPageBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        handleDeletePage(page);
+      });
+
+      tabsContainer.appendChild(tab);
+
+      if(page.id === activePageId){
+        activePageTitle.textContent = page.name;
+        tab.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+      }
+    });
+  }
+
+  function switchPage(pageId){
+    activePageId = pageId;
+    searchQuery = '';
+    searchInput.value = '';
+    clearSearchBtn.classList.remove('visible');
+    saveToCache();
+    renderPages();
+    renderCards();
+  }
+
+  /* PAGE ACTIONS */
+  addPageBtn.addEventListener('click', async () => {
+    const defaultName = `স্নিপেট শিট ${pages.length + 1}`;
+    const newName = await openPromptModal({
+      title: 'নতুন পাতা তৈরি করুন',
+      desc: 'নতুন পাতার নাম লিখুন:',
+      defaultValue: defaultName
+    });
+
+    if(!newName) return;
+
+    const newPage = { id: generateId(), name: newName };
+    pages.push(newPage);
+    switchPage(newPage.id);
+    enqueueAction({ action: 'create_page', ...newPage });
+    showToast('✓ নতুন পাতা তৈরি হয়েছে');
+  });
+
+  async function handleRenamePage(page){
+    const updatedName = await openPromptModal({
+      title: 'পাতার নাম পরিবর্তন',
+      desc: 'নতুন নাম লিখুন:',
+      defaultValue: page.name
+    });
+
+    if(!updatedName || updatedName === page.name) return;
+
+    page.name = updatedName;
+    saveToCache();
+    renderPages();
+    enqueueAction({ action: 'rename_page', id: page.id, name: updatedName });
+    showToast('✓ নাম পরিবর্তন হয়েছে');
+  }
+
+  async function handleDeletePage(page){
+    if(pages.length <= 1){
+      showToast('সর্বনিম্ন ১টি পাতা থাকতে হবে');
+      return;
+    }
+
+    const verified = await verifySecretCode(page.name);
+    if(!verified) return;
+
+    pages = pages.filter(p => p.id !== page.id);
+    cards = cards.filter(c => c.pageId !== page.id);
+
+    if(activePageId === page.id){
+      switchPage(pages[0].id);
+    } else {
+      saveToCache();
+      renderPages();
+    }
+
+    enqueueAction({ action: 'delete_page', id: page.id });
+    showToast('✓ পাতা ডিলিট হয়েছে');
+  }
+
+  prevPageBtn.addEventListener('click', () => {
+    if(pages.length <= 1) return;
+    const idx = pages.findIndex(p => p.id === activePageId);
+    const prevIdx = (idx - 1 + pages.length) % pages.length;
+    switchPage(pages[prevIdx].id);
+  });
+
+  nextPageBtn.addEventListener('click', () => {
+    if(pages.length <= 1) return;
+    const idx = pages.findIndex(p => p.id === activePageId);
+    const nextIdx = (idx + 1) % pages.length;
+    switchPage(pages[nextIdx].id);
+  });
+
+  /* SEARCH SYSTEM */
+  searchInput.addEventListener('input', (e) => {
+    searchQuery = e.target.value.trim().toLowerCase();
+    clearSearchBtn.classList.toggle('visible', searchQuery.length > 0);
+    renderCards();
+  });
+
+  clearSearchBtn.addEventListener('click', () => {
+    searchQuery = '';
+    searchInput.value = '';
+    clearSearchBtn.classList.remove('visible');
+    renderCards();
+    searchInput.focus();
+  });
+
+  /* RENDER CARDS */
+  function renderCards(){
+    cardsGrid.innerHTML = '';
+    const pageCards = cards.filter(c => c.pageId === activePageId);
+    const filteredCards = searchQuery
+      ? pageCards.filter(c =>
+          c.name.toLowerCase().includes(searchQuery) ||
+          c.text.toLowerCase().includes(searchQuery)
+        )
+      : pageCards;
+
+    cardCount.textContent = searchQuery
+      ? `${filteredCards.length} / ${pageCards.length}টি কার্ড`
+      : `${pageCards.length}টি কার্ড`;
+
+    if(pageCards.length === 0){
+      cardsGrid.innerHTML = `
+        <div class="empty-state">
+          এই পাতায় এখনো কোনো কার্ড নেই। নিচের <strong>"+ নতুন কার্ড"</strong> বাটনে ক্লিক করে কার্ড যোগ করুন।
+        </div>
+      `;
+      return;
+    }
+
+    if(filteredCards.length === 0){
+      cardsGrid.innerHTML = `
+        <div class="empty-state">
+          "${searchInput.value}" নামে কোনো কার্ড খুঁজে পাওয়া যায়নি।
+        </div>
+      `;
+      return;
+    }
+
+    filteredCards.forEach(card => {
+      const div = document.createElement('div');
+      div.className = 'card';
+
+      const headerDiv = document.createElement('div');
+      headerDiv.className = 'card-header';
+
+      const titleDiv = document.createElement('div');
+      titleDiv.className = 'card-title';
+      titleDiv.textContent = card.name;
+      titleDiv.title = 'সম্পূর্ণ দেখতে ক্লিক করুন';
+
+      const toolsDiv = document.createElement('div');
+      toolsDiv.className = 'card-tools';
+
+      if(showWordCount){
+        const wcBadge = document.createElement('span');
+        wcBadge.className = 'card-wc-badge';
+        wcBadge.title = 'মোট শব্দ সংখ্যা';
+        wcBadge.textContent = getWordCount(card.text);
+        toolsDiv.appendChild(wcBadge);
+      }
+
+      const viewBtn = document.createElement('button');
+      viewBtn.className = 'card-tool-btn';
+      viewBtn.title = 'সম্পূর্ণ দেখুন';
+      viewBtn.textContent = '👁';
+
+      const editCardBtn = document.createElement('button');
+      editCardBtn.className = 'card-tool-btn';
+      editCardBtn.title = 'এডিট';
+      editCardBtn.textContent = '✎';
+
+      const delCardBtn = document.createElement('button');
+      delCardBtn.className = 'card-tool-btn del';
+      delCardBtn.title = 'ডিলিট';
+      delCardBtn.textContent = '🗑';
+
+      toolsDiv.appendChild(viewBtn);
+      toolsDiv.appendChild(editCardBtn);
+      toolsDiv.appendChild(delCardBtn);
+
+      headerDiv.appendChild(titleDiv);
+      headerDiv.appendChild(toolsDiv);
+
+      const previewDiv = document.createElement('div');
+      previewDiv.className = 'card-preview';
+      previewDiv.textContent = card.text;
+      previewDiv.title = 'সম্পূর্ণ দেখতে ক্লিক করুন';
+
+      const copyBtn = document.createElement('button');
+      copyBtn.className = 'copy-btn';
+      copyBtn.textContent = 'কপি করুন';
+
+      div.appendChild(headerDiv);
+      div.appendChild(previewDiv);
+      div.appendChild(copyBtn);
+
+      titleDiv.addEventListener('click', () => openPreviewModal(card));
+      previewDiv.addEventListener('click', () => openPreviewModal(card));
+      viewBtn.addEventListener('click', () => openPreviewModal(card));
+
+      editCardBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openCardEditor(card);
+      });
+
+      delCardBtn.addEventListener('click', async (e) => {
+        e.stopPropagation();
+        const verified = await verifySecretCode(card.name);
+        if(!verified) return;
+
+        cards = cards.filter(c => c.id !== card.id);
+        saveToCache();
+        renderCards();
+        enqueueAction({ action: 'delete_card', id: card.id });
+        showToast('✓ কার্ড ডিলিট হয়েছে');
+      });
+
+      copyBtn.addEventListener('click', async (e) => {
+        e.stopPropagation();
+        try{
+          await navigator.clipboard.writeText(card.text);
+          copyBtn.classList.add('copied');
+          copyBtn.textContent = '✓ কপি হয়েছে';
+          showToast('✓ ক্লিপবোর্ডে কপি হয়েছে');
+          setTimeout(() => {
+            copyBtn.classList.remove('copied');
+            copyBtn.textContent = 'কপি করুন';
+          }, 1200);
+        }catch{
+          showToast('কপি করা যায়নি');
+        }
+      });
+
+      cardsGrid.appendChild(div);
+    });
+  }
+
+  /* SAVE OR UPDATE CARD (INSTANT CACHE + AUTO SYNC) */
+  saveCardModalBtn.addEventListener('click', () => {
+    const name = cardNameInput.value.trim();
+    const text = cardTextInput.value.trim();
+
+    if(!name || !text){
+      showToast('শিরোনাম এবং লেখা দুটিই পূরণ করুন');
+      return;
+    }
+
+    if(editingCardId){
+      const targetId = editingCardId;
+      closeCardEditor();
+
+      const index = cards.findIndex(c => c.id === targetId);
+      if(index !== -1){
+        cards[index] = { ...cards[index], name, text };
+      }
+
+      saveToCache();
+      renderCards();
+      enqueueAction({ action: 'update_card', id: targetId, name, text });
+      showToast('✓ কার্ড আপডেট হয়েছে');
+    } else {
+      closeCardEditor();
+
+      const newCard = {
+        id: generateId(),
+        pageId: activePageId,
+        name,
+        text
+      };
+
+      cards.push(newCard);
+      saveToCache();
+      renderCards();
+      enqueueAction({ action: 'create_card', ...newCard });
+      showToast('✓ নতুন কার্ড সেভ হয়েছে');
+    }
+  });
+
+  /* MANUAL SYNC */
+  refreshBtn.addEventListener('click', () => {
+    syncFromServer(true);
+  });
+
+  /* INITIALIZATION */
+  initTheme();
+
+  const savedPass = localStorage.getItem(GLOBAL_KEYS.SESSION_PASS);
+  const savedUser = localStorage.getItem(GLOBAL_KEYS.SESSION_USER);
+
+  if(savedPass && savedUser){
+    enterWorkspace(savedUser, savedPass);
+    processSyncQueue().then(() => syncFromServer(false));
+  } else {
+    setTimeout(() => loginPasswordInput.focus(), 60);
+  }
+})();
+</script>
+
+</body>
+</html>
