@@ -1,34 +1,26 @@
 [
   {
-    "storySlug": "bs-0001-hawar-sure-veshe",
-    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
-  },
-  {
-    "storySlug": "bls-0009-neshamoy-asokti",
-    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
+    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
   },
   {
     "storySlug": "48-varate-protibadi",
     "indexPath": "onugolpo/48-varate-protibadi/index.html"
   },
   {
-    "storySlug": "bs-0008-rupkothar-preme",
-    "indexPath": "stories/bangla-suspense/bs-0008-rupkothar-preme/index.html"
+    "storySlug": "bls-0009-neshamoy-asokti",
+    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+  },
+  {
+    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
+    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
   },
   {
     "storySlug": "fd-0015-baro-mash-e-borsha",
     "indexPath": "stories/family-drama/fd-0015-baro-mash-e-borsha/index.html"
   },
   {
-    "storySlug": "bls-0018-saheb-babur-bibi",
-    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
-  },
-  {
-    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
-    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
-  },
-  {
-    "storySlug": "bls-0012-rajniti-bonam-premniti",
-    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+    "storySlug": "18-oronne-premprohor",
+    "indexPath": "onugolpo/18-oronne-premprohor/index.html"
   }
 ]
