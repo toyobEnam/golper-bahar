@@ -1,10 +1,14 @@
 [
   {
-    "storySlug": "fd-0015-baro-mash-e-borsha",
-    "indexPath": "stories/family-drama/fd-0015-baro-mash-e-borsha/index.html"
-  },
-  {
     "storySlug": "bs-0004-shotabdi-periye",
     "indexPath": "stories/bangla-suspense/bs-0004-shotabdi-periye/index.html"
+  },
+  {
+    "storySlug": "ss-0001-bibaho-bivrat-dotcom",
+    "indexPath": "stories/sangsarik/ss-0001-bibaho-bivrat-dotcom/index.html"
+  },
+  {
+    "storySlug": "35-vul-thikanay-kham",
+    "indexPath": "onugolpo/35-vul-thikanay-kham/index.html"
   }
 ]
