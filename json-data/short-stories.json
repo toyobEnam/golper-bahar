@@ -151,5 +151,14 @@
   "categoryName": "লাভ থ্রিলার",
   "categorySlug": "love-thriller",
   "storySlug": "sh-lt-0001-unfolded-love"
+},
+{
+  "storyName": "পারুলতা",
+  "writerName": "মাহা আরাত",
+  "writerSlug": "a021-maha-aarat",
+  "storyType": "short-story",
+  "categoryName": "ফ্যামিলি",
+  "categorySlug": "family",
+  "storySlug": "sh-fam-0005-parulota"
 }
 ]
