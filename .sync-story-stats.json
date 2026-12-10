@@ -1,22 +1,34 @@
 [
   {
-    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
-    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
-  },
-  {
-    "storySlug": "bs-0003-biborno-bosonto",
-    "indexPath": "stories/bangla-suspense/bs-0003-biborno-bosonto/index.html"
-  },
-  {
-    "storySlug": "bls-0018-saheb-babur-bibi",
-    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
-  },
-  {
-    "storySlug": "bs-0001-hawar-sure-veshe",
-    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
+    "storySlug": "fd-0011-vromor-koiyo-giya",
+    "indexPath": "stories/family-drama/fd-0011-vromor-koiyo-giya/index.html"
   },
   {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+  },
+  {
+    "storySlug": "fd-0003-premvuboner-otoshi",
+    "indexPath": "stories/family-drama/fd-0003-premvuboner-otoshi/index.html"
+  },
+  {
+    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
+    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
+  },
+  {
+    "storySlug": "bls-0019-shukno-bokuler-mala",
+    "indexPath": "stories/bangla-love-story/bls-0019-shukno-bokuler-mala/index.html"
+  },
+  {
+    "storySlug": "sp-0003-adhfota-premer-ful",
+    "indexPath": "stories/social-plot/sp-0003-adhfota-premer-ful/index.html"
+  },
+  {
+    "storySlug": "ss-0004-nil-cokher-opekkhay",
+    "indexPath": "stories/sangsarik/ss-0004-nil-cokher-opekkhay/index.html"
+  },
+  {
+    "storySlug": "bls-0018-saheb-babur-bibi",
+    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
   }
 ]
