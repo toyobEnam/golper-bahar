@@ -1,22 +1,10 @@
 [
   {
-    "postId": "sp_1796758026767",
-    "syncedStars": 2
-  },
-  {
     "postId": "sp_1796641946233",
-    "syncedStars": 2
+    "syncedStars": 1
   },
   {
     "postId": "sp_1796499275873",
-    "syncedStars": 1
-  },
-  {
-    "postId": "sp_1796488141882",
-    "syncedStars": 1
-  },
-  {
-    "postId": "sp_1796315591273",
     "syncedStars": 1
   },
   {
@@ -24,7 +12,19 @@
     "syncedStars": 1
   },
   {
+    "postId": "sp_1796315591273",
+    "syncedStars": 1
+  },
+  {
     "postId": "sp_1796364714267",
+    "syncedStars": 1
+  },
+  {
+    "postId": "sp_1796488141882",
+    "syncedStars": 1
+  },
+  {
+    "postId": "sp_1796758026767",
     "syncedStars": 1
   }
 ]
