@@ -1,34 +1,30 @@
 [
   {
-    "storySlug": "fd-0011-vromor-koiyo-giya",
-    "indexPath": "stories/family-drama/fd-0011-vromor-koiyo-giya/index.html"
-  },
-  {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "fd-0003-premvuboner-otoshi",
-    "indexPath": "stories/family-drama/fd-0003-premvuboner-otoshi/index.html"
+    "storySlug": "bls-0008-mr-and-mrs-twins-return",
+    "indexPath": "stories/bangla-love-story/bls-0008-mr-and-mrs-twins-return/index.html"
   },
   {
-    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
-    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
+    "storySlug": "36-mitther-neelpotro",
+    "indexPath": "onugolpo/36-mitther-neelpotro/index.html"
   },
   {
-    "storySlug": "bls-0019-shukno-bokuler-mala",
-    "indexPath": "stories/bangla-love-story/bls-0019-shukno-bokuler-mala/index.html"
+    "storySlug": "sh-soc-0002-fuli-o-suva",
+    "indexPath": "short-stories/social/sh-soc-0002-fuli-o-suva/index.html"
   },
   {
-    "storySlug": "sp-0003-adhfota-premer-ful",
-    "indexPath": "stories/social-plot/sp-0003-adhfota-premer-ful/index.html"
-  },
-  {
-    "storySlug": "ss-0004-nil-cokher-opekkhay",
-    "indexPath": "stories/sangsarik/ss-0004-nil-cokher-opekkhay/index.html"
+    "storySlug": "fd-0004-mr-and-mrs-twins",
+    "indexPath": "stories/family-drama/fd-0004-mr-and-mrs-twins/index.html"
   },
   {
     "storySlug": "bls-0018-saheb-babur-bibi",
     "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
+  },
+  {
+    "storySlug": "fd-0011-vromor-koiyo-giya",
+    "indexPath": "stories/family-drama/fd-0011-vromor-koiyo-giya/index.html"
   }
 ]
