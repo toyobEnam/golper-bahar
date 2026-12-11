@@ -1081,6 +1081,28 @@ html[data-theme="dark"] header h2 {
   border-color: rgba(255, 255, 255, 0.2) !important;
 }
 
+html[data-theme="dark"] header h2 a,
+html[data-theme="dark"] .header h2 a,
+html[data-theme="dark"] #copy-link span,
+html[data-theme="dark"] #copy-link svg {
+  color: #6ee7b7 !important;
+}
+
+html[data-theme="dark"] header h2 a:hover,
+html[data-theme="dark"] .header h2 a:hover {
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] #copy-link:hover {
+  background-color: #10b981 !important;
+  border-color: #10b981 !important;
+}
+
+html[data-theme="dark"] #copy-link:hover span,
+html[data-theme="dark"] #copy-link:hover svg {
+  color: #06281e !important;
+}
+
 html[data-theme="dark"] .site-header::before,
 html[data-theme="dark"] .about-header::before,
 html[data-theme="dark"] .page-header::before,
