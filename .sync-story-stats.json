@@ -1,34 +1,50 @@
 [
   {
+    "storySlug": "fd-0017-bosonter-finland",
+    "indexPath": "stories/family-drama/fd-0017-bosonter-finland/index.html"
+  },
+  {
+    "storySlug": "ts-0003-adrer-sommohini",
+    "indexPath": "stories/teenager-special/ts-0003-adrer-sommohini/index.html"
+  },
+  {
+    "storySlug": "bs-0004-shotabdi-periye",
+    "indexPath": "stories/bangla-suspense/bs-0004-shotabdi-periye/index.html"
+  },
+  {
+    "storySlug": "bs-0001-hawar-sure-veshe",
+    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
+  },
+  {
+    "storySlug": "bs-0002-rekho-tomar-bahudore",
+    "indexPath": "stories/bangla-suspense/bs-0002-rekho-tomar-bahudore/index.html"
+  },
+  {
     "storySlug": "bls-0012-rajniti-bonam-premniti",
     "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
   },
   {
-    "storySlug": "ss-0008-akash-aj-meghla-vishon",
-    "indexPath": "stories/sangsarik/ss-0008-akash-aj-meghla-vishon/index.html"
-  },
-  {
-    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
-    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
-  },
-  {
-    "storySlug": "sp-0001-boirita-o-onurokti",
-    "indexPath": "stories/social-plot/sp-0001-boirita-o-onurokti/index.html"
+    "storySlug": "sh-sus-0002-kuhok-rohosso",
+    "indexPath": "short-stories/suspense/sh-sus-0002-kuhok-rohosso/index.html"
   },
   {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "fd-0015-baro-mash-e-borsha",
-    "indexPath": "stories/family-drama/fd-0015-baro-mash-e-borsha/index.html"
+    "storySlug": "ss-0007-jhamela-rani",
+    "indexPath": "stories/sangsarik/ss-0007-jhamela-rani/index.html"
   },
   {
-    "storySlug": "ss-0006-rikto-bosonto",
-    "indexPath": "stories/sangsarik/ss-0006-rikto-bosonto/index.html"
+    "storySlug": "sh-rom-0003-oviman",
+    "indexPath": "short-stories/romantic/sh-rom-0003-oviman/index.html"
   },
   {
-    "storySlug": "fd-0011-vromor-koiyo-giya",
-    "indexPath": "stories/family-drama/fd-0011-vromor-koiyo-giya/index.html"
+    "storySlug": "bls-0018-saheb-babur-bibi",
+    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
+  },
+  {
+    "storySlug": "rt-0010-rokto-rekhar-arale",
+    "indexPath": "stories/romantic-thriller/rt-0010-rokto-rekhar-arale/index.html"
   }
 ]
