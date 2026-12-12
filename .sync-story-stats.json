@@ -1,10 +1,18 @@
 [
   {
-    "storySlug": "bls-0010-amar-priyota",
-    "indexPath": "stories/bangla-love-story/bls-0010-amar-priyota/index.html"
-  },
-  {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+  },
+  {
+    "storySlug": "41-suicide-note",
+    "indexPath": "onugolpo/41-suicide-note/index.html"
+  },
+  {
+    "storySlug": "25-vo-er-golpo",
+    "indexPath": "onugolpo/25-vo-er-golpo/index.html"
+  },
+  {
+    "storySlug": "bls-0018-saheb-babur-bibi",
+    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
   }
 ]
