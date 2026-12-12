@@ -52,7 +52,7 @@ a, button {
 }
 
 .story-series-header::before {
-  content: "ধারাবাহিক গল্পের সূচিপত্র";
+  content: "ধারাবাহিক গল্প";
   display: inline-block;
   padding: 4px 12px;
   margin-bottom: 10px;
