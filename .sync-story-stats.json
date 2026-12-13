@@ -1,10 +1,38 @@
 [
   {
-    "storySlug": "bls-0008-mr-and-mrs-twins-return",
-    "indexPath": "stories/bangla-love-story/bls-0008-mr-and-mrs-twins-return/index.html"
+    "storySlug": "bls-0018-saheb-babur-bibi",
+    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
   },
   {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+  },
+  {
+    "storySlug": "sp-0005-tor-pirite-pagol-hoilam-re",
+    "indexPath": "stories/social-plot/sp-0005-tor-pirite-pagol-hoilam-re/index.html"
+  },
+  {
+    "storySlug": "rt-0010-rokto-rekhar-arale",
+    "indexPath": "stories/romantic-thriller/rt-0010-rokto-rekhar-arale/index.html"
+  },
+  {
+    "storySlug": "bls-0012-rajniti-bonam-premniti",
+    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+  },
+  {
+    "storySlug": "48-varate-protibadi",
+    "indexPath": "onugolpo/48-varate-protibadi/index.html"
+  },
+  {
+    "storySlug": "thrill-0001-sei-tomosay",
+    "indexPath": "stories/thriller/thrill-0001-sei-tomosay/index.html"
+  },
+  {
+    "storySlug": "45-oceton-songjog",
+    "indexPath": "onugolpo/45-oceton-songjog/index.html"
+  },
+  {
+    "storySlug": "46-sesh-train-er-jatri",
+    "indexPath": "onugolpo/46-sesh-train-er-jatri/index.html"
   }
 ]
