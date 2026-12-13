@@ -1,23 +1,7 @@
 [
   {
-    "storySlug": "rt-0013-nirbaner-pothe",
-    "indexPath": "stories/romantic-thriller/rt-0013-nirbaner-pothe/index.html"
-  },
-  {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
-  },
-  {
-    "storySlug": "bls-0005-ek-faguner-golpo",
-    "indexPath": "stories/bangla-love-story/bls-0005-ek-faguner-golpo/index.html"
-  },
-  {
-    "storySlug": "bs-0001-hawar-sure-veshe",
-    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
-  },
-  {
-    "storySlug": "bls-0012-rajniti-bonam-premniti",
-    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
   },
   {
     "storySlug": "bls-0018-saheb-babur-bibi",
@@ -26,5 +10,17 @@
   {
     "storySlug": "bls-0013-ozacito-pronoy",
     "indexPath": "stories/bangla-love-story/bls-0013-ozacito-pronoy/index.html"
+  },
+  {
+    "storySlug": "bls-0012-rajniti-bonam-premniti",
+    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+  },
+  {
+    "storySlug": "rt-0009-hridoyer-ogocore",
+    "indexPath": "stories/romantic-thriller/rt-0009-hridoyer-ogocore/index.html"
+  },
+  {
+    "storySlug": "rt-0003-adharer-tarabazi",
+    "indexPath": "stories/romantic-thriller/rt-0003-adharer-tarabazi/index.html"
   }
 ]
