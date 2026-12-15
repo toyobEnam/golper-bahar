@@ -1,18 +1,46 @@
 [
   {
-    "storySlug": "thrill-0003-osomapto-purnota",
-    "indexPath": "stories/thriller/thrill-0003-osomapto-purnota/index.html"
+    "storySlug": "rt-0001-mon-chuyeche-se",
+    "indexPath": "stories/romantic-thriller/rt-0001-mon-chuyeche-se/index.html"
   },
   {
-    "storySlug": "fd-0011-vromor-koiyo-giya",
-    "indexPath": "stories/family-drama/fd-0011-vromor-koiyo-giya/index.html"
+    "storySlug": "bls-0007-sobkotha-nirobota",
+    "indexPath": "stories/bangla-love-story/bls-0007-sobkotha-nirobota/index.html"
+  },
+  {
+    "storySlug": "48-varate-protibadi",
+    "indexPath": "onugolpo/48-varate-protibadi/index.html"
+  },
+  {
+    "storySlug": "bs-0004-shotabdi-periye",
+    "indexPath": "stories/bangla-suspense/bs-0004-shotabdi-periye/index.html"
+  },
+  {
+    "storySlug": "bs-0006-parityakta-bari",
+    "indexPath": "stories/bangla-suspense/bs-0006-parityakta-bari/index.html"
+  },
+  {
+    "storySlug": "rt-0010-rokto-rekhar-arale",
+    "indexPath": "stories/romantic-thriller/rt-0010-rokto-rekhar-arale/index.html"
   },
   {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "bls-0012-rajniti-bonam-premniti",
-    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+    "storySlug": "sh-soc-0001-tomar-monero-mondire",
+    "indexPath": "short-stories/social/sh-soc-0001-tomar-monero-mondire/index.html"
+  },
+  {
+    "storySlug": "sh-rom-0006-noishobde-valobasa",
+    "indexPath": "short-stories/romantic/sh-rom-0006-noishobde-valobasa/index.html"
+  },
+  {
+    "storySlug": "fd-0008-bihonginir-bekul-mon",
+    "indexPath": "stories/family-drama/fd-0008-bihonginir-bekul-mon/index.html"
+  },
+  {
+    "storySlug": "fd-0007-hridoy-pothe-e-kar-chaya",
+    "indexPath": "stories/family-drama/fd-0007-hridoy-pothe-e-kar-chaya/index.html"
   }
 ]
