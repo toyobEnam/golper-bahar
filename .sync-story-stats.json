@@ -1,10 +1,34 @@
 [
   {
-    "storySlug": "sh-fam-0003-olpo-beimani-mon",
-    "indexPath": "short-stories/family/sh-fam-0003-olpo-beimani-mon/index.html"
+    "storySlug": "bls-0009-neshamoy-asokti",
+    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "fd-0009-olite-golite-prem",
-    "indexPath": "stories/family-drama/fd-0009-olite-golite-prem/index.html"
+    "storySlug": "rt-0010-rokto-rekhar-arale",
+    "indexPath": "stories/romantic-thriller/rt-0010-rokto-rekhar-arale/index.html"
+  },
+  {
+    "storySlug": "sh-lt-0001-unfolded-love",
+    "indexPath": "short-stories/love-thriller/sh-lt-0001-unfolded-love/index.html"
+  },
+  {
+    "storySlug": "sh-sus-0002-kuhok-rohosso",
+    "indexPath": "short-stories/suspense/sh-sus-0002-kuhok-rohosso/index.html"
+  },
+  {
+    "storySlug": "sh-rom-0001-corabali",
+    "indexPath": "short-stories/romantic/sh-rom-0001-corabali/index.html"
+  },
+  {
+    "storySlug": "fd-0004-mr-and-mrs-twins",
+    "indexPath": "stories/family-drama/fd-0004-mr-and-mrs-twins/index.html"
+  },
+  {
+    "storySlug": "bls-0012-rajniti-bonam-premniti",
+    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+  },
+  {
+    "storySlug": "sh-rom-0003-oviman",
+    "indexPath": "short-stories/romantic/sh-rom-0003-oviman/index.html"
   }
 ]
