@@ -1,42 +1,66 @@
 [
   {
-    "storySlug": "rt-0003-adharer-tarabazi",
-    "indexPath": "stories/romantic-thriller/rt-0003-adharer-tarabazi/index.html"
+    "storySlug": "bls-0009-neshamoy-asokti",
+    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+  },
+  {
+    "storySlug": "fd-0006-nobo-falguner-dine",
+    "indexPath": "stories/family-drama/fd-0006-nobo-falguner-dine/index.html"
+  },
+  {
+    "storySlug": "rt-0007-snigdho-premer-maya",
+    "indexPath": "stories/romantic-thriller/rt-0007-snigdho-premer-maya/index.html"
   },
   {
     "storySlug": "rt-0004-she-is-my-obsession",
     "indexPath": "stories/romantic-thriller/rt-0004-she-is-my-obsession/index.html"
   },
   {
-    "storySlug": "bls-0009-neshamoy-asokti",
-    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+    "storySlug": "bs-0003-biborno-bosonto",
+    "indexPath": "stories/bangla-suspense/bs-0003-biborno-bosonto/index.html"
   },
   {
-    "storySlug": "ts-0003-adrer-sommohini",
-    "indexPath": "stories/teenager-special/ts-0003-adrer-sommohini/index.html"
-  },
-  {
-    "storySlug": "sh-sus-0003-case-46",
-    "indexPath": "short-stories/suspense/sh-sus-0003-case-46/index.html"
-  },
-  {
-    "storySlug": "46-sesh-train-er-jatri",
-    "indexPath": "onugolpo/46-sesh-train-er-jatri/index.html"
-  },
-  {
-    "storySlug": "sp-0002-noishobder-premalap",
-    "indexPath": "stories/social-plot/sp-0002-noishobder-premalap/index.html"
-  },
-  {
-    "storySlug": "rt-0012-prembindu",
-    "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
-  },
-  {
-    "storySlug": "47-ek-kap-cha-er-dena",
-    "indexPath": "onugolpo/47-ek-kap-cha-er-dena/index.html"
+    "storySlug": "sh-lt-0001-unfolded-love",
+    "indexPath": "short-stories/love-thriller/sh-lt-0001-unfolded-love/index.html"
   },
   {
     "storySlug": "bls-0012-rajniti-bonam-premniti",
     "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+  },
+  {
+    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
+    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
+  },
+  {
+    "storySlug": "sh-soc-0002-fuli-o-suva",
+    "indexPath": "short-stories/social/sh-soc-0002-fuli-o-suva/index.html"
+  },
+  {
+    "storySlug": "bls-0002-tomar-nimontrone",
+    "indexPath": "stories/bangla-love-story/bls-0002-tomar-nimontrone/index.html"
+  },
+  {
+    "storySlug": "fd-0017-bosonter-finland",
+    "indexPath": "stories/family-drama/fd-0017-bosonter-finland/index.html"
+  },
+  {
+    "storySlug": "bs-0002-rekho-tomar-bahudore",
+    "indexPath": "stories/bangla-suspense/bs-0002-rekho-tomar-bahudore/index.html"
+  },
+  {
+    "storySlug": "bls-0008-mr-and-mrs-twins-return",
+    "indexPath": "stories/bangla-love-story/bls-0008-mr-and-mrs-twins-return/index.html"
+  },
+  {
+    "storySlug": "sp-0001-boirita-o-onurokti",
+    "indexPath": "stories/social-plot/sp-0001-boirita-o-onurokti/index.html"
+  },
+  {
+    "storySlug": "rt-0011-attohotta-naki-khun",
+    "indexPath": "stories/romantic-thriller/rt-0011-attohotta-naki-khun/index.html"
+  },
+  {
+    "storySlug": "bls-0007-sobkotha-nirobota",
+    "indexPath": "stories/bangla-love-story/bls-0007-sobkotha-nirobota/index.html"
   }
 ]
