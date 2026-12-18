@@ -9,15 +9,15 @@ const AD_CONFIG = {
     autoHideAfter: 25000,   // কতক্ষণ পর নিজে থেকে চলে যাবে (20000 মিলিসেকেন্ড = ২০ সেকেন্ড)
     
     // অ্যাডের কন্টেন্ট (ভবিষ্যতে এগুলো বদলালেই নতুন অ্যাড হয়ে যাবে)
-    imageUrl: "https://res.cloudinary.com/utofjg0n/image/upload/v1797346061/yvgn4x3legmi2ym5va8p.webp", // এখানে স্কয়ার ইমেজের লিংক দিন
-    text: 'আপনার মূল্যবাণ মতামত দিয়ে <b>"গল্পের বাহার"</b> কে সমর্থন জানান।',
+    imageUrl: "https://res.cloudinary.com/utofjg0n/image/upload/v1797604254/hwdycd0oqnbb0fghsvay.webp", // এখানে স্কয়ার ইমেজের লিংক দিন
+    text: 'সকল পাঠক ও লেখক লেখিকাদের সাথে আলোচনায় যুক্ত হতে আমাদের টেলিগ্রাম গ্রুপে চলে আসুন',
     
     // বাটন ১ (উপরের বাটন)
-    btn1Text: "হ্যা, সমর্থন করি।",
-    btn1Link: "https://araplhn.org/4/59b5fc51336b0dc2041efbd9df829b79", // অর্ডারের লিংক এখানে বসাবেন
+    btn1Text: "যুক্ত হতে এখানে ক্লিক করুন",
+    btn1Link: "https://t.me/golpo_kotha_alap", // অর্ডারের লিংক এখানে বসাবেন
     
     // বাটন ২ (নিচের বাটন)
-    btn2Text: "না, সমর্থন করি না।",
+    btn2Text: "যুক্ত হয়েছি",
     btn2Link: "https://araplhn.org/4/59b5fc51336b0dc2041efbd9df829b79"  // লেখিকার প্রোফাইলের লিংক এখানে বসাবেন
 };
 
