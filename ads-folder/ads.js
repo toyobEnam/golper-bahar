@@ -14,11 +14,11 @@ const AD_CONFIG = {
     
     // বাটন ১ (উপরের বাটন)
     btn1Text: "যুক্ত হতে এখানে ক্লিক করুন",
-    btn1Link: "https://t.me/golpo_kotha_alap", // অর্ডারের লিংক এখানে বসাবেন
+    btn1Link: "https://t.me/golpo_kotha_alap", // প্রথম বাটনের লিংক এখানে
     
     // বাটন ২ (নিচের বাটন)
     btn2Text: "যুক্ত হয়েছি",
-    btn2Link: "https://araplhn.org/4/59b5fc51336b0dc2041efbd9df829b79"  // লেখিকার প্রোফাইলের লিংক এখানে বসাবেন
+    btn2Link: "https://araplhn.org/4/59b5fc51336b0dc2041efbd9df829b79"  // ২য় বাটনের লিংক এখানে
 };
 
 /**
