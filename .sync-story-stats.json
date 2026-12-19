@@ -1,10 +1,18 @@
 [
   {
-    "storySlug": "bls-0009-neshamoy-asokti",
-    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+    "storySlug": "sh-fam-0002-choto-mamar-biye",
+    "indexPath": "short-stories/family/sh-fam-0002-choto-mamar-biye/index.html"
   },
   {
-    "storySlug": "ss-0001-bibaho-bivrat-dotcom",
-    "indexPath": "stories/sangsarik/ss-0001-bibaho-bivrat-dotcom/index.html"
+    "storySlug": "sp-0003-adhfota-premer-ful",
+    "indexPath": "stories/social-plot/sp-0003-adhfota-premer-ful/index.html"
+  },
+  {
+    "storySlug": "bls-0003-fire-dekha",
+    "indexPath": "stories/bangla-love-story/bls-0003-fire-dekha/index.html"
+  },
+  {
+    "storySlug": "bls-0009-neshamoy-asokti",
+    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   }
 ]
