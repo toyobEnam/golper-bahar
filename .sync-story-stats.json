@@ -1,34 +1,38 @@
 [
   {
-    "storySlug": "rt-0012-prembindu",
-    "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
+    "storySlug": "47-ek-kap-cha-er-dena",
+    "indexPath": "onugolpo/47-ek-kap-cha-er-dena/index.html"
   },
   {
-    "storySlug": "rt-0010-rokto-rekhar-arale",
-    "indexPath": "stories/romantic-thriller/rt-0010-rokto-rekhar-arale/index.html"
+    "storySlug": "26-ek-packet-biriyani",
+    "indexPath": "onugolpo/26-ek-packet-biriyani/index.html"
+  },
+  {
+    "storySlug": "22-loke-pagol-boluk",
+    "indexPath": "onugolpo/22-loke-pagol-boluk/index.html"
+  },
+  {
+    "storySlug": "3-cholo-kotha-rakhi",
+    "indexPath": "onugolpo/3-cholo-kotha-rakhi/index.html"
+  },
+  {
+    "storySlug": "4-ornober-boka-premika",
+    "indexPath": "onugolpo/4-ornober-boka-premika/index.html"
   },
   {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
+    "storySlug": "sh-fam-0002-choto-mamar-biye",
+    "indexPath": "short-stories/family/sh-fam-0002-choto-mamar-biye/index.html"
+  },
+  {
+    "storySlug": "bls-0008-mr-and-mrs-twins-return",
+    "indexPath": "stories/bangla-love-story/bls-0008-mr-and-mrs-twins-return/index.html"
+  },
+  {
     "storySlug": "sh-lt-0001-unfolded-love",
     "indexPath": "short-stories/love-thriller/sh-lt-0001-unfolded-love/index.html"
-  },
-  {
-    "storySlug": "sh-sus-0001-balika-bodhu",
-    "indexPath": "short-stories/suspense/sh-sus-0001-balika-bodhu/index.html"
-  },
-  {
-    "storySlug": "sh-rom-0006-noishobde-valobasa",
-    "indexPath": "short-stories/romantic/sh-rom-0006-noishobde-valobasa/index.html"
-  },
-  {
-    "storySlug": "sh-rom-0005-oprottasito-onurag",
-    "indexPath": "short-stories/romantic/sh-rom-0005-oprottasito-onurag/index.html"
-  },
-  {
-    "storySlug": "sh-rom-0001-corabali",
-    "indexPath": "short-stories/romantic/sh-rom-0001-corabali/index.html"
   }
 ]
