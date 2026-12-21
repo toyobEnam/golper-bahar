@@ -1,46 +1,34 @@
 [
   {
+    "storySlug": "rt-0004-she-is-my-obsession",
+    "indexPath": "stories/romantic-thriller/rt-0004-she-is-my-obsession/index.html"
+  },
+  {
+    "storySlug": "rt-0001-mon-chuyeche-se",
+    "indexPath": "stories/romantic-thriller/rt-0001-mon-chuyeche-se/index.html"
+  },
+  {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "48-varate-protibadi",
-    "indexPath": "onugolpo/48-varate-protibadi/index.html"
-  },
-  {
-    "storySlug": "7-in-search-of-you",
-    "indexPath": "onugolpo/7-in-search-of-you/index.html"
-  },
-  {
-    "storySlug": "8-bishad-coitro-mourin",
-    "indexPath": "onugolpo/8-bishad-coitro-mourin/index.html"
-  },
-  {
-    "storySlug": "ss-0010-amar-upoma-tumi",
-    "indexPath": "stories/sangsarik/ss-0010-amar-upoma-tumi/index.html"
+    "storySlug": "bls-0019-shukno-bokuler-mala",
+    "indexPath": "stories/bangla-love-story/bls-0019-shukno-bokuler-mala/index.html"
   },
   {
     "storySlug": "rt-0012-prembindu",
     "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
   },
   {
-    "storySlug": "34-kannar-sese-anondo",
-    "indexPath": "onugolpo/34-kannar-sese-anondo/index.html"
-  },
-  {
-    "storySlug": "fd-0017-bosonter-finland",
-    "indexPath": "stories/family-drama/fd-0017-bosonter-finland/index.html"
-  },
-  {
-    "storySlug": "sh-sus-0001-balika-bodhu",
-    "indexPath": "short-stories/suspense/sh-sus-0001-balika-bodhu/index.html"
-  },
-  {
-    "storySlug": "bls-0005-ek-faguner-golpo",
-    "indexPath": "stories/bangla-love-story/bls-0005-ek-faguner-golpo/index.html"
+    "storySlug": "fd-0013-mon-bojhe-na",
+    "indexPath": "stories/family-drama/fd-0013-mon-bojhe-na/index.html"
   },
   {
     "storySlug": "bs-0001-hawar-sure-veshe",
     "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
+  },
+  {
+    "storySlug": "bls-0005-ek-faguner-golpo",
+    "indexPath": "stories/bangla-love-story/bls-0005-ek-faguner-golpo/index.html"
   }
 ]
