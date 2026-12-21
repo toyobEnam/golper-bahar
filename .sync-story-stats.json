@@ -1,42 +1,46 @@
 [
   {
-    "storySlug": "rt-0003-adharer-tarabazi",
-    "indexPath": "stories/romantic-thriller/rt-0003-adharer-tarabazi/index.html"
-  },
-  {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "ss-0001-bibaho-bivrat-dotcom",
-    "indexPath": "stories/sangsarik/ss-0001-bibaho-bivrat-dotcom/index.html"
+    "storySlug": "48-varate-protibadi",
+    "indexPath": "onugolpo/48-varate-protibadi/index.html"
+  },
+  {
+    "storySlug": "7-in-search-of-you",
+    "indexPath": "onugolpo/7-in-search-of-you/index.html"
+  },
+  {
+    "storySlug": "8-bishad-coitro-mourin",
+    "indexPath": "onugolpo/8-bishad-coitro-mourin/index.html"
   },
   {
     "storySlug": "ss-0010-amar-upoma-tumi",
     "indexPath": "stories/sangsarik/ss-0010-amar-upoma-tumi/index.html"
   },
   {
-    "storySlug": "bls-0017-surjosnato-valobasha",
-    "indexPath": "stories/bangla-love-story/bls-0017-surjosnato-valobasha/index.html"
+    "storySlug": "rt-0012-prembindu",
+    "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
   },
   {
-    "storySlug": "bs-0006-parityakta-bari",
-    "indexPath": "stories/bangla-suspense/bs-0006-parityakta-bari/index.html"
+    "storySlug": "34-kannar-sese-anondo",
+    "indexPath": "onugolpo/34-kannar-sese-anondo/index.html"
+  },
+  {
+    "storySlug": "fd-0017-bosonter-finland",
+    "indexPath": "stories/family-drama/fd-0017-bosonter-finland/index.html"
+  },
+  {
+    "storySlug": "sh-sus-0001-balika-bodhu",
+    "indexPath": "short-stories/suspense/sh-sus-0001-balika-bodhu/index.html"
+  },
+  {
+    "storySlug": "bls-0005-ek-faguner-golpo",
+    "indexPath": "stories/bangla-love-story/bls-0005-ek-faguner-golpo/index.html"
   },
   {
     "storySlug": "bs-0001-hawar-sure-veshe",
     "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
-  },
-  {
-    "storySlug": "45-oceton-songjog",
-    "indexPath": "onugolpo/45-oceton-songjog/index.html"
-  },
-  {
-    "storySlug": "46-sesh-train-er-jatri",
-    "indexPath": "onugolpo/46-sesh-train-er-jatri/index.html"
-  },
-  {
-    "storySlug": "36-mitther-neelpotro",
-    "indexPath": "onugolpo/36-mitther-neelpotro/index.html"
   }
 ]
