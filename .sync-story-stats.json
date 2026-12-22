@@ -1,34 +1,46 @@
 [
   {
-    "storySlug": "bls-0014-ontoraler-pronoyini",
-    "indexPath": "stories/bangla-love-story/bls-0014-ontoraler-pronoyini/index.html"
+    "storySlug": "rt-0004-she-is-my-obsession",
+    "indexPath": "stories/romantic-thriller/rt-0004-she-is-my-obsession/index.html"
   },
   {
-    "storySlug": "bls-0012-rajniti-bonam-premniti",
-    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+    "storySlug": "fd-0015-baro-mash-e-borsha",
+    "indexPath": "stories/family-drama/fd-0015-baro-mash-e-borsha/index.html"
   },
   {
-    "storySlug": "42-aboddho-iccha",
-    "indexPath": "onugolpo/42-aboddho-iccha/index.html"
-  },
-  {
-    "storySlug": "rt-0010-rokto-rekhar-arale",
-    "indexPath": "stories/romantic-thriller/rt-0010-rokto-rekhar-arale/index.html"
-  },
-  {
-    "storySlug": "rt-0005-ora-moner-gopon-cene-na",
-    "indexPath": "stories/romantic-thriller/rt-0005-ora-moner-gopon-cene-na/index.html"
-  },
-  {
-    "storySlug": "5-valo-theko",
-    "indexPath": "onugolpo/5-valo-theko/index.html"
+    "storySlug": "fd-0016-dil-awara",
+    "indexPath": "stories/family-drama/fd-0016-dil-awara/index.html"
   },
   {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "fd-0016-dil-awara",
-    "indexPath": "stories/family-drama/fd-0016-dil-awara/index.html"
+    "storySlug": "bls-0017-surjosnato-valobasha",
+    "indexPath": "stories/bangla-love-story/bls-0017-surjosnato-valobasha/index.html"
+  },
+  {
+    "storySlug": "bls-0018-saheb-babur-bibi",
+    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
+  },
+  {
+    "storySlug": "rt-0007-snigdho-premer-maya",
+    "indexPath": "stories/romantic-thriller/rt-0007-snigdho-premer-maya/index.html"
+  },
+  {
+    "storySlug": "rt-0012-prembindu",
+    "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
+  },
+  {
+    "storySlug": "rt-0005-ora-moner-gopon-cene-na",
+    "indexPath": "stories/romantic-thriller/rt-0005-ora-moner-gopon-cene-na/index.html"
+  },
+  {
+    "storySlug": "bls-0012-rajniti-bonam-premniti",
+    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+  },
+  {
+    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
+    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
   }
 ]
