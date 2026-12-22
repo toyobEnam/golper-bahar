@@ -1,34 +1,18 @@
 [
   {
-    "storySlug": "sp-0004-tumi-thako-sindhupare",
-    "indexPath": "stories/social-plot/sp-0004-tumi-thako-sindhupare/index.html"
+    "storySlug": "12-modhumita",
+    "indexPath": "onugolpo/12-modhumita/index.html"
+  },
+  {
+    "storySlug": "ss-0003-tumi-kon-kanoner-ful",
+    "indexPath": "stories/sangsarik/ss-0003-tumi-kon-kanoner-ful/index.html"
+  },
+  {
+    "storySlug": "ss-0010-amar-upoma-tumi",
+    "indexPath": "stories/sangsarik/ss-0010-amar-upoma-tumi/index.html"
   },
   {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
-  },
-  {
-    "storySlug": "fd-0011-vromor-koiyo-giya",
-    "indexPath": "stories/family-drama/fd-0011-vromor-koiyo-giya/index.html"
-  },
-  {
-    "storySlug": "fd-0014-dujone",
-    "indexPath": "stories/family-drama/fd-0014-dujone/index.html"
-  },
-  {
-    "storySlug": "bls-0011-ocena-chaya-tumi",
-    "indexPath": "stories/bangla-love-story/bls-0011-ocena-chaya-tumi/index.html"
-  },
-  {
-    "storySlug": "bls-0006-hridoyer-rongin-canvas",
-    "indexPath": "stories/bangla-love-story/bls-0006-hridoyer-rongin-canvas/index.html"
-  },
-  {
-    "storySlug": "40-protibimbo",
-    "indexPath": "onugolpo/40-protibimbo/index.html"
-  },
-  {
-    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
-    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
   }
 ]
