@@ -1,18 +1,30 @@
 [
   {
-    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
-    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
-  },
-  {
-    "storySlug": "sp-0003-adhfota-premer-ful",
-    "indexPath": "stories/social-plot/sp-0003-adhfota-premer-ful/index.html"
-  },
-  {
-    "storySlug": "ss-0002-minus-minus-plus",
-    "indexPath": "stories/sangsarik/ss-0002-minus-minus-plus/index.html"
+    "storySlug": "bls-0009-neshamoy-asokti",
+    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
     "storySlug": "rt-0005-ora-moner-gopon-cene-na",
     "indexPath": "stories/romantic-thriller/rt-0005-ora-moner-gopon-cene-na/index.html"
+  },
+  {
+    "storySlug": "rt-0008-i-hate-red-flags",
+    "indexPath": "stories/romantic-thriller/rt-0008-i-hate-red-flags/index.html"
+  },
+  {
+    "storySlug": "rt-0012-prembindu",
+    "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
+  },
+  {
+    "storySlug": "bls-0019-shukno-bokuler-mala",
+    "indexPath": "stories/bangla-love-story/bls-0019-shukno-bokuler-mala/index.html"
+  },
+  {
+    "storySlug": "ss-0010-amar-upoma-tumi",
+    "indexPath": "stories/sangsarik/ss-0010-amar-upoma-tumi/index.html"
+  },
+  {
+    "storySlug": "ss-0001-bibaho-bivrat-dotcom",
+    "indexPath": "stories/sangsarik/ss-0001-bibaho-bivrat-dotcom/index.html"
   }
 ]
