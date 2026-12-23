@@ -4,71 +4,43 @@
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "rt-0012-prembindu",
-    "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
-  },
-  {
-    "storySlug": "sh-rom-0003-oviman",
-    "indexPath": "short-stories/romantic/sh-rom-0003-oviman/index.html"
-  },
-  {
-    "storySlug": "sh-rom-0001-corabali",
-    "indexPath": "short-stories/romantic/sh-rom-0001-corabali/index.html"
-  },
-  {
-    "storySlug": "sp-0005-tor-pirite-pagol-hoilam-re",
-    "indexPath": "stories/social-plot/sp-0005-tor-pirite-pagol-hoilam-re/index.html"
-  },
-  {
-    "storySlug": "ss-0008-akash-aj-meghla-vishon",
-    "indexPath": "stories/sangsarik/ss-0008-akash-aj-meghla-vishon/index.html"
-  },
-  {
-    "storySlug": "sp-0001-boirita-o-onurokti",
-    "indexPath": "stories/social-plot/sp-0001-boirita-o-onurokti/index.html"
-  },
-  {
-    "storySlug": "sp-0002-noishobder-premalap",
-    "indexPath": "stories/social-plot/sp-0002-noishobder-premalap/index.html"
-  },
-  {
-    "storySlug": "sp-0003-adhfota-premer-ful",
-    "indexPath": "stories/social-plot/sp-0003-adhfota-premer-ful/index.html"
-  },
-  {
-    "storySlug": "sp-0004-tumi-thako-sindhupare",
-    "indexPath": "stories/social-plot/sp-0004-tumi-thako-sindhupare/index.html"
-  },
-  {
-    "storySlug": "sp-0006-agnikonna-mohuya",
-    "indexPath": "stories/social-plot/sp-0006-agnikonna-mohuya/index.html"
+    "storySlug": "sh-rom-0006-noishobde-valobasa",
+    "indexPath": "short-stories/romantic/sh-rom-0006-noishobde-valobasa/index.html"
   },
   {
     "storySlug": "bs-0005-jhilmil-roddure",
     "indexPath": "stories/bangla-suspense/bs-0005-jhilmil-roddure/index.html"
   },
   {
-    "storySlug": "bls-0005-ek-faguner-golpo",
-    "indexPath": "stories/bangla-love-story/bls-0005-ek-faguner-golpo/index.html"
-  },
-  {
-    "storySlug": "fd-0010-dhulo-makha-golite",
-    "indexPath": "stories/family-drama/fd-0010-dhulo-makha-golite/index.html"
-  },
-  {
-    "storySlug": "fd-0003-premvuboner-otoshi",
-    "indexPath": "stories/family-drama/fd-0003-premvuboner-otoshi/index.html"
-  },
-  {
-    "storySlug": "sh-sus-0001-balika-bodhu",
-    "indexPath": "short-stories/suspense/sh-sus-0001-balika-bodhu/index.html"
-  },
-  {
-    "storySlug": "bls-0006-hridoyer-rongin-canvas",
-    "indexPath": "stories/bangla-love-story/bls-0006-hridoyer-rongin-canvas/index.html"
+    "storySlug": "rt-0003-adharer-tarabazi",
+    "indexPath": "stories/romantic-thriller/rt-0003-adharer-tarabazi/index.html"
   },
   {
     "storySlug": "bls-0001-golpota-tumimoy",
     "indexPath": "stories/bangla-love-story/bls-0001-golpota-tumimoy/index.html"
+  },
+  {
+    "storySlug": "sp-0001-boirita-o-onurokti",
+    "indexPath": "stories/social-plot/sp-0001-boirita-o-onurokti/index.html"
+  },
+  {
+    "storySlug": "sp-0006-agnikonna-mohuya",
+    "indexPath": "stories/social-plot/sp-0006-agnikonna-mohuya/index.html"
+  },
+  {
+    "storySlug": "bls-0012-rajniti-bonam-premniti",
+    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+  },
+  {
+    "storySlug": "bs-0008-rupkothar-preme",
+    "indexPath": "stories/bangla-suspense/bs-0008-rupkothar-preme/index.html"
+  },
+  {
+    "storySlug": "bs-0001-hawar-sure-veshe",
+    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
+  },
+  {
+    "storySlug": "bls-0003-fire-dekha",
+    "indexPath": "stories/bangla-love-story/bls-0003-fire-dekha/index.html"
   }
 ]
