@@ -1,10 +1,18 @@
 [
   {
-    "storySlug": "bls-0009-neshamoy-asokti",
-    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+    "storySlug": "fd-0016-dil-awara",
+    "indexPath": "stories/family-drama/fd-0016-dil-awara/index.html"
   },
   {
-    "storySlug": "bls-0012-rajniti-bonam-premniti",
-    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+    "storySlug": "sp-0001-boirita-o-onurokti",
+    "indexPath": "stories/social-plot/sp-0001-boirita-o-onurokti/index.html"
+  },
+  {
+    "storySlug": "sp-0004-tumi-thako-sindhupare",
+    "indexPath": "stories/social-plot/sp-0004-tumi-thako-sindhupare/index.html"
+  },
+  {
+    "storySlug": "rt-0012-prembindu",
+    "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
   }
 ]
