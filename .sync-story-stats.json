@@ -1,46 +1,22 @@
 [
   {
-    "storySlug": "12-modhumita",
-    "indexPath": "onugolpo/12-modhumita/index.html"
+    "storySlug": "sh-soc-0001-tomar-monero-mondire",
+    "indexPath": "short-stories/social/sh-soc-0001-tomar-monero-mondire/index.html"
   },
   {
-    "storySlug": "ss-0002-minus-minus-plus",
-    "indexPath": "stories/sangsarik/ss-0002-minus-minus-plus/index.html"
-  },
-  {
-    "storySlug": "14-upakkhaner-ek-pata",
-    "indexPath": "onugolpo/14-upakkhaner-ek-pata/index.html"
-  },
-  {
-    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
-    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
-  },
-  {
-    "storySlug": "rt-0006-obelar-otithi",
-    "indexPath": "stories/romantic-thriller/rt-0006-obelar-otithi/index.html"
-  },
-  {
-    "storySlug": "ss-0010-amar-upoma-tumi",
-    "indexPath": "stories/sangsarik/ss-0010-amar-upoma-tumi/index.html"
-  },
-  {
-    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
-    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
-  },
-  {
-    "storySlug": "bls-0005-ek-faguner-golpo",
-    "indexPath": "stories/bangla-love-story/bls-0005-ek-faguner-golpo/index.html"
-  },
-  {
-    "storySlug": "bs-0001-hawar-sure-veshe",
-    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
-  },
-  {
-    "storySlug": "bls-0012-rajniti-bonam-premniti",
-    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+    "storySlug": "bs-0006-parityakta-bari",
+    "indexPath": "stories/bangla-suspense/bs-0006-parityakta-bari/index.html"
   },
   {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+  },
+  {
+    "storySlug": "sh-rom-0001-corabali",
+    "indexPath": "short-stories/romantic/sh-rom-0001-corabali/index.html"
+  },
+  {
+    "storySlug": "bls-0005-ek-faguner-golpo",
+    "indexPath": "stories/bangla-love-story/bls-0005-ek-faguner-golpo/index.html"
   }
 ]
