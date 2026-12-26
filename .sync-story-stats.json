@@ -1,18 +1,26 @@
 [
   {
+    "storySlug": "bs-0008-rupkothar-preme",
+    "indexPath": "stories/bangla-suspense/bs-0008-rupkothar-preme/index.html"
+  },
+  {
+    "storySlug": "fd-0014-dujone",
+    "indexPath": "stories/family-drama/fd-0014-dujone/index.html"
+  },
+  {
+    "storySlug": "rt-0007-snigdho-premer-maya",
+    "indexPath": "stories/romantic-thriller/rt-0007-snigdho-premer-maya/index.html"
+  },
+  {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "11-oprottashito-purnota",
-    "indexPath": "onugolpo/11-oprottashito-purnota/index.html"
+    "storySlug": "fd-0004-mr-and-mrs-twins",
+    "indexPath": "stories/family-drama/fd-0004-mr-and-mrs-twins/index.html"
   },
   {
-    "storySlug": "bls-0016-bibosh-hridoye-bosonter-agomon",
-    "indexPath": "stories/bangla-love-story/bls-0016-bibosh-hridoye-bosonter-agomon/index.html"
-  },
-  {
-    "storySlug": "bs-0001-hawar-sure-veshe",
-    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
+    "storySlug": "bls-0005-ek-faguner-golpo",
+    "indexPath": "stories/bangla-love-story/bls-0005-ek-faguner-golpo/index.html"
   }
 ]
