@@ -4,23 +4,31 @@
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "thrill-0003-osomapto-purnota",
-    "indexPath": "stories/thriller/thrill-0003-osomapto-purnota/index.html"
+    "storySlug": "sh-tr-0001-khujbe-amay-sedin",
+    "indexPath": "short-stories/tragedy/sh-tr-0001-khujbe-amay-sedin/index.html"
   },
   {
-    "storySlug": "rt-0011-attohotta-naki-khun",
-    "indexPath": "stories/romantic-thriller/rt-0011-attohotta-naki-khun/index.html"
+    "storySlug": "fd-0004-mr-and-mrs-twins",
+    "indexPath": "stories/family-drama/fd-0004-mr-and-mrs-twins/index.html"
   },
   {
-    "storySlug": "fd-0015-baro-mash-e-borsha",
-    "indexPath": "stories/family-drama/fd-0015-baro-mash-e-borsha/index.html"
+    "storySlug": "bs-0008-rupkothar-preme",
+    "indexPath": "stories/bangla-suspense/bs-0008-rupkothar-preme/index.html"
   },
   {
-    "storySlug": "sp-0006-agnikonna-mohuya",
-    "indexPath": "stories/social-plot/sp-0006-agnikonna-mohuya/index.html"
+    "storySlug": "bs-0001-hawar-sure-veshe",
+    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
   },
   {
-    "storySlug": "fd-0017-bosonter-finland",
-    "indexPath": "stories/family-drama/fd-0017-bosonter-finland/index.html"
+    "storySlug": "rt-0001-mon-chuyeche-se",
+    "indexPath": "stories/romantic-thriller/rt-0001-mon-chuyeche-se/index.html"
+  },
+  {
+    "storySlug": "bls-0012-rajniti-bonam-premniti",
+    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+  },
+  {
+    "storySlug": "sh-rom-0002-kosminkale",
+    "indexPath": "short-stories/romantic/sh-rom-0002-kosminkale/index.html"
   }
 ]
