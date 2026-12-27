@@ -1,22 +1,26 @@
 [
   {
-    "storySlug": "bls-0009-neshamoy-asokti",
-    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+    "storySlug": "fd-0001-se-amar-purnota",
+    "indexPath": "stories/family-drama/fd-0001-se-amar-purnota/index.html"
+  },
+  {
+    "storySlug": "bls-0006-hridoyer-rongin-canvas",
+    "indexPath": "stories/bangla-love-story/bls-0006-hridoyer-rongin-canvas/index.html"
+  },
+  {
+    "storySlug": "bls-0005-ek-faguner-golpo",
+    "indexPath": "stories/bangla-love-story/bls-0005-ek-faguner-golpo/index.html"
+  },
+  {
+    "storySlug": "31-babar-reen",
+    "indexPath": "onugolpo/31-babar-reen/index.html"
+  },
+  {
+    "storySlug": "30-nojorer-pocon",
+    "indexPath": "onugolpo/30-nojorer-pocon/index.html"
   },
   {
     "storySlug": "bs-0001-hawar-sure-veshe",
     "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
-  },
-  {
-    "storySlug": "1-ful-chor-nusrat-jahan-liza",
-    "indexPath": "onugolpo/1-ful-chor-nusrat-jahan-liza/index.html"
-  },
-  {
-    "storySlug": "2-ami-ebong-rumu-khalamoni",
-    "indexPath": "onugolpo/2-ami-ebong-rumu-khalamoni/index.html"
-  },
-  {
-    "storySlug": "fd-0005-se-amar-apon-jon",
-    "indexPath": "stories/family-drama/fd-0005-se-amar-apon-jon/index.html"
   }
 ]
