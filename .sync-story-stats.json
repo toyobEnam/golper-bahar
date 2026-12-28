@@ -1,10 +1,14 @@
 [
   {
-    "storySlug": "bs-0003-biborno-bosonto",
-    "indexPath": "stories/bangla-suspense/bs-0003-biborno-bosonto/index.html"
-  },
-  {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
+  },
+  {
+    "storySlug": "fd-0012-tomar-namei-golpo-hok",
+    "indexPath": "stories/family-drama/fd-0012-tomar-namei-golpo-hok/index.html"
+  },
+  {
+    "storySlug": "bls-0018-saheb-babur-bibi",
+    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
   }
 ]
