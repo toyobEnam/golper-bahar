@@ -1,14 +1,46 @@
 [
   {
+    "storySlug": "bls-0018-saheb-babur-bibi",
+    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
+  },
+  {
+    "storySlug": "thrill-0001-sei-tomosay",
+    "indexPath": "stories/thriller/thrill-0001-sei-tomosay/index.html"
+  },
+  {
+    "storySlug": "fd-0017-bosonter-finland",
+    "indexPath": "stories/family-drama/fd-0017-bosonter-finland/index.html"
+  },
+  {
+    "storySlug": "rt-0012-prembindu",
+    "indexPath": "stories/romantic-thriller/rt-0012-prembindu/index.html"
+  },
+  {
+    "storySlug": "bls-0012-rajniti-bonam-premniti",
+    "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
+  },
+  {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "fd-0012-tomar-namei-golpo-hok",
-    "indexPath": "stories/family-drama/fd-0012-tomar-namei-golpo-hok/index.html"
+    "storySlug": "bls-0009-neshamoy-asokti",
+    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "bls-0018-saheb-babur-bibi",
-    "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
+    "storySlug": "ss-0010-amar-upoma-tumi",
+    "indexPath": "stories/sangsarik/ss-0010-amar-upoma-tumi/index.html"
+  },
+  {
+    "storySlug": "bs-0001-hawar-sure-veshe",
+    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
+  },
+  {
+    "storySlug": "rt-0009-hridoyer-ogocore",
+    "indexPath": "stories/romantic-thriller/rt-0009-hridoyer-ogocore/index.html"
+  },
+  {
+    "storySlug": "sh-rom-0006-noishobde-valobasa",
+    "indexPath": "short-stories/romantic/sh-rom-0006-noishobde-valobasa/index.html"
   }
 ]
