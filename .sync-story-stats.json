@@ -1,30 +1,30 @@
 [
   {
-    "storySlug": "sh-rom-0006-noishobde-valobasa",
-    "indexPath": "short-stories/romantic/sh-rom-0006-noishobde-valobasa/index.html"
-  },
-  {
-    "storySlug": "rt-0009-hridoyer-ogocore",
-    "indexPath": "stories/romantic-thriller/rt-0009-hridoyer-ogocore/index.html"
-  },
-  {
     "storySlug": "bls-0018-saheb-babur-bibi",
     "indexPath": "stories/bangla-love-story/bls-0018-saheb-babur-bibi/index.html"
-  },
-  {
-    "storySlug": "ss-0010-amar-upoma-tumi",
-    "indexPath": "stories/sangsarik/ss-0010-amar-upoma-tumi/index.html"
   },
   {
     "storySlug": "bls-0012-rajniti-bonam-premniti",
     "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
   },
   {
+    "storySlug": "bls-0014-ontoraler-pronoyini",
+    "indexPath": "stories/bangla-love-story/bls-0014-ontoraler-pronoyini/index.html"
+  },
+  {
+    "storySlug": "fd-0001-se-amar-purnota",
+    "indexPath": "stories/family-drama/fd-0001-se-amar-purnota/index.html"
+  },
+  {
     "storySlug": "bls-0009-neshamoy-asokti",
     "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "rt-0010-rokto-rekhar-arale",
-    "indexPath": "stories/romantic-thriller/rt-0010-rokto-rekhar-arale/index.html"
+    "storySlug": "sh-rom-0006-noishobde-valobasa",
+    "indexPath": "short-stories/romantic/sh-rom-0006-noishobde-valobasa/index.html"
+  },
+  {
+    "storySlug": "sh-rom-0001-corabali",
+    "indexPath": "short-stories/romantic/sh-rom-0001-corabali/index.html"
   }
 ]
