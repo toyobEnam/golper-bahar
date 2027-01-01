@@ -1,6 +1,14 @@
 [
   {
-    "storySlug": "fd-0011-vromor-koiyo-giya",
-    "indexPath": "stories/family-drama/fd-0011-vromor-koiyo-giya/index.html"
+    "storySlug": "rt-0005-ora-moner-gopon-cene-na",
+    "indexPath": "stories/romantic-thriller/rt-0005-ora-moner-gopon-cene-na/index.html"
+  },
+  {
+    "storySlug": "sh-soc-0001-tomar-monero-mondire",
+    "indexPath": "short-stories/social/sh-soc-0001-tomar-monero-mondire/index.html"
+  },
+  {
+    "storySlug": "sp-0006-agnikonna-mohuya",
+    "indexPath": "stories/social-plot/sp-0006-agnikonna-mohuya/index.html"
   }
 ]
