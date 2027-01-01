@@ -1,34 +1,42 @@
 [
   {
-    "storySlug": "bls-0009-neshamoy-asokti",
-    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
-  },
-  {
-    "storySlug": "5-valo-theko",
-    "indexPath": "onugolpo/5-valo-theko/index.html"
-  },
-  {
-    "storySlug": "bs-0004-shotabdi-periye",
-    "indexPath": "stories/bangla-suspense/bs-0004-shotabdi-periye/index.html"
-  },
-  {
-    "storySlug": "43-icche-puron",
-    "indexPath": "onugolpo/43-icche-puron/index.html"
-  },
-  {
-    "storySlug": "29-sorol-hridoyer-golpo",
-    "indexPath": "onugolpo/29-sorol-hridoyer-golpo/index.html"
-  },
-  {
     "storySlug": "bls-0012-rajniti-bonam-premniti",
     "indexPath": "stories/bangla-love-story/bls-0012-rajniti-bonam-premniti/index.html"
   },
   {
-    "storySlug": "bls-0014-ontoraler-pronoyini",
-    "indexPath": "stories/bangla-love-story/bls-0014-ontoraler-pronoyini/index.html"
+    "storySlug": "bls-0009-neshamoy-asokti",
+    "indexPath": "stories/bangla-love-story/bls-0009-neshamoy-asokti/index.html"
   },
   {
-    "storySlug": "sh-fam-0002-choto-mamar-biye",
-    "indexPath": "short-stories/family/sh-fam-0002-choto-mamar-biye/index.html"
+    "storySlug": "bls-0005-ek-faguner-golpo",
+    "indexPath": "stories/bangla-love-story/bls-0005-ek-faguner-golpo/index.html"
+  },
+  {
+    "storySlug": "thrill-0003-osomapto-purnota",
+    "indexPath": "stories/thriller/thrill-0003-osomapto-purnota/index.html"
+  },
+  {
+    "storySlug": "bs-0003-biborno-bosonto",
+    "indexPath": "stories/bangla-suspense/bs-0003-biborno-bosonto/index.html"
+  },
+  {
+    "storySlug": "thrill-0001-sei-tomosay",
+    "indexPath": "stories/thriller/thrill-0001-sei-tomosay/index.html"
+  },
+  {
+    "storySlug": "bs-0001-hawar-sure-veshe",
+    "indexPath": "stories/bangla-suspense/bs-0001-hawar-sure-veshe/index.html"
+  },
+  {
+    "storySlug": "rt-0010-rokto-rekhar-arale",
+    "indexPath": "stories/romantic-thriller/rt-0010-rokto-rekhar-arale/index.html"
+  },
+  {
+    "storySlug": "sp-0001-boirita-o-onurokti",
+    "indexPath": "stories/social-plot/sp-0001-boirita-o-onurokti/index.html"
+  },
+  {
+    "storySlug": "sh-sus-0002-kuhok-rohosso",
+    "indexPath": "short-stories/suspense/sh-sus-0002-kuhok-rohosso/index.html"
   }
 ]
